@@ -10,5 +10,11 @@
     "archivo": "sociedad-informacion.json",
     "unidades": 6,
     "total": 240
+  },
+  {
+    "nombre": "Redes y Plataformas",
+    "archivo": "redes.json",
+    "unidades": 4,
+    "total": 160
   }
 ]

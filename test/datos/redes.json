@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "redes-001",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "El modelo eTOM representa:",
+    "respuestas": [
+      "Un modelo de seguridad para routers del núcleo de red",
+      "Un modelo de despliegue correcto de infraestructuras de acceso",
+      "Un modelo de procesos de empresas de telecomunicaciones",
+      "Ninguna de las anteriores"
+    ],
+    "correcta": 2,
+    "explicacion": "eTOM (enhanced Telecom Operations Map) es un marco de procesos de las operadoras. Clasifica tareas de negocio como Fulfillment (aprovisionamiento), Assurance (aseguramiento) y Billing (facturación). No configura routers ni constituye un modelo físico de despliegue de redes, por lo que A, B y D no son correctas."
+  },
+  {
+    "id": "redes-002",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Los estándares y normas son:",
+    "respuestas": [
+      "El nombre que reciben las leyes de telecomunicaciones de cada país",
+      "Descripciones técnicas detalladas que garantizan la interoperabilidad entre elementos construidos de forma independiente",
+      "Ninguna de las anteriores es correcta",
+      "Regulaciones para garantizar la competencia entre operadores europeos"
+    ],
+    "correcta": 1,
+    "explicacion": "Un estándar recoge requisitos técnicos comunes que permiten interoperar y reproducir implementaciones de distintos fabricantes. Una norma técnica no es por sí misma una ley nacional ni una regulación de competencia. A y D confunden normalización técnica con regulación jurídica; C es falsa al existir una definición correcta."
+  },
+  {
+    "id": "redes-003",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Una ventaja de la conmutación de paquetes frente a la de circuitos es que:",
+    "respuestas": [
+      "La línea queda reservada para una conexión aunque no se transmita nada",
+      "Solo permite conexiones a una única velocidad",
+      "Permite conexiones entre puntos que trabajan a distintas velocidades",
+      "Garantiza un retardo constante para todos los paquetes"
+    ],
+    "correcta": 2,
+    "explicacion": "Los nodos de conmutación de paquetes almacenan temporalmente los paquetes en colas y los reenvían cuando el enlace está disponible. Este desacoplamiento permite que los enlaces de origen y destino trabajen a velocidades distintas. A y D describen propiedades de los circuitos reservados; B contradice la ventaja señalada."
+  },
+  {
+    "id": "redes-004",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "El Instituto Europeo de Normas de Telecomunicaciones (ETSI) es:",
+    "respuestas": [
+      "Un organismo sin ánimo de lucro creado para facilitar la estandarización del sector y avanzar hacia el mercado único europeo",
+      "Una organización clave en Europa para la convergencia entre telecomunicaciones, tecnologías de la información y audiovisual",
+      "Un organismo que elabora y mantiene normas técnicas europeas de telecomunicaciones, tecnologías de la información y radiodifusión",
+      "Todas las demás respuestas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "ETSI es el organismo europeo de estandarización técnica en telecomunicaciones, tecnologías de información y comunicaciones relacionadas. Las tres afirmaciones describen aspectos compatibles de su naturaleza, ámbito y finalidad: no son alternativas excluyentes. Por eso D, que las engloba, es la respuesta completa."
+  },
+  {
+    "id": "redes-005",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "La multiplexación por código (CDM):",
+    "respuestas": [
+      "Según el caso, todas las anteriores",
+      "Asigna a cada comunicación una ventana temporal diferente",
+      "Sitúa cada comunicación sobre una portadora de frecuencia distinta",
+      "Mezcla la información con códigos ortogonales entre sí, de modo que cada receptor extrae solo la suya"
+    ],
+    "correcta": 3,
+    "explicacion": "CDM separa usuarios con códigos ortogonales. B corresponde a TDM; C corresponde a FDM; A es falsa."
+  },
+  {
+    "id": "redes-006",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "En la conmutación de circuitos, el circuito entre los extremos de la comunicación:",
+    "respuestas": [
+      "Varía según aparecen diferentes destinos",
+      "No existe: no hay concepto de circuito fijo",
+      "No se mantiene de forma permanente mientras dura la comunicación",
+      "Se mantiene de forma permanente mientras dura la comunicación"
+    ],
+    "correcta": 3,
+    "explicacion": "En la conmutación de circuitos se establece un camino dedicado y se mantienen sus recursos durante la transferencia hasta liberar la conexión. El camino no se redefine para cada dato y permanece reservado aunque se produzcan silencios. A, B y C contradicen ese carácter fijo durante la llamada."
+  },
+  {
+    "id": "redes-007",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "La multiplexación por longitud de onda (WDM) se puede considerar:",
+    "respuestas": [
+      "Una técnica para reducir la atenuación de la fibra",
+      "Una variante de la multiplexación por frecuencia aplicada a la luz",
+      "Una variante de la multiplexación por códigos ortogonales",
+      "Una variante de la multiplexación por tiempo"
+    ],
+    "correcta": 1,
+    "explicacion": "WDM aplica el principio de FDM a longitudes de onda ópticas. No reduce atenuación (A) ni es CDM (C) ni TDM (D)."
+  },
+  {
+    "id": "redes-008",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Cuando un nodo emisor necesita transmitir un conjunto de datos mayor que el tamaño fijado para un paquete, se produce lo que se denomina:",
+    "respuestas": [
+      "Desbordamiento (over-run) de la línea",
+      "Segmentación de paquetes",
+      "Un error de comunicación que obliga a renegociar la tasa de transmisión",
+      "Nada, ya que la conmutación de paquetes admite cualquier tamaño"
+    ],
+    "correcta": 1,
+    "explicacion": "En una red de paquetes, un bloque de datos que supera el tamaño máximo admitido se divide en unidades más pequeñas antes de transportarse. Este proceso se denomina segmentación y permite respetar el límite de tamaño. No implica un desbordamiento de línea, renegociar la tasa ni transmitir un paquete ilimitado."
+  },
+  {
+    "id": "redes-009",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "La Unión Internacional de Telecomunicaciones (UIT) es:",
+    "respuestas": [
+      "El organismo europeo que elabora las normas del mercado único",
+      "El organismo nacional de normalización de España",
+      "Una asociación de empresas integrada en el TM Forum",
+      "El organismo de la ONU responsable de la regulación, normalización y desarrollo de las telecomunicaciones a nivel mundial"
+    ],
+    "correcta": 3,
+    "explicacion": "La UIT (ITU) es el organismo internacional del sistema de Naciones Unidas encargado de telecomunicaciones; su sector UIT-T elabora recomendaciones técnicas. ETSI normaliza en Europa, UNE en España y TM Forum aborda procesos y estándares de la industria. Por tanto, D es la única definición correcta."
+  },
+  {
+    "id": "redes-010",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Con 8 bits por muestra, ¿cuántos niveles de cuantificación hay disponibles?",
+    "respuestas": [
+      "8",
+      "65.536",
+      "16",
+      "256"
+    ],
+    "correcta": 3,
+    "explicacion": "Cada uno de los 8 bits admite dos valores. El número de combinaciones es 2 elevado a 8 = 256 posibles niveles. 8 es el número de bits, 16 es 2 × 8 (no una potencia) y 65.536 corresponde a 16 bits por muestra. No se debe confundir resolución binaria con niveles de cuantificación."
+  },
+  {
+    "id": "redes-011",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Para tener banda ancha por satélite se necesita:",
+    "respuestas": [
+      "Un decodificador de radio y un módem específico",
+      "Una antena y un módem; no hace falta visión directa del satélite",
+      "Una antena parabólica, un módem para Internet por satélite y visión despejada del satélite",
+      "Solo un módem especial que proporciona el operador"
+    ],
+    "correcta": 2,
+    "explicacion": "Requiere parabólica, módem específico y visión despejada. A, B (sí exige visión directa) y D son falsas."
+  },
+  {
+    "id": "redes-012",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "El triple play es:",
+    "respuestas": [
+      "Triplicar la velocidad del acceso",
+      "Una forma de medir la calidad del servicio",
+      "Un parámetro técnico del acceso FTTH",
+      "Un concepto comercial de la banda ancha que agrupa voz, datos y televisión"
+    ],
+    "correcta": 3,
+    "explicacion": "Triple play es una oferta comercial que integra tres servicios sobre una infraestructura de acceso: telefonía (voz), Internet (datos) y televisión. No expresa una velocidad multiplicada por tres, una magnitud de calidad ni un parámetro exclusivo de FTTH."
+  },
+  {
+    "id": "redes-013",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "El aliasing se produce cuando:",
+    "respuestas": [
+      "La señal se comprime antes de transmitirla",
+      "Se muestrea por debajo del doble de la frecuencia máxima y una frecuencia aparece disfrazada de otra",
+      "El canal de transmisión introduce ruido térmico",
+      "Se usan demasiados bits por muestra"
+    ],
+    "correcta": 1,
+    "explicacion": "El criterio de la asignatura exige fs > 2 × f_máx. Al muestrear por debajo de ese umbral, componentes de alta frecuencia pueden aparecer como frecuencias más bajas indistinguibles. Una vez ocurrido, aumentar los bits por muestra no recupera la información perdida. Ruido, compresión y resolución son fenómenos distintos."
+  },
+  {
+    "id": "redes-014",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "¿Por qué un enlace por satélite geoestacionario tiene un retardo de ida y vuelta de unos 500 ms?",
+    "respuestas": [
+      "Porque el satélite tiene poco ancho de banda",
+      "Por la distancia que recorre la señal en los cuatro tramos del viaje de ida y vuelta, que ningún aumento de ancho de banda reduce",
+      "Por las interferencias meteorológicas",
+      "Porque el satélite procesa cada paquete durante medio segundo"
+    ],
+    "correcta": 1,
+    "explicacion": "El satélite GEO se encuentra a unos 36.000 km de altura. En el recorrido de ida y vuelta hay cuatro tramos, unos 144.000 km. A 300.000 km/s, el retardo de propagación es aproximadamente 0,48 s (480 ms). Aumentar el ancho de banda no modifica la velocidad de propagación; ni la meteorología ni el procesado explican ese mínimo físico."
+  },
+  {
+    "id": "redes-015",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Son opciones tecnológicas para ofrecer acceso de banda ancha:",
+    "respuestas": [
+      "DSL, cable, fibra óptica e inalámbrica, pero no satélite",
+      "DSL, cable, fibra óptica y satélite, pero no inalámbrica",
+      "DSL, fibra óptica, inalámbrica y satélite, pero no cable",
+      "DSL, cable, fibra óptica, inalámbrica y satélite"
+    ],
+    "correcta": 3,
+    "explicacion": "Las cinco tecnologías del Tema 4 son DSL, cable, fibra óptica, inalámbrica y satélite. A, B y C excluyen una válida."
+  },
+  {
+    "id": "redes-016",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Un sistema de telecomunicación consiste en:",
+    "respuestas": [
+      "El equipo del cliente",
+      "Todas las anteriores",
+      "Una infraestructura física que transporta la información desde la fuente hasta el destino",
+      "Un concepto de la arquitectura IP"
+    ],
+    "correcta": 2,
+    "explicacion": "Un sistema de telecomunicación es la infraestructura que permite transportar información entre origen y destino: incluye emisor, receptor, medio y, cuando corresponda, elementos intermedios. El CPE del cliente es solo una parte. No se limita a IP, por lo que B tampoco puede ser correcta."
+  },
+  {
+    "id": "redes-017",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Aumentar el número de bits por muestra:",
+    "respuestas": [
+      "Reduce el error de cuantificación sin cambiar el volumen de datos",
+      "Reduce el error de cuantificación y aumenta el volumen de datos",
+      "Aumenta el error de cuantificación y reduce el volumen",
+      "Evita el aliasing"
+    ],
+    "correcta": 1,
+    "explicacion": "Con n bits existen 2^n niveles de cuantificación. Si aumenta n, el salto entre niveles disminuye y mejora la precisión de amplitud, pero a igual frecuencia de muestreo y canales aumenta proporcionalmente el caudal R = fs × n × Nc. El aliasing (D) depende de fs, no de n."
+  },
+  {
+    "id": "redes-018",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "La red de acceso es el segmento que:",
+    "respuestas": [
+      "Va desde la central del operador hasta el núcleo",
+      "Une los conmutadores metropolitanos con el núcleo",
+      "Va desde la central del operador hasta la vivienda del usuario",
+      "Va desde la vivienda del usuario hasta el núcleo"
+    ],
+    "correcta": 2,
+    "explicacion": "La red de acceso une las instalaciones del usuario con la central o nodo del operador. Incluye la última milla. La agregación concentra varias redes de acceso y el núcleo interconecta grandes dominios. A, B y D atribuyen a la última milla tramos de agregación o núcleo."
+  },
+  {
+    "id": "redes-019",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "La capa de núcleo (core) de la red tiene como función:",
+    "respuestas": [
+      "Escalar el número de nodos de acceso conectados al borde",
+      "Marcar el límite entre la red del proveedor y el cliente",
+      "Realizar el encaminamiento a gran escala y unir los distintos dominios de agregación",
+      "Separar el nivel 2 del acceso de los servicios de nivel 3"
+    ],
+    "correcta": 2,
+    "explicacion": "El núcleo o backbone transporta volúmenes agregados de muchas redes y encamina tráfico a gran escala entre dominios de agregación y otras redes. El aumento de nodos de acceso, la demarcación con el cliente y la separación de servicios corresponden a niveles de acceso, agregación o borde."
+  },
+  {
+    "id": "redes-020",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "¿Qué organismo publica los protocolos de Internet en documentos llamados RFC?",
+    "respuestas": [
+      "IETF",
+      "ETSI",
+      "ISO",
+      "UIT"
+    ],
+    "correcta": 0,
+    "explicacion": "IETF publica las RFC. ETSI es europeo; ISO es mundial multisectorial; UIT publica Recomendaciones."
+  },
+  {
+    "id": "redes-021",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "La topología en bus permite que:",
+    "respuestas": [
+      "Todos los dispositivos vean solo las señales de un dispositivo central",
+      "Todos los dispositivos de la red vean las señales de todos los demás",
+      "Cada dispositivo vea únicamente las señales que van dirigidas a él",
+      "Solo algunos dispositivos vean las señales de los demás"
+    ],
+    "correcta": 1,
+    "explicacion": "En un bus hay un medio físico común. Una señal emitida por un nodo es visible en el medio para los demás dispositivos; el destinatario procesa los datos según el protocolo. No requiere concentrador central ni un enlace dedicado por destino, por lo que A, C y D no describen la propiedad física del bus."
+  },
+  {
+    "id": "redes-022",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "En una topología lógica de difusión (broadcast):",
+    "respuestas": [
+      "Cada equipo envía sus datos a un único equipo",
+      "Solo transmite el equipo que tiene el testigo (token)",
+      "Cada equipo envía sus datos a todos los demás equipos del medio",
+      "Cada equipo envía sus datos solo a algunos equipos"
+    ],
+    "correcta": 2,
+    "explicacion": "Broadcast significa difusión a todos los equipos del dominio de difusión. Unicast se dirige a un destinatario (A), multicast a un grupo (D) y el paso de testigo (B) es una técnica de control de acceso al medio, no el significado de broadcast."
+  },
+  {
+    "id": "redes-023",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Al analizar una topología de red se distinguen tres aspectos:",
+    "respuestas": [
+      "La topología lógica: cómo se comunican los equipos a través del medio",
+      "La topología matemática: mapas de nodos y enlaces",
+      "La topología física: cómo se disponen equipos y cableado",
+      "Todas las demás respuestas forman parte de esos tres aspectos"
+    ],
+    "correcta": 3,
+    "explicacion": "El análisis distingue la disposición material de cables y equipos (topología física), cómo comparten el medio y se comunican (lógica), y su representación abstracta mediante nodos y enlaces (matemática). Las tres perspectivas son complementarias; por ello D recoge todas las correctas."
+  },
+  {
+    "id": "redes-024",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "La tecnología de fibra óptica:",
+    "respuestas": [
+      "Convierte en luz las señales eléctricas que portan información y la envía por fibras de vidrio",
+      "Ninguna de las anteriores es correcta",
+      "Transmite señales eléctricas por un conductor de cobre trenzado",
+      "Convierte las señales en ondas de radio y las envía de forma no guiada"
+    ],
+    "correcta": 0,
+    "explicacion": "La fibra óptica transporta información mediante señales luminosas guiadas por el núcleo de vidrio, que presenta reflexión total interna. El emisor convierte señales eléctricas en ópticas. C describe un medio de cobre y D uno de radio sin guía física."
+  },
+  {
+    "id": "redes-025",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Si un sensor monitoriza vibraciones de hasta 3 kHz y muestrea a 5 kHz, ¿qué afirmación es correcta según Nyquist–Shannon?",
+    "respuestas": [
+      "Cumple Nyquist, pero bajar a 4 kHz produciría aliasing",
+      "Ya incumple Nyquist porque a 5 kHz solo representa hasta 2,5 kHz, debiendo subir por encima de 6 kHz",
+      "Cumple Nyquist porque 5 kHz > 3 kHz",
+      "Bastaría con aumentar los bits por muestra de 16 a 24 para evitar el aliasing"
+    ],
+    "correcta": 1,
+    "explicacion": "La frecuencia máxima del sensor es 3 kHz. Para preservarla, la guía exige fs > 2 × 3 kHz = 6 kHz. Con 5 kHz solo puede representarse sin aliasing contenido por debajo de 2,5 kHz. A y C no cumplen el criterio; D mejora la cuantificación pero no la frecuencia de muestreo."
+  },
+  {
+    "id": "redes-026",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Una estación de calidad del aire mide 6 contaminantes tomando 1 muestra/s por contaminante con 16 bits. ¿Cuál es la tasa agregada de 500 estaciones?",
+    "respuestas": [
+      "48 kb/s",
+      "96 kb/s",
+      "48 Mb/s",
+      "12 kB/s"
+    ],
+    "correcta": 0,
+    "explicacion": "Una estación produce 6 × 1 × 16 = 96 bit/s. Para 500 estaciones: 500 × 96 = 48.000 bit/s, es decir, 48 kb/s (6 kB/s). B duplica el resultado, C lo multiplica por 1.000 y D equivale a 96 kb/s. Se cambia el distractor original «6 kB/s» porque era exactamente equivalente a A."
+  },
+  {
+    "id": "redes-027",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Un parque de 2.000 aerogeneradores genera 1,92 Gb/s continuos. Según el estándar de unidades de la asignatura, ¿qué volumen diario genera?",
+    "respuestas": [
+      "20,25 TB",
+      "20,7 TB",
+      "165,88 TB",
+      "1,92 TB"
+    ],
+    "correcta": 1,
+    "explicacion": "En un día hay 86.400 s. El volumen es 1,92 × 10^9 × 86.400 / 8 = 20.736.000.000.000 bytes, es decir, 20,736 TB en el sistema decimal de la asignatura. B es la aproximación correcta. A no corresponde a ese resultado; C omite la división por 8 y D confunde una tasa de transmisión con el volumen acumulado."
+  },
+  {
+    "id": "redes-028",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Un antiguo hub Ethernet al que se conectan 8 ordenadores mediante cables individuales presenta:",
+    "respuestas": [
+      "Topología física en estrella y topología lógica en bus",
+      "Topología física en bus y topología lógica en estrella",
+      "Topología física en anillo y lógica por paso de testigo",
+      "Topología física y lógica en malla completa"
+    ],
+    "correcta": 0,
+    "explicacion": "Los ordenadores están cableados físicamente en estrella hacia el hub. Sin embargo, el hub repite la señal hacia el resto de puertos: todos comparten el medio lógico, como en un bus. No realiza la conmutación selectiva de un switch ni utiliza anillo, token o malla."
+  },
+  {
+    "id": "redes-029",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "¿Cuántos enlaces físicos son necesarios para interconectar 5 nodos (4 de distrito y 1 CPD) en malla completa?",
+    "respuestas": [
+      "5 enlaces",
+      "8 enlaces",
+      "10 enlaces",
+      "20 enlaces"
+    ],
+    "correcta": 2,
+    "explicacion": "E = 5×4/2 = 10 enlaces. A es anillo; B es erróneo; D olvida dividir entre 2."
+  },
+  {
+    "id": "redes-030",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "En centros de datos modernos se suele sustituir la malla completa por una arquitectura leaf-spine porque:",
+    "respuestas": [
+      "Reduce el número de enlaces respecto a la malla completa y conecta dos switches leaf distintos mediante un switch spine",
+      "Elimina por completo la necesidad de conmutadores",
+      "Utiliza exclusivamente conmutación de circuitos físicos",
+      "Obliga a que todo el tráfico pase por un único servidor central"
+    ],
+    "correcta": 0,
+    "explicacion": "En leaf-spine cada switch leaf se conecta a los spine, que proporcionan rutas entre los leaf. Entre dos leaf distintos el tráfico atraviesa un spine (dos enlaces entre switches). Así se evita una malla completa entre todos los equipos. B y D niegan la arquitectura distribuida; C confunde la topología con la conmutación de circuitos."
+  },
+  {
+    "id": "redes-031",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "¿Cuál de los siguientes NO es uno de los tres objetivos básicos de un sistema de telecomunicación eficaz?",
+    "respuestas": [
+      "Entrega",
+      "Exactitud",
+      "Puntualidad",
+      "Cifrado extremo a extremo"
+    ],
+    "correcta": 3,
+    "explicacion": "La entrega se refiere a alcanzar al destinatario, la exactitud a conservar la información y la puntualidad a llegar dentro del tiempo requerido. El cifrado puede ser importante para la seguridad, pero no pertenece a los tres objetivos enumerados en el temario. Al preguntar por la excepción, corresponde D."
+  },
+  {
+    "id": "redes-032",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "En redes de agregación, ¿qué tendencia tecnológica ofrece coste intermedio, gran escalabilidad, QoS y recuperación rápida (Fast Reroute)?",
+    "respuestas": [
+      "Agregar a nivel 3 con IP únicamente",
+      "Agregar a nivel 2 utilizando MPLS (EoMPLS / H-VPLS)",
+      "Mantener DSLAM ATM sin soporte multicast",
+      "Conmutación de mensajes sobre par de cobre"
+    ],
+    "correcta": 1,
+    "explicacion": "EoMPLS/H-VPLS combina coste intermedio, QoS y Fast Reroute. A es mayor coste; C es obsoleto; D no aplica."
+  },
+  {
+    "id": "redes-033",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "¿Qué técnica de conmutación de paquetes fija un camino lógico único al inicio mediante Petición de Llamada, entrega en orden y cae si falla un nodo de la ruta?",
+    "respuestas": [
+      "Datagrama",
+      "Conmutación de mensajes",
+      "Circuito virtual",
+      "Conmutación de circuitos físicos"
+    ],
+    "correcta": 2,
+    "explicacion": "Circuito virtual fija ruta única inicial (ej. MPLS). A tolera caídas; B almacena mensajes enteros; D es de circuitos."
+  },
+  {
+    "id": "redes-034",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Al transferir 1 MB por 3 enlaces de 100 Mb/s (sin propagación ni cabeceras), ¿por qué los paquetes tardan 80,2 ms frente a los 240 ms de los mensajes?",
+    "respuestas": [
+      "Porque los paquetes viajan a mayor velocidad de propagación",
+      "Porque trocear permite que los nodos intermedios trabajen en paralelo como una cadena de montaje",
+      "Porque la conmutación de mensajes reserva 50 ms de establecimiento",
+      "Porque los paquetes eliminan bits de control"
+    ],
+    "correcta": 1,
+    "explicacion": "En conmutación de mensajes, cada nodo almacena el megabyte entero antes de reenviarlo: 3 × 80 ms = 240 ms. Con paquetes pequeños, mientras el primer enlace transmite un paquete posterior, los nodos siguientes pueden reenviar los ya recibidos. Esta canalización reduce la duración total; no modifica la propagación ni elimina cabeceras."
+  },
+  {
+    "id": "redes-035",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "¿Cuál es el retardo mínimo de propagación, solo de ida, entre un dispositivo y una nube situada a 600 km por fibra óptica (200.000 km/s)?",
+    "respuestas": [
+      "3 ms",
+      "0,3 ms",
+      "6 ms",
+      "30 ms"
+    ],
+    "correcta": 0,
+    "explicacion": "600 / 200.000 = 0,003 s = 3 ms. B y D fallan órdenes de magnitud; C es ida y vuelta."
+  },
+  {
+    "id": "redes-036",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "En el cable submarino SAm-1, ¿qué función cumplen los equipos OADM y el cableado de cobre interno?",
+    "respuestas": [
+      "OADM cifra IP y el cobre transmite datos a 10 Gb/s",
+      "OADM desvía tráfico ante roturas en el anillo y el cobre alimenta eléctricamente los repetidores submarinos (OSR)",
+      "OADM convierte luz en Wi-Fi y el cobre actúa como antena",
+      "OADM elimina el pico de agua y el cobre sustituye a la fibra"
+    ],
+    "correcta": 1,
+    "explicacion": "Los OADM (Optical Add-Drop Multiplexers) permiten añadir o extraer canales ópticos; en el anillo descrito intervienen en el encaminamiento y redundancia del tráfico. Los conductores de cobre internos llevan energía a repetidores/amplificadores submarinos. No transportan los canales ópticos como datos eléctricos ni funcionan como antenas Wi-Fi."
+  },
+  {
+    "id": "redes-037",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "El fenómeno físico que guía la luz dentro de la fibra óptica al superar el ángulo crítico se denomina:",
+    "respuestas": [
+      "Dispersión cromática",
+      "Reflexión total interna",
+      "Efecto aliasing óptico",
+      "Ruido de Johnson-Nyquist"
+    ],
+    "correcta": 1,
+    "explicacion": "Cuando la luz incide sobre la interfaz núcleo-revestimiento desde el medio de mayor índice con un ángulo superior al crítico, se refleja totalmente y continúa guiada. La dispersión cromática afecta a la propagación de diferentes longitudes de onda; aliasing y ruido térmico no explican el confinamiento óptico."
+  },
+  {
+    "id": "redes-038",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "¿Cuál es la diferencia fundamental entre ADSL y SDSL?",
+    "respuestas": [
+      "ADSL ofrece mayor velocidad de bajada que de subida (residencial), mientras que SDSL es simétrica (empresarial)",
+      "ADSL funciona sobre fibra óptica y SDSL sobre satélite",
+      "ADSL interrumpe las llamadas telefónicas y SDSL no",
+      "SDSL solo permite recibir televisión"
+    ],
+    "correcta": 0,
+    "explicacion": "ADSL reserva una capacidad descendente mayor que la ascendente, adecuada al patrón de consumo residencial. SDSL ofrece tasas simétricas, útiles en comunicaciones empresariales bidireccionales. Ambas pertenecen a la familia DSL sobre cobre y no se definen por televisión, satélite o fibra."
+  },
+  {
+    "id": "redes-039",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "¿Qué organismo sustituyó a AENOR en 2017 como organismo nacional de normalización en España?",
+    "respuestas": [
+      "ETSI",
+      "ISO",
+      "UNE",
+      "W3C"
+    ],
+    "correcta": 2,
+    "explicacion": "UNE desde 2017. A es europeo; B es mundial; D es web."
+  },
+  {
+    "id": "redes-040",
+    "unidad": "1",
+    "tema": "Introducción a las Redes de Banda Ancha",
+    "pregunta": "Dentro del modelo eTOM (UIT M.3050), ¿qué bloque da el servicio desde el contrato hasta la fibra funcionando?",
+    "respuestas": [
+      "Assurance",
+      "Billing",
+      "Fulfillment",
+      "Routing"
+    ],
+    "correcta": 2,
+    "explicacion": "Fulfillment (aprovisionamiento). A es aseguramiento/calidad; B es facturación; D no es bloque eTOM."
+  },
+  {
+    "id": "redes-041",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En una red HFC:",
+    "respuestas": [
+      "Todo el recorrido es por radio",
+      "La fibra llega hasta un nodo óptico del barrio y el último tramo hasta las casas es de cable coaxial",
+      "Todo el recorrido es de par de cobre",
+      "La fibra llega hasta cada vivienda"
+    ],
+    "correcta": 1,
+    "explicacion": "B es correcta: HFC combina fibra troncal hasta el nodo óptico y coaxial hasta las casas. A (es FWA/satélite), C (es RTB/xDSL) y D (es FTTH) son falsas."
+  },
+  {
+    "id": "redes-042",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En Wi-Fi, un dispositivo lejano conectado a baja velocidad:",
+    "respuestas": [
+      "Ocupa mucho tiempo de aire y reduce el rendimiento de todos los dispositivos del mismo canal",
+      "Solo reduce su propio rendimiento",
+      "No afecta a nadie, porque cada dispositivo tiene su canal",
+      "Mejora el rendimiento de los demás"
+    ],
+    "correcta": 0,
+    "explicacion": "A es correcta: al ser medio compartido half-duplex, monopoliza el airtime. B, C (comparten canal) y D son falsas."
+  },
+  {
+    "id": "redes-043",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "WiMAX perdió frente al 4G (LTE) sobre todo por:",
+    "respuestas": [
+      "Su alcance, inferior al del Wi-Fi",
+      "Ser una tecnología propietaria de un solo fabricante",
+      "El ecosistema: LTE contaba con los operadores móviles y fabricantes de todo el mundo",
+      "No utilizar OFDM"
+    ],
+    "correcta": 2,
+    "explicacion": "C es correcta: la industria móvil global respaldó LTE. A (WiMAX alcanza decenas de km), B (es estándar abierto IEEE 802.16) y D (sí usa OFDM) son falsas."
+  },
+  {
+    "id": "redes-044",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "El equipo de la cabecera de una red de cable que gestiona los cable-módems se llama:",
+    "respuestas": [
+      "CMTS",
+      "OLT",
+      "ONT",
+      "DSLAM"
+    ],
+    "correcta": 0,
+    "explicacion": "CMTS significa Cable Modem Termination System. En la cabecera HFC realiza la comunicación y gestión de los cable-módems de abonado. OLT y ONT pertenecen a redes ópticas GPON (central y cliente), y el DSLAM agrega bucles de cobre xDSL. Son funciones análogas en infraestructuras diferentes."
+  },
+  {
+    "id": "redes-045",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "«Acceso fijo» significa que:",
+    "respuestas": [
+      "La velocidad del acceso es fija",
+      "Los extremos de la comunicación no se mueven, aunque el medio de transmisión pueda ser la radio",
+      "El acceso es siempre por cable",
+      "El usuario paga una tarifa fija"
+    ],
+    "correcta": 1,
+    "explicacion": "El calificativo fijo describe que los extremos permanecen estacionarios; no exige un cable físico. Un acceso FWA por radio o satélite también puede ser fijo. No implica una tasa invariable o una tarifa plana, ya que el caudal y el precio son características diferentes."
+  },
+  {
+    "id": "redes-046",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "Cuanto más cerca del usuario llega la fibra:",
+    "respuestas": [
+      "Mayor es la latencia del acceso",
+      "Más largo es el sub-bucle",
+      "Menor es la velocidad, porque la fibra atenúa más que el cobre",
+      "Más corto es el tramo de cobre y mayor velocidad se puede ofrecer"
+    ],
+    "correcta": 3,
+    "explicacion": "D es correcta: acortar el cobre reduce atenuación y permite más frecuencia (VDSL2/G.fast). A, B (se acorta) y C (la fibra atenúa muchísimo menos) son falsas."
+  },
+  {
+    "id": "redes-047",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "El sub-bucle es:",
+    "respuestas": [
+      "Un bucle de fibra óptica dentro del edificio",
+      "El tramo de cobre que queda entre el punto donde termina la fibra y la vivienda",
+      "El bucle de abonado de una segunda línea telefónica",
+      "La parte del bucle que alquila un operador alternativo"
+    ],
+    "correcta": 1,
+    "explicacion": "B es correcta: tramo final de cobre en FTTC/FTTB. A (es cobre), C y D son falsas."
+  },
+  {
+    "id": "redes-048",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En una red HFC, la señal óptica se convierte en eléctrica en:",
+    "respuestas": [
+      "El CMTS",
+      "La cabecera",
+      "El nodo óptico",
+      "El cable-módem"
+    ],
+    "correcta": 2,
+    "explicacion": "C es correcta: en el nodo óptico (TRO) pasa de fibra a coaxial RF. A/B están en cabecera y D recibe RF en casa."
+  },
+  {
+    "id": "redes-049",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "La sobresuscripción consiste en:",
+    "respuestas": [
+      "Reservar a cada usuario toda la capacidad que ha contratado",
+      "Limitar la velocidad en hora punta por obligación legal",
+      "Duplicar los enlaces para tener redundancia",
+      "Vender más capacidad de la que tiene realmente la red, porque no todos los usuarios la usan a la vez"
+    ],
+    "correcta": 3,
+    "explicacion": "En una red compartida se puede vender una suma de velocidades nominales superior a su capacidad agregada porque los usuarios no suelen transmitir al máximo al mismo tiempo. Es multiplexación estadística. Reservar todos los recursos sería capacidad dedicada; no se trata de una obligación legal ni de duplicar enlaces por disponibilidad."
+  },
+  {
+    "id": "redes-050",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "Una línea ADSL usa 100 subportadoras de bajada, con una media de 10 bits por símbolo y 4.000 símbolos por segundo en cada una. ¿Cuál es su caudal bruto de bajada?",
+    "respuestas": [
+      "400 kb/s",
+      "1 Mb/s",
+      "40 Mb/s",
+      "4 Mb/s"
+    ],
+    "correcta": 3,
+    "explicacion": "D es correcta: 100 × 10 × 4.000 = 4.000.000 b/s = 4 Mb/s. A, B y C son errores de escala."
+  },
+  {
+    "id": "redes-051",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Qué rango de frecuencias ocupa la banda vocal telefónica útil de la RTB (y el espectro total reservado en el bucle)?",
+    "respuestas": [
+      "300–3.400 Hz útil dentro de 0–4 kHz",
+      "25 kHz–1,1 MHz dentro de 0–20 kHz",
+      "5–55 MHz dentro de 86–862 MHz",
+      "1.310–1.490 nm dentro de 0–4 kHz"
+    ],
+    "correcta": 0,
+    "explicacion": "La banda vocal útil de la RTB abarca 300 a 3.400 Hz dentro de un canal reservado de 0 a 4 kHz. xDSL aprovecha bandas superiores para datos; HFC usa MHz y GPON longitudes de onda ópticas. La separación permite coexistencia de voz y datos en sistemas DSL."
+  },
+  {
+    "id": "redes-052",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "Las velocidades máximas de los módems en banda vocal analógica (V.32 a V.90) y en RDSI por canal eran, respectivamente:",
+    "respuestas": [
+      "56 kb/s a 8 Mb/s y 24 Mb/s en RDSI",
+      "64 kb/s a 128 kb/s y 10 Mb/s en RDSI",
+      "100 Mb/s a 1 Gb/s y 2,5 Gb/s en RDSI",
+      "9,6 kb/s a 56 kb/s y 64 kb/s en RDSI"
+    ],
+    "correcta": 3,
+    "explicacion": "Los módems analógicos V.32 a V.90 operaban en la banda vocal con velocidades de referencia de 9,6 a 56 kb/s. RDSI transporta información digital a 64 kb/s por canal B. Las opciones con Mb/s o Gb/s corresponden a otras generaciones de acceso, no a la red telefónica de banda vocal."
+  },
+  {
+    "id": "redes-053",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En despliegues mixtos fibra-cobre, ¿qué sigla suele emplearse de forma genérica para referirse a todas las redes mixtas?",
+    "respuestas": [
+      "FTTH",
+      "GPON",
+      "FTTN",
+      "HFC"
+    ],
+    "correcta": 2,
+    "explicacion": "C es correcta: FTTN se usa a menudo como genérico de fibra-cobre. A y B son fibra total y D es fibra+coaxial."
+  },
+  {
+    "id": "redes-054",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Qué norma ADSL de 2003 amplió el espectro para alcanzar hasta 24 Mb/s de bajada y 1 Mb/s de subida, siendo la más extendida en España?",
+    "respuestas": [
+      "ADSL (G.992.1)",
+      "SHDSL (G.991.2)",
+      "ADSL2+ (G.992.5)",
+      "VDSL2 (G.993.2)"
+    ],
+    "correcta": 2,
+    "explicacion": "ADSL2+ (G.992.5, 2003) amplía el espectro frente a ADSL/ADSL2 y alcanza hasta 24 Mb/s de bajada según la guía. G.992.1 es la versión anterior; SHDSL busca simetría y VDSL2 está diseñada para velocidades mayores en bucles cortos. Las tasas citadas son máximos de referencia."
+  },
+  {
+    "id": "redes-055",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En una instalación doméstica ADSL, si el módem ATU-R falla o se desconecta de la corriente, ¿qué ocurre con las llamadas por el teléfono fijo conectado al splitter?",
+    "respuestas": [
+      "Se cortan inmediatamente porque dependen del DSLAM",
+      "Quedan limitadas a 25 kHz",
+      "Solo funcionan si se cambia a cancelación de eco",
+      "Siguen funcionando con normalidad porque el splitter separa físicamente las bandas"
+    ],
+    "correcta": 3,
+    "explicacion": "D es correcta: el splitter pasivo mantiene la banda vocal hacia la RTB aunque el módem falle. A, C y B son falsas."
+  },
+  {
+    "id": "redes-056",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En la modulación DMT del ADSL, cada subportadora está separada por _____ y tiene un ancho de banda útil de _____:",
+    "respuestas": [
+      "100 kHz / 64 kHz",
+      "25 MHz / 22 MHz",
+      "8 MHz / 6 MHz",
+      "4,3125 kHz / 4 kHz"
+    ],
+    "correcta": 3,
+    "explicacion": "La modulación DMT divide la banda ADSL en subportadoras separadas 4,3125 kHz, con aproximadamente 4 kHz útiles. Cada una puede emplear distinta carga QAM según la relación señal-ruido. Las alternativas expresadas en MHz corresponden a otros sistemas de acceso, no a esta rejilla DMT."
+  },
+  {
+    "id": "redes-057",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Qué operaciones matemáticas ejecutan el modulador y el demodulador DMT sobre un Procesador Digital de Señales (DSP)?",
+    "respuestas": [
+      "TFTP en el modulador y DHCP en el demodulador",
+      "AES en el modulador y TDMA en el demodulador",
+      "CSMA/CA en el modulador y DBA en el demodulador",
+      "IFFT en el modulador y FFT en el demodulador"
+    ],
+    "correcta": 3,
+    "explicacion": "La IFFT en el modulador transforma los símbolos asignados a subportadoras del dominio de frecuencia al dominio temporal. La FFT en el receptor hace la operación inversa y recupera las subportadoras. TFTP/DHCP son protocolos de configuración; AES cifra y TDMA, CSMA/CA y DBA controlan acceso o reparto de capacidad."
+  },
+  {
+    "id": "redes-058",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Cuál es la diferencia de capacidad de subportadoras entre la unidad central (ATU-C) y la remota (ATU-R) en ADSL?",
+    "respuestas": [
+      "ATU-C solo usa la banda de 300–3.400 Hz",
+      "ATU-C gestiona hasta 32 subportadoras y ATU-R hasta 256",
+      "Ambas gestionan exactamente 64 subportadoras",
+      "ATU-C gestiona hasta 256 subportadoras y ATU-R hasta 32"
+    ],
+    "correcta": 3,
+    "explicacion": "D es correcta y explica la asimetría bajada/subida. B invierte los valores, C y A son falsas."
+  },
+  {
+    "id": "redes-059",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "El servicio mayorista español GigADSL consiste en:",
+    "respuestas": [
+      "Un enlace WiMAX de 100 Mb/s a 50 km",
+      "Un splitter pasivo 1:64 en cámara de registro",
+      "Un acceso indirecto al bucle basado en un CVP ATM entre el usuario y el Punto de Acceso Indirecto (PAI)",
+      "Un canal de televisión por RF Overlay a 1.550 nm"
+    ],
+    "correcta": 2,
+    "explicacion": "GigADSL es un servicio mayorista indirecto que permite a un operador alternativo acceder al abonado por un circuito virtual permanente ATM hasta el Punto de Acceso Indirecto (PAI). No equivale al acceso físico desagregado OBA, a un splitter PON, a una red inalámbrica ni al canal de TV óptico."
+  },
+  {
+    "id": "redes-060",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En la arquitectura de referencia HFC, la jerarquía desde la cabecera hasta el hogar sigue el orden:",
+    "respuestas": [
+      "Cabecera ATU-C NR Splitter 1:16 CM",
+      "OLT CTO TRO DSLAM ONT",
+      "Cabecera NR NL TRO Red coaxial árbol-rama PTR",
+      "CMTS PAI CVP ATM NL PTR"
+    ],
+    "correcta": 2,
+    "explicacion": "El modelo HFC comienza en la cabecera, conecta nodos de red (NR), nodos locales (NL) y terminales de red óptica (TRO). En el TRO pasa a radiofrecuencia eléctrica y la red coaxial en árbol-rama alcanza el PTR del cliente. A, B y D combinan indebidamente equipos de GPON, ADSL y ATM."
+  },
+  {
+    "id": "redes-061",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Cuál es la secuencia correcta de autoprovisionamiento de un cable-módem (CM) al encenderse?",
+    "respuestas": [
+      "TFTP DHCP TOD Registro",
+      "DHCP TOD TFTP Registro",
+      "TOD Registro DHCP TFTP",
+      "Registro TFTP DHCP TOD"
+    ],
+    "correcta": 1,
+    "explicacion": "B es correcta: primero IP (DHCP), luego hora (TOD), fichero de configuración (TFTP) y registro en CMTS. A, C y D alteran el orden."
+  },
+  {
+    "id": "redes-062",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "Según el reglamento técnico español (RD 2066/1996), ¿qué bandas corresponden a la subida y a la bajada en una red HFC (y qué ancho tiene cada canal EuroDOCSIS)?",
+    "respuestas": [
+      "Subida 5–55 MHz, bajada 86–862 MHz y canales de 8 MHz",
+      "Subida 86–862 MHz, bajada 5–55 MHz y canales de 6 MHz",
+      "Subida 25–138 kHz, bajada 138 kHz–1,1 MHz y canales de 4,3125 kHz",
+      "Subida 1.310 nm, bajada 1.490 nm y canales de 22 MHz"
+    ],
+    "correcta": 0,
+    "explicacion": "A es correcta (6 MHz es EE. UU.). B invierte sentidos, C es ADSL y D mezcla GPON y Wi-Fi."
+  },
+  {
+    "id": "redes-063",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En una red HFC, el fenómeno por el que un conector flojo o aparato mal apantallado en una vivienda contamina el canal ascendente de todo el nodo se denomina:",
+    "respuestas": [
+      "Aliased channel",
+      "Ingress (efecto embudo)",
+      "Soft-handover",
+      "Airtime"
+    ],
+    "correcta": 1,
+    "explicacion": "Ingress es la entrada de ruido e interferencias en el canal de retorno HFC. Las señales de subida de muchas casas convergen en el mismo nodo, de modo que una instalación defectuosa puede contaminar el canal común. Aliasing corresponde al muestreo, soft-handover a movilidad y airtime a tiempo de uso del medio radio."
+  },
+  {
+    "id": "redes-064",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Qué introdujo DOCSIS 3.0 (2006) para alcanzar hasta 160 Mb/s de bajada y 120 Mb/s de subida?",
+    "respuestas": [
+      "Modulación DMT con 256 subportadoras",
+      "Cifrado AES a 1.490 nm",
+      "Divisores ópticos pasivos 1:64",
+      "Soporte para IPv6 y channel bonding (uso simultáneo de varios canales)"
+    ],
+    "correcta": 3,
+    "explicacion": "DOCSIS 3.0 introdujo channel bonding, que permite utilizar varios canales coaxiales en paralelo para sumar sus capacidades, además del soporte IPv6. Con ello aumenta el caudal agregado. DMT pertenece a DSL; las longitudes de onda y splitters pasivos a GPON."
+  },
+  {
+    "id": "redes-065",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "Un nodo HFC de 500 hogares ofrece 4 Gb/s de bajada y en hora punta está conectado el 40 %. Si el operador lo divide en dos nodos de 250 hogares, cada uno con 4 Gb/s propios y el 40 % activo, ¿cuánta capacidad toca a cada hogar activo?",
+    "respuestas": [
+      "10 Mb/s",
+      "20 Mb/s",
+      "40 Mb/s",
+      "80 Mb/s"
+    ],
+    "correcta": 2,
+    "explicacion": "Antes de dividirlo hay 500 × 0,40 = 200 hogares activos: 4.000/200 = 20 Mb/s. Cada nodo nuevo tendrá 250 × 0,40 = 100 hogares activos y sus propios 4.000 Mb/s. El caudal por hogar será 4.000/100 = 40 Mb/s. B describe el caso anterior a dividir el nodo; A y D no resultan del reparto indicado."
+  },
+  {
+    "id": "redes-066",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Cuál es la ventaja principal de una red PON frente a una arquitectura FTTH Punto a Punto (P2P)?",
+    "respuestas": [
+      "No comparte capacidad entre abonados",
+      "Usa una sola fibra compartida con divisores pasivos sin electricidad, abaratando fibras y equipos",
+      "Requiere amplificadores eléctricos activos en cada edificio",
+      "Permite conectar hasta 800.000 hogares en un solo puerto"
+    ],
+    "correcta": 1,
+    "explicacion": "Una PON divide la potencia óptica mediante splitters pasivos sin alimentación en la planta externa. Varias ONT comparten el puerto OLT y la fibra de alimentación, reduciendo equipos y fibras. P2P dedica enlaces por abonado y no comparte el puerto. C contradice el carácter pasivo; D usa una cifra propia de otra arquitectura."
+  },
+  {
+    "id": "redes-067",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En GPON (UIT-T G.984), ¿qué longitudes de onda y mecanismos se emplean para bajada y subida de datos?",
+    "respuestas": [
+      "1.550 nm en bajada para datos y 850 nm en subida por FDM",
+      "1.310 nm en bajada por difusión y 1.490 nm en subida con CDMA",
+      "1.490 nm en bajada por difusión cifrada con AES y 1.310 nm en subida por turnos TDMA con DBA",
+      "2,4 GHz en bajada y 5 GHz en subida"
+    ],
+    "correcta": 2,
+    "explicacion": "GPON emplea 1.490 nm para bajada por difusión a las ONT con cifrado AES y 1.310 nm para subida. La subida usa turnos TDMA coordinados por DBA para evitar colisiones y aprovechar la capacidad disponible. 1.550 nm es opcional para vídeo RF; las frecuencias GHz pertenecen a radio Wi-Fi."
+  },
+  {
+    "id": "redes-068",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Cuál es la diferencia entre RF Overlay e IPTV moderno sobre FTTH?",
+    "respuestas": [
+      "IPTV moderno requiere cable coaxial hasta el salón",
+      "RF Overlay usa IPTV sobre 1.310 nm y el IPTV moderno usa 1.550 nm",
+      "RF Overlay no permite ver televisión simultáneamente con datos",
+      "RF Overlay transporta la señal de TV en radiofrecuencia sobre 1.550 nm; IPTV encapsula el contenido en paquetes IP sobre el canal de datos de 1.490 nm"
+    ],
+    "correcta": 3,
+    "explicacion": "RF Overlay añade un canal óptico dedicado a la distribución de señales de TV en RF (1.550 nm), que requiere equipamiento receptor compatible. IPTV transmite contenido como paquetes IP por el canal de datos de GPON (1.490 nm), con apoyo de CDN. No exige coaxial hasta el salón ni impide simultanear TV y datos; B intercambia las longitudes de onda."
+  },
+  {
+    "id": "redes-069",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En el despliegue típico FTTH en España en dos niveles de división, ¿dónde se ubican el 1.er y el 2.º splitter?",
+    "respuestas": [
+      "El 1.º (1:2 o 1:4) en cámara de registro y el 2.º (1:8, 1:16 o 1:32) en la CTO o RITI del edificio",
+      "El 1.º en el salón del usuario y el 2.º en la OLT",
+      "Ambos dentro de la central OLT antes de salir a la calle",
+      "El 1.º en el satélite y el 2.º en el CMTS"
+    ],
+    "correcta": 0,
+    "explicacion": "En el despliegue de referencia se sitúa un primer divisor en cámara de registro (1:2 o 1:4) y otro cerca de las viviendas, en la CTO o RITI (1:8, 1:16 o 1:32). Sus factores de división se multiplican, por ejemplo 4 × 16 = 64. No se instalan ambos en el hogar ni en equipos de cable o satélite."
+  },
+  {
+    "id": "redes-070",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En el Ensanche Norte (2.048 viviendas) con división 1:64, tarjetas OLT de 16 puertos y un 10 % de puertos de reserva, ¿cuántos puertos PON y tarjetas OLT se necesitan?",
+    "respuestas": [
+      "32 puertos y 2 tarjetas",
+      "36 puertos y 3 tarjetas",
+      "64 puertos y 4 tarjetas",
+      "71 puertos y 5 tarjetas"
+    ],
+    "correcta": 1,
+    "explicacion": "B es correcta: 2.048/64 = 32; 32×1,10 = 35,2 36 puertos; techo(36/16) = 3 tarjetas. A olvida la reserva; C y D corresponden a 1:32."
+  },
+  {
+    "id": "redes-071",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "Con presupuesto óptico Clase B+ (28 dB), margen exigido de 3 dB, fibra 0,35 dB/km (1.310 nm), 4 conectores (0,5 dB) y 6 empalmes (0,1 dB), ¿qué ocurre a 6 km con splitters 1:4 (7,2 dB) + 1:16 (13,8 dB)?",
+    "respuestas": [
+      "Pérdidas de 25,7 dB (margen 2,3 dB): NO cumple el margen exigido de 3 dB",
+      "Pérdidas de 22,4 dB (margen 5,6 dB): cumple sobradamente",
+      "Pérdidas de 20,6 dB (margen 7,4 dB): cumple",
+      "Pérdidas de 29,5 dB: la luz no llega ni sin margen"
+    ],
+    "correcta": 0,
+    "explicacion": "A es correcta: 21,0 + 2,1 + 2,6 = 25,7 dB margen 2,3 dB < 3 dB. B corresponde al cambio a 1:8 y C al tramo de 12 km con único 1:16."
+  },
+  {
+    "id": "redes-072",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "En el balance óptico anterior, se reducen las pérdidas de 25,7 dB a 22,4 dB cambiando el segundo divisor de 1:16 a 1:8. Si se conserva el primer divisor de 1:4, ¿qué consecuencia tiene sobre el diseño?",
+    "respuestas": [
+      "Reduce a la mitad el número de puertos PON necesarios",
+      "La división pasa de 1:64 a 1:32; se duplican los puertos PON necesarios para igual número de viviendas y aumenta el número de tarjetas OLT",
+      "Aumenta la atenuación de la fibra a 0,7 dB/km",
+      "Obliga a pasar a cable coaxial en el último tramo"
+    ],
+    "correcta": 1,
+    "explicacion": "El nuevo factor de división es 4 × 8 = 32 en vez de 4 × 16 = 64. Al reducir las pérdidas del segundo divisor en 3,3 dB se recupera margen óptico. Con la misma población hacen falta el doble de puertos base; el número de tarjetas se calcula redondeando al alza según su capacidad. Con igual caudal por puerto, la capacidad teórica por vivienda aumenta. A invierte el efecto; C y D no se deducen del cambio."
+  },
+  {
+    "id": "redes-073",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "Un puerto GPON 1:64 (2.488 Mb/s) tiene en hora punta un 30 % de viviendas activas (19,2 hogares) demandando 25 Mb/s cada una. ¿Cuál es su ocupación y a partir de qué demanda media se saturaría?",
+    "respuestas": [
+      "Ocupación 19,3 % (480 Mb/s); se satura a ~129,6 Mb/s por hogar activo",
+      "Ocupación 50 % (1.244 Mb/s); se satura a 64 Mb/s",
+      "Ocupación 75 %; se satura a 40 Mb/s",
+      "Ocupación 100 %; ya está saturado"
+    ],
+    "correcta": 0,
+    "explicacion": "A es correcta: 19,2×25 = 480 Mb/s (19,29 % de 2.488) y umbral = 2.488/19,2 = 129,58 Mb/s. B, C y D no cuadran con los datos."
+  },
+  {
+    "id": "redes-074",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Qué tecnología óptica permite 10 Gb/s simétricos y convive con GPON sobre la misma fibra sin abrir zanjas nuevas?",
+    "respuestas": [
+      "XG-PON (G.987)",
+      "XGS-PON (G.9807.1)",
+      "ADSL2+ (G.992.5)",
+      "DOCSIS 3.0"
+    ],
+    "correcta": 1,
+    "explicacion": "B es correcta. A es asimétrica (10/2,5 Gb/s); C es cobre y D es cable coaxial."
+  },
+  {
+    "id": "redes-075",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "Según el plan de canales Wi-Fi de 2,4 GHz descrito en la guía, con canales de 22 MHz y separados entre sí 25 MHz, ¿cuántos canales no interferentes se emplean simultáneamente?",
+    "respuestas": [
+      "14",
+      "7",
+      "3",
+      "1"
+    ],
+    "correcta": 2,
+    "explicacion": "El plan habitual del temario selecciona los canales 1, 6 y 11, suficientemente separados para evitar solapamientos. Hay 14 canales definidos en total, no 14 canales independientes utilizables en todos los países. B y D no corresponden a este plan de 22 MHz."
+  },
+  {
+    "id": "redes-076",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Qué estándar Wi-Fi opera en 5 GHz con velocidad máxima de 54 Mb/s (throughput típico 22 Mb/s) y hasta 14 redes colocalizadas?",
+    "respuestas": [
+      "IEEE 802.11b",
+      "IEEE 802.11g",
+      "IEEE 802.11a/h",
+      "IEEE 802.16e"
+    ],
+    "correcta": 2,
+    "explicacion": "C es correcta. A (11 Mb/s, 2,4 GHz), B (54 Mb/s, 2,4 GHz, 3 redes) y D (WiMAX móvil) son distintas."
+  },
+  {
+    "id": "redes-077",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Qué diferencia principal existe entre MMDS y LMDS como tecnologías FWA?",
+    "respuestas": [
+      "MMDS trabaja en frecuencias más bajas (~2,5 GHz) con mayor cobertura (~50 km), mientras LMDS usa bandas altas (26–40 GHz) con mayor ancho de banda pero corto alcance (~4–5 km) y sensibilidad a lluvia",
+      "MMDS usa fibra óptica y LMDS par de cobre",
+      "LMDS cubre 50 km sin línea de visión y MMDS solo 100 m",
+      "Ambas son subtipos de xDSL"
+    ],
+    "correcta": 0,
+    "explicacion": "MMDS utiliza frecuencias más bajas, aproximadamente 2,5 GHz, y puede cubrir distancias del orden de decenas de kilómetros. LMDS usa bandas más altas (26–40 GHz), ofrece mayor ancho de banda y menor alcance, con más sensibilidad a la lluvia. Ambas son tecnologías de acceso inalámbrico fijo, no xDSL o fibra."
+  },
+  {
+    "id": "redes-078",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Qué diferencia al estándar IEEE 802.16 original frente a IEEE 802.16e en WiMAX?",
+    "respuestas": [
+      "802.16 se concibió como acceso fijo WMAN y 802.16e añadió soporte para acceso móvil de banda ancha",
+      "802.16e es solo para fibra óptica submarina",
+      "802.16 opera en 300–3.400 Hz",
+      "No existe diferencia alguna"
+    ],
+    "correcta": 0,
+    "explicacion": "IEEE 802.16 se orientó inicialmente a redes metropolitanas inalámbricas de acceso fijo. La extensión 802.16e incorporó movilidad. No se trata de fibra ni de frecuencias de voz telefónica; la diferencia es el soporte a terminales móviles."
+  },
+  {
+    "id": "redes-079",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "Para 120 viviendas rurales dispersas entre 9 y 12 km del nodo más cercano, sin canalización y con buena cobertura 4G / parcial 5G, ¿qué acceso es más adecuado?",
+    "respuestas": [
+      "FWA sobre 4G/5G",
+      "ADSL2+ sobre cobre inexistente",
+      "Desplegar obra civil nueva de FTTH P2P",
+      "Red HFC coaxial nueva de 12 km"
+    ],
+    "correcta": 0,
+    "explicacion": "A es correcta: evita obra civil inviable aprovechando cobertura móvil existente. B, C y D son inviables económica o técnicamente."
+  },
+  {
+    "id": "redes-080",
+    "unidad": "2",
+    "tema": "Acceso Fijo de Banda Ancha",
+    "pregunta": "¿Qué función cumple una red CDN (Content Delivery Network) en la prestación de servicios IPTV en acceso fijo?",
+    "respuestas": [
+      "Sustituir los splitters ópticos de GPON por repetidores eléctricos",
+      "Distribuir copias de contenido en servidores cercanos al usuario para mejorar velocidad, reducir latencia y descargar los servidores de origen",
+      "Convertir la señal óptica del nodo HFC en señal RF coaxial",
+      "Asignar direcciones IP por DHCP a los cable-módems"
+    ],
+    "correcta": 1,
+    "explicacion": "Una CDN despliega copias de contenidos en servidores distribuidos cercanos a los consumidores. El tráfico de vídeo puede servirse desde un nodo próximo, disminuyendo latencia, carga del origen y tráfico troncal. Una CDN opera sobre la distribución de contenidos, no sustituye splitters, nodos ópticos o servidores DHCP."
+  },
+  {
+    "id": "redes-081",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Según el diagrama de evolución WWAN de la UD3 (pág. 31), ¿qué tasas máximas se asocian a 3,5G HSDPA y 3,75G HSUPA en dicho gráfico?",
+    "respuestas": [
+      "384 kb/s DL y 164 kb/s UL para ambas",
+      "Hasta 3,6 Mb/s DL (HSDPA) y hasta 7,2 Mb/s DL / 1,45 Mb/s UL (HSUPA)",
+      "326 Mb/s DL y 86,4 Mb/s UL",
+      "10 Gb/s DL y 1 Gb/s UL"
+    ],
+    "correcta": 1,
+    "explicacion": "La pregunta pide las cifras del gráfico concreto del manual: HSDPA, 3,6 Mb/s de bajada; HSUPA, 7,2 Mb/s de bajada y 1,45 Mb/s de subida. Las tasas varían por categoría y versión. No deben confundirse con los picos de LTE ni con objetivos de 5G."
+  },
+  {
+    "id": "redes-082",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Según las cifras de referencia del manual para la primera versión de LTE (3,9G), ¿qué tecnología utiliza en el enlace descendente y cuáles son sus tasas máximas de bajada y subida?",
+    "respuestas": [
+      "WCDMA en canales de 5 MHz, hasta 14,4 Mb/s DL",
+      "TDMA/FDMA en 900 MHz, hasta 384 kb/s",
+      "OFDMA en canales de 1,4 a 20 MHz, hasta 326 Mb/s DL y 86,4 Mb/s UL",
+      "FBMC en canales de 100 MHz, hasta 10 Gb/s"
+    ],
+    "correcta": 2,
+    "explicacion": "LTE emplea OFDMA en bajada, con canales de 1,4 a 20 MHz. En el gráfico de referencia del manual sus picos son 326 Mb/s de bajada y 86,4 Mb/s de subida; son máximos de referencia, no velocidades garantizadas. A corresponde a 3G, B a generaciones GSM/GPRS y D a propuestas posteriores de 5G."
+  },
+  {
+    "id": "redes-083",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué capacidad máxima de envío de datos ofrecía la interfaz radio entre el dispositivo móvil y la estación base BTS en 2G GSM según el documento sobre el servicio WAP?",
+    "respuestas": [
+      "9,6 kb/s",
+      "64 kb/s",
+      "384 kb/s",
+      "2 Mb/s"
+    ],
+    "correcta": 0,
+    "explicacion": "En GSM de segunda generación la transferencia de datos por circuito se situaba, según el Feedback WAP, en 9,6 kb/s de referencia en la interfaz radio entre el móvil y BTS. Este ancho de banda limitado impulsó WAP y páginas WML ligeras. Las tasas mayores de las otras opciones se asocian a otros accesos o generaciones."
+  },
+  {
+    "id": "redes-084",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué tecnologías representan la generación 2,5G según el manual oficial de la UD3?",
+    "respuestas": [
+      "GSM, DECT y LTE",
+      "GPRS, EDGE y CDMA 2000 1X",
+      "HSDPA, HSUPA y LTE-Advanced",
+      "NOMA, FBMC y WiMAX"
+    ],
+    "correcta": 1,
+    "explicacion": "2,5G representa la incorporación de transmisión de paquetes y mejoras de datos sobre redes de segunda generación. En el temario agrupa GPRS, EDGE y CDMA2000 1X. GSM pertenece a 2G, HSDPA/HSUPA son evoluciones 3G y LTE-Advanced pertenece a generaciones posteriores."
+  },
+  {
+    "id": "redes-085",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En la misma pila de protocolos WAP, ¿a qué nivel equivale WTP (Wireless Transaction Protocol)?",
+    "respuestas": [
+      "Nivel de Transacción (TCP / UDP)",
+      "Nivel de Aplicación (HTML / RFC-822)",
+      "Nivel de Red (Ethernet / ATM)",
+      "Nivel de Sesión (HTTP / FTP)"
+    ],
+    "correcta": 0,
+    "explicacion": "WTP (Wireless Transaction Protocol) ofrece servicios de transacción ligera entre cliente y pasarela WAP. La tabla de equivalencias del curso lo vincula con TCP/UDP. WAE corresponde al entorno de aplicación y WSP al servicio de sesión. Ethernet, ATM y otras tecnologías de portador no son WTP."
+  },
+  {
+    "id": "redes-086",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Cómo se desdobla lógicamente la interfaz Iu entre el RNC y el núcleo de red en UMTS?",
+    "respuestas": [
+      "En S1-MME y S1-U",
+      "En Iu-CS (dominio de circuitos) e Iu-PS (dominio de paquetes)",
+      "En Gn y Gi",
+      "En X2 y LTE-Uu"
+    ],
+    "correcta": 1,
+    "explicacion": "UMTS mantiene dominios de circuitos y paquetes. Desde el RNC, Iu-CS conecta al núcleo CS (voz por circuitos) e Iu-PS al núcleo PS (datos por paquetes). S1-MME/S1-U y X2 son de LTE; Gn y Gi son interfaces de la arquitectura de paquetes GPRS."
+  },
+  {
+    "id": "redes-087",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Según los objetivos técnicos de 5G recogidos en la guía (no garantías para cada conexión), ¿qué intervalo de velocidad real y latencia objetivo se cita?",
+    "respuestas": [
+      "326 Mb/s teóricos y 50 ms de latencia",
+      "100 Mb/s en baja movilidad y 20 ms de latencia",
+      "14,4 Mb/s reales y 100 ms de latencia",
+      "Velocidades reales (no máximos teóricos) de 1 a 10 Gb/s y latencia de 1 ms"
+    ],
+    "correcta": 3,
+    "explicacion": "La guía cita como objetivos del 5G velocidades de 1 a 10 Gb/s y latencia de 1 ms. Describe metas de prestaciones para determinados escenarios, no una garantía permanente para todos los usuarios. A, B y C combinan cifras de tecnologías y generaciones anteriores."
+  },
+  {
+    "id": "redes-088",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué misión cumple la interfaz X2 que conecta opcionalmente dos eNodeB entre sí en E-UTRAN?",
+    "respuestas": [
+      "Autenticar al usuario frente al HSS",
+      "Intercambiar señalización para reducir interferencias y transferir tráfico de usuario durante un handover",
+      "Conectar el P-GW con redes externas de Internet",
+      "Transportar mensajes SMS sobre la red SS7"
+    ],
+    "correcta": 1,
+    "explicacion": "X2 enlaza eNodeB vecinos para coordinar funciones de radio, gestionar interferencias y transferir datos durante traspasos. La señalización de control hacia el núcleo usa S1-MME; el acceso a redes externas corresponde a P-GW. SS7 no define la interfaz X2."
+  },
+  {
+    "id": "redes-089",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Un teléfono móvil GPRS que solo puede estar conectado a GSM o GPRS en cada instante, suspendiendo un servicio mientras usa el otro y reanudándolo automáticamente al terminar, pertenece a:",
+    "respuestas": [
+      "Clase A",
+      "Clase B",
+      "Clase C",
+      "Clase D"
+    ],
+    "correcta": 1,
+    "explicacion": "La clase B permite registrar ambos servicios, pero no utilizarlos simultáneamente: suspende GPRS durante el uso de GSM y lo reanuda automáticamente. Clase A admite funcionamiento simultáneo; clase C exige cambio manual de modo. La guía no contempla una clase D en esta clasificación."
+  },
+  {
+    "id": "redes-090",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Requiere la red GPRS crear una base de datos de abonados exclusiva e independiente de GSM?",
+    "respuestas": [
+      "No, los abonados GPRS se definen en los nodos HLR y AuC existentes",
+      "Sí, requiere obligatoriamente un servidor PCRF separado",
+      "Sí, los abonados se definen únicamente en el GGSN",
+      "Sí, se almacena toda la suscripción en el BSC"
+    ],
+    "correcta": 0,
+    "explicacion": "GPRS aprovecha HLR y AuC de GSM, incorporando la información de suscripción y autenticación necesaria para el servicio de paquetes. No requiere duplicar una base de datos de abonados: GGSN y BSC tienen funciones distintas, y PCRF es un elemento de políticas de redes posteriores."
+  },
+  {
+    "id": "redes-091",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué dos nuevos nodos de paquetes introduce la arquitectura 2,5G GPRS sobre la red GSM?",
+    "respuestas": [
+      "RNC y Nodo-B",
+      "MME y S-GW",
+      "eNodeB y PCRF",
+      "SGSN y GGSN"
+    ],
+    "correcta": 3,
+    "explicacion": "GPRS añade el SGSN (gestiona acceso, ubicación y tráfico de paquetes del abonado) y el GGSN (pasarela hacia redes externas de datos). Reutiliza buena parte del acceso GSM existente. RNC y Nodo-B pertenecen a UMTS; MME, S-GW, eNodeB y PCRF a LTE/EPS."
+  },
+  {
+    "id": "redes-092",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué modificación principal requiere un Nodo-B de 3G para migrar a 3,5G HSDPA (3GPP Release 5)?",
+    "respuestas": [
+      "Modificar la tarjeta de canal del Nodo-B para soportar modulación 16-QAM y procesado de bloques",
+      "Eliminar el RNC y conectarse directamente al MME",
+      "Sustituir WCDMA por NOMA en banda milimétrica",
+      "Cambiar todos los terminales R99 porque son incompatibles"
+    ],
+    "correcta": 0,
+    "explicacion": "HSDPA introduce un canal descendente de alta velocidad y técnicas como 16-QAM; según el manual, la adaptación principal se realiza en la tarjeta de canal del Nodo-B. Se mantiene la arquitectura UTRAN y la compatibilidad con los terminales Release 99. Quitar el RNC corresponde a una evolución posterior."
+  },
+  {
+    "id": "redes-093",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En el procedimiento de cancelación de localización (Detach) en GPRS, ¿quién ordena al SGSN antiguo que borre todos los datos del abonado?",
+    "respuestas": [
+      "El GGSN",
+      "El propio abonado directamente al SGSN antiguo",
+      "La BTS",
+      "El HLR"
+    ],
+    "correcta": 3,
+    "explicacion": "En la cancelación de localización recogida por el manual, el HLR ordena al SGSN anterior eliminar los datos que mantenía del abonado. Así se evita conservar un registro obsoleto. GGSN actúa hacia redes externas y BTS ofrece acceso radio; ninguno sustituye al HLR en este procedimiento."
+  },
+  {
+    "id": "redes-094",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Cuál es el orden correcto de los primeros pasos en la actualización de localización (Attach) en GPRS?",
+    "respuestas": [
+      "El GGSN asigna IP el abonado apaga el terminal el HLR borra el perfil",
+      "El HLR llama al abonado el BSC abre un circuito de voz el GGSN responde",
+      "El abonado avisa nueva posición el nuevo SGSN avisa al HLR el HLR envía los datos GPRS al SGSN",
+      "El SGSN antiguo envía los paquetes al P-GW el MME autentica al usuario"
+    ],
+    "correcta": 2,
+    "explicacion": "En la secuencia descrita, el terminal comunica su nueva ubicación al SGSN. El nuevo SGSN informa al HLR, y éste le proporciona los datos de suscripción GPRS para actualizar el registro. Las demás opciones invierten el flujo o introducen entidades de LTE (P-GW/MME) inexistentes en la arquitectura GPRS."
+  },
+  {
+    "id": "redes-095",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En la arquitectura de acceso 3G (UTRAN), ¿qué interfaz conecta los Nodos-B con su RNC y a qué interfaz de GSM equivale?",
+    "respuestas": [
+      "Interfaz Iur, equivalente a Gb",
+      "Interfaz S1-U, equivalente a A",
+      "Interfaz Uu, equivalente a Gi",
+      "Interfaz Iub, equivalente a Abis"
+    ],
+    "correcta": 3,
+    "explicacion": "Iub conecta un Nodo-B con su controlador RNC, de forma análoga a Abis entre BTS y BSC en GSM. Iur enlaza RNC distintos; Uu es la interfaz radio del equipo de usuario y S1-U pertenece a LTE. La equivalencia funcional se establece por los extremos conectados."
+  },
+  {
+    "id": "redes-096",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué sustituye la técnica Zero-tail DFT-S-OFDM propuesta en el entorno 5G?",
+    "respuestas": [
+      "Al nodo P-GW del núcleo EPC",
+      "A la tarjeta SIM física del terminal",
+      "A la interfaz Iur entre RNC",
+      "Al prefijo cíclico en la modulación OFDM"
+    ],
+    "correcta": 3,
+    "explicacion": "Zero-tail DFT-S-OFDM busca sustituir el prefijo cíclico por una cola de señal próxima a cero para tratar la dispersión temporal y preservar el comportamiento de las subportadoras. Se estudia como propuesta de forma de onda; no reemplaza nodos del núcleo, tarjetas SIM o interfaces UTRAN."
+  },
+  {
+    "id": "redes-097",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En la separación de planos de la interfaz S1 en LTE, ¿qué conecta cada subinterfaz?",
+    "respuestas": [
+      "S1-MME conecta el eNodeB con el S-GW (usuario) y S1-U con el MME (control)",
+      "S1-MME conecta dos eNodeB y S1-U conecta el UE con la BTS",
+      "S1-MME conecta el eNodeB con el MME (plano de control) y S1-U con el S-GW (plano de usuario)",
+      "S1-MME y S1-U conectan ambos el P-GW con el PCRF"
+    ],
+    "correcta": 2,
+    "explicacion": "S1 se separa en dos planos: S1-MME une eNodeB con MME y transporta señalización; S1-U une eNodeB con S-GW y transporta los paquetes de usuario. X2 es la interfaz entre eNodeB. A intercambia los planos; B y D conectan elementos ajenos a S1."
+  },
+  {
+    "id": "redes-098",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Dentro de las interfaces definidas por IMT-2000 (3G), ¿cuál corresponde a W-CDMA / UTRA-FDD utilizada por UMTS y FOMA?",
+    "respuestas": [
+      "IMT-SC",
+      "IMT-MC",
+      "IMT-DS",
+      "IMT-FT"
+    ],
+    "correcta": 2,
+    "explicacion": "IMT-DS (Direct Sequence) es la interfaz de la familia IMT-2000 relacionada con W-CDMA/UTRA-FDD, empleada por UMTS y FOMA. IMT-SC se asocia a EDGE, IMT-MC a CDMA2000 e IMT-FT a DECT; son otras interfaces de acceso radio."
+  },
+  {
+    "id": "redes-099",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En 4G LTE, ¿por qué el S-GW aísla al P-GW de la movilidad de los dispositivos cuando cambian de eNodeB?",
+    "respuestas": [
+      "Porque el P-GW solo procesa señalización SS7 de voz",
+      "Porque hay pocos P-GW en la red y no soportarían todo el tráfico de gestión de los cambios de celda",
+      "Porque el S-GW es quien asigna todas las direcciones IP públicas de Internet",
+      "Porque el S-GW sustituye al HSS en la base de datos maestra"
+    ],
+    "correcta": 1,
+    "explicacion": "El S-GW actúa como anclaje de movilidad para los cambios de eNodeB: conserva la ruta de usuario hacia el P-GW mientras se actualiza el tramo hacia la estación base. Esto limita las actualizaciones que el P-GW debe gestionar. La asignación IP y los datos de suscripción corresponden a otros nodos."
+  },
+  {
+    "id": "redes-100",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En la tabla de equivalencias entre TCP/IP y la pila WAP, ¿qué protocolo WAP corresponde al nivel de Seguridad (equivalente a SSL/TLS)?",
+    "respuestas": [
+      "WSP",
+      "WTP",
+      "WDP",
+      "WTLS"
+    ],
+    "correcta": 3,
+    "explicacion": "WTLS (Wireless Transport Layer Security) aporta seguridad al entorno WAP y se compara con SSL/TLS en la tabla de la guía. WSP gestiona sesiones; WTP transacciones; WDP ofrece el servicio de datagramas. Que WTLS tenga «Transport» en el nombre no lo convierte en el protocolo de aplicación."
+  },
+  {
+    "id": "redes-101",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Según los requisitos oficiales IMT-Advanced (UIT, 2008) para considerar una red como 4G pura, ¿qué ancho de canal y eficiencia espectral pico exige?",
+    "respuestas": [
+      "Canales de hasta 5 MHz y 2 bit/s/Hz",
+      "Canales de 20 MHz y 5 bit/s/Hz DL",
+      "Canales de 10 MHz y 10 bit/s/Hz UL",
+      "Canales de más de 40 MHz y eficiencia pico de 15 bit/s/Hz en DL y 6,75 bit/s/Hz en UL"
+    ],
+    "correcta": 3,
+    "explicacion": "IMT-Advanced fija, en la descripción del curso, canales de más de 40 MHz y eficiencias espectrales pico de 15 bit/s/Hz en bajada y 6,75 bit/s/Hz en subida. La eficiencia mide bits por segundo por cada Hz de ancho de banda. Las alternativas no contienen simultáneamente esos tres parámetros."
+  },
+  {
+    "id": "redes-102",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En las redes 2G GSM, ¿sobre qué red se enviaban los mensajes SMS y cuál era su limitación clásica de tamaño?",
+    "respuestas": [
+      "Sobre la red IP externa, limitados a 512 bytes",
+      "Sobre la red de señalización SS7, limitados a 160 caracteres de 7 bits",
+      "Sobre el GGSN, limitados a 256 caracteres UTF-8",
+      "Sobre la interfaz X2, limitados a 140 caracteres de 16 bits"
+    ],
+    "correcta": 1,
+    "explicacion": "Los SMS clásicos utilizaban la red de señalización SS7 y codificaban mensajes de hasta 160 caracteres con el alfabeto de 7 bits. No exigían una sesión de Internet IP ni un contexto GPRS, y X2 corresponde a LTE. No confundir caracteres de 7 bits con octetos de 8 bits."
+  },
+  {
+    "id": "redes-103",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué interfaz de la red de acceso UTRAN no tiene equivalente en GSM y permite soportar traspasos suaves (Soft-Handover) entre estaciones base de distintos RNC?",
+    "respuestas": [
+      "Iur",
+      "Iub",
+      "Iu-CS",
+      "Iu-PS"
+    ],
+    "correcta": 0,
+    "explicacion": "Iur comunica directamente dos RNC de la UTRAN y facilita el soft-handover cuando las estaciones base dependen de controladores diferentes. No tiene equivalente directo en GSM. Iub enlaza Nodo-B con RNC; Iu-CS e Iu-PS conectan con los dominios del núcleo."
+  },
+  {
+    "id": "redes-104",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Según la descripción del establecimiento de contexto PDP del manual, ¿cómo se resuelve el APN para alcanzar la pasarela de paquetes?",
+    "respuestas": [
+      "A un código ortogonal CDMA único",
+      "Mediante DNS, que permite resolver el nombre asociado al APN a una dirección IP",
+      "A una frecuencia exclusiva en la banda de 1800 MHz",
+      "A un canal de voz en la red PSTN"
+    ],
+    "correcta": 1,
+    "explicacion": "El APN identifica la red de paquetes a la que se desea acceder y permite resolver la pasarela asociada mediante DNS. No es un código de radio, una banda de frecuencia ni un canal de voz. Esta pregunta se refiere al procedimiento de contexto PDP, no a la asignación de la dirección IP del terminal."
+  },
+  {
+    "id": "redes-105",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En la arquitectura EPS de 4G, ¿qué diferencia clave presenta la red de acceso E-UTRAN respecto a GSM y UMTS?",
+    "respuestas": [
+      "Concentra toda la funcionalidad de acceso en un único nodo (eNodeB), eliminando los controladores BSC y RNC",
+      "Introduce un controlador central RNC-4G obligatorio entre eNodeB y MME",
+      "Separa las antenas BTS de los controladores BSC mediante la interfaz Abis",
+      "Utiliza exclusivamente conmutación de circuitos sobre Iu-CS"
+    ],
+    "correcta": 0,
+    "explicacion": "E-UTRAN concentra en eNodeB las funciones de estación base y gran parte del control radio que antes se repartían entre BTS/BSC o Nodo-B/RNC. Reduce la jerarquía y conecta con EPC. Iu-CS y Abis identifican arquitecturas previas; no existe un controlador RNC-4G obligatorio en este esquema."
+  },
+  {
+    "id": "redes-106",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué elemento del entorno 4G asigna las direcciones IP a cada usuario, actúa de frontera hacia Internet/IMS y genera la información para tarificación?",
+    "respuestas": [
+      "MME",
+      "S-GW",
+      "P-GW",
+      "eNodeB"
+    ],
+    "correcta": 2,
+    "explicacion": "P-GW es la pasarela a redes de datos externas como Internet e IMS; asigna la dirección IP, aplica funciones de acceso y genera datos de tarificación. MME controla señalización y movilidad, S-GW encamina tráfico de usuario y eNodeB ofrece acceso radio."
+  },
+  {
+    "id": "redes-107",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué elemento de 4G es la evolución directa del HLR para almacenar los datos estáticos y servicios contratados de los usuarios?",
+    "respuestas": [
+      "PCRF",
+      "MME",
+      "VLR",
+      "HSS"
+    ],
+    "correcta": 3,
+    "explicacion": "HSS (Home Subscriber Server) mantiene información de suscripción, perfiles y servicios del abonado; en el temario evoluciona el HLR. MME gestiona el control de movilidad, PCRF políticas y tarificación, y VLR pertenece a arquitecturas anteriores."
+  },
+  {
+    "id": "redes-108",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué técnica propuesta en 5G emplea bancos de filtros para reducir las interferencias en canales adyacentes?",
+    "respuestas": [
+      "NOMA",
+      "TDMA",
+      "FBMC (Filter Bank Multi Carrier)",
+      "16-QAM"
+    ],
+    "correcta": 2,
+    "explicacion": "FBMC (Filter Bank Multi Carrier) utiliza bancos de filtros para mejorar la localización espectral de subportadoras y reducir interferencias adyacentes. NOMA separa usuarios mediante potencia, TDMA mediante turnos y QAM es una técnica de modulación. La pregunta se refiere a propuestas descritas en el manual."
+  },
+  {
+    "id": "redes-109",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En el núcleo compartido de 3G, ¿qué elemento contiene la información necesaria para autenticar al usuario y cifrar la comunicación sobre el trayecto de radio?",
+    "respuestas": [
+      "EIR",
+      "GGSN",
+      "AuC",
+      "RNC"
+    ],
+    "correcta": 2,
+    "explicacion": "El AuC (Authentication Center) gestiona datos y material de autenticación del abonado y de seguridad del enlace radio. EIR se refiere a identificación de equipos; GGSN es la pasarela de datos y RNC controla acceso radio. No deben confundirse el usuario autenticado y el terminal identificado."
+  },
+  {
+    "id": "redes-110",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿A qué Release de 3GPP corresponde la especificación 4,5G (LTE-Advanced Pro) aprobada a finales de 2015 y qué incremento de velocidad aporta?",
+    "respuestas": [
+      "Release 13, con incrementos de hasta un 30 % sobre 4G al usar distintas bandas simultáneamente",
+      "Release 5, con velocidades de hasta 14,4 Mb/s",
+      "Release 99, manteniendo el núcleo GSM/GPRS",
+      "Release 8, limitada a 20 MHz y sin agregación de portadoras"
+    ],
+    "correcta": 0,
+    "explicacion": "LTE-Advanced Pro, también denominado 4,5G en el manual, corresponde a Release 13 y amplía la capacidad mediante agregación y uso simultáneo de distintas bandas. La guía cita aumentos de hasta el 30 %. Release 5 se asocia a HSDPA, Release 99 a UMTS y Release 8 a LTE inicial."
+  },
+  {
+    "id": "redes-111",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Según el escenario histórico de GPRS en España descrito en la guía (Movistar, Vodafone y Orange), ¿qué afirmación es correcta respecto al uso de frecuencias?",
+    "respuestas": [
+      "Tienen canales fijos exclusivos en 2,4 GHz para GPRS",
+      "Usan GSM900 solo para datos porque tiene menor penetración interior",
+      "Alternan GSM900 y GSM1800 (DCS) según congestión, priorizando 900 MHz para voz por su mejor penetración interior",
+      "Utilizan bandas milimétricas entre 6 y 100 GHz"
+    ],
+    "correcta": 2,
+    "explicacion": "En el escenario GSM histórico descrito, los operadores combinaban GSM900 y DCS1800 según disponibilidad y congestión. La banda de 900 MHz presenta mejor penetración en interiores y la guía indica prioridad para voz. No son canales exclusivos GPRS ni bandas Wi-Fi o milimétricas."
+  },
+  {
+    "id": "redes-112",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Según el manual oficial (pág. 41), ¿cuáles son los tres elementos que propiamente se denominan EPC dentro de la red troncal 4G?",
+    "respuestas": [
+      "MME, S-GW y P-GW",
+      "BTS, BSC y MSC",
+      "Nodo-B, RNC y GGSN",
+      "eNodeB, HSS y WAP Gateway"
+    ],
+    "correcta": 0,
+    "explicacion": "En la delimitación del manual, MME, S-GW y P-GW son los tres nodos propiamente denominados EPC. HSS y PCRF completan el entorno de abonados y políticas. BTS/BSC/MSC corresponden a GSM y Nodo-B/RNC a UMTS; eNodeB es parte del acceso radio."
+  },
+  {
+    "id": "redes-113",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué función NO corresponde al SGSN en el dominio PS de 3G?",
+    "respuestas": [
+      "Control de acceso (registro, autenticación y control de admisión)",
+      "Administración de ubicación y paging",
+      "Administración de rutas hacia el GGSN",
+      "Interfaz directa frontera con redes externas como Internet o IMS"
+    ],
+    "correcta": 3,
+    "explicacion": "SGSN se ocupa del registro, control de acceso, localización, paging y encaminamiento de paquetes del abonado hacia el GGSN. El GGSN, en cambio, es la frontera con redes externas de paquetes. Como se pide identificar la función que NO realiza SGSN, D es la opción correcta."
+  },
+  {
+    "id": "redes-114",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Cuál es una característica definitoria del núcleo EPC (Evolved Packet Core) en 4G frente a 2,5G y 3G?",
+    "respuestas": [
+      "Mantiene un dominio CS paralelo para llamadas de voz tradicionales con conectividad directa a la PSTN",
+      "Utiliza exclusivamente protocolo X.25 sobre circuitos virtuales ATM",
+      "Sustituye el HLR por el BSC para almacenar las claves de cifrado",
+      "Es un núcleo totalmente basado en paquetes IP (equivalente al dominio PS) sin conectividad directa con la PSTN"
+    ],
+    "correcta": 3,
+    "explicacion": "EPC se basa en paquetes IP y no mantiene un núcleo CS paralelo como el de GSM/UMTS. Los servicios multimedia y la voz pueden apoyarse en IMS, y el interworking con la telefonía tradicional necesita pasarelas. X.25 y BSC no definen el núcleo LTE/EPS."
+  },
+  {
+    "id": "redes-115",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué técnica propuesta para 5G utiliza el dominio de la potencia para separar a los usuarios sin exigir ortogonalidad estricta?",
+    "respuestas": [
+      "FBMC",
+      "NOMA (Non Orthogonal Multiple Access)",
+      "Zero-tail DFT-S-OFDM",
+      "WCDMA"
+    ],
+    "correcta": 1,
+    "explicacion": "NOMA (Non Orthogonal Multiple Access) puede separar usuarios en el dominio de potencia y compartir recursos tiempo-frecuencia sin ortogonalidad estricta. FBMC usa bancos de filtros; Zero-tail DFT-S-OFDM modifica la estructura de la señal; WCDMA corresponde a UMTS. La guía presenta NOMA como técnica propuesta."
+  },
+  {
+    "id": "redes-116",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Cuál es la función principal de la pasarela WAP (WAP Gateway) en la arquitectura de comunicaciones WAP?",
+    "respuestas": [
+      "Asignar direcciones IPv6 dinámicas a los terminales 4G",
+      "Sustituir al HLR en la autenticación de tarjetas SIM",
+      "Adaptar y traducir el lenguaje HTML de las webs al lenguaje ligero WML",
+      "Conmutar circuitos de voz hacia la red telefónica fija RTB"
+    ],
+    "correcta": 2,
+    "explicacion": "La pasarela WAP adapta el contenido de Internet para terminales con poca memoria, pantallas pequeñas y enlaces lentos; en la descripción del temario traduce HTML a WML y adapta los protocolos. Asignar IP, autenticar SIM y conmutar circuitos son tareas de otros elementos."
+  },
+  {
+    "id": "redes-117",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Dentro de las técnicas de 4,5G, ¿qué permite LAA (Licensed Assisted Access)?",
+    "respuestas": [
+      "Eliminar las estaciones base eNodeB en zonas urbanas",
+      "Combinar el espectro móvil licenciado con recursos de radio en bandas sin licencia, como las compartidas con Wi-Fi",
+      "Sustituir la fibra óptica del núcleo por enlaces satélite GEO",
+      "Transmitir únicamente SMS a 160 caracteres sobre SS7"
+    ],
+    "correcta": 1,
+    "explicacion": "LAA permite ampliar los recursos de transmisión de LTE mediante espectro no licenciado con apoyo del espectro licenciado. En el temario aparece como mecanismo de convivencia con las bandas utilizadas por Wi-Fi. No sustituye las estaciones base ni el transporte de fibra, y no está restringido a SMS."
+  },
+  {
+    "id": "redes-118",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "Además de la velocidad y la latencia, ¿qué metas de capacidad, dispositivos y energía fija el 5G frente a generaciones previas?",
+    "respuestas": [
+      "1.000× ancho de banda por área, 10–100× dispositivos conectados y reducción del 90 % del consumo energético de red",
+      "10× ancho de banda por área, 2× dispositivos y aumento del 50 % del consumo energético",
+      "100× ancho de banda por área, 1.000× dispositivos y reducción del 10 % energético",
+      "50 % de disponibilidad y 80 % de cobertura máxima"
+    ],
+    "correcta": 0,
+    "explicacion": "El temario presenta metas de capacidad de 1.000 veces el ancho de banda por área, de 10 a 100 veces el número de dispositivos y una reducción del 90 % del consumo energético de red. Son objetivos de diseño; las otras opciones alteran las magnitudes o confunden disponibilidad y cobertura."
+  },
+  {
+    "id": "redes-119",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "¿Qué otra técnica de transmisión forma parte del conjunto de avances de 4,5G (LTE-Advanced Pro) orientados a IoT de banda estrecha y automoción?",
+    "respuestas": [
+      "IMT-FT (DECT) y WML",
+      "X.25 y conmutación de circuitos RTB",
+      "NB-IoT (Narrow Band IoT) y V2X (Vehicle to Everything)",
+      "GSM900 y pasarela WAP"
+    ],
+    "correcta": 2,
+    "explicacion": "NB-IoT está orientada a dispositivos de Internet de las cosas de banda estrecha; V2X proporciona comunicaciones entre vehículos y su entorno. Son tecnologías recogidas en los avances de LTE-Advanced Pro del temario. DECT, WAP y la conmutación de circuitos pertenecen a otros contextos."
+  },
+  {
+    "id": "redes-120",
+    "unidad": "3",
+    "tema": "Acceso Móvil de Banda Ancha",
+    "pregunta": "En la activación de contexto PDP en GPRS/UMTS, ¿qué elemento comprueba si el abonado tiene permisos suficientes para acceder al APN solicitado?",
+    "respuestas": [
+      "El GGSN",
+      "La BTS",
+      "El EIR",
+      "El GMSC"
+    ],
+    "correcta": 0,
+    "explicacion": "La secuencia de activación PDP del manual presenta al SGSN informando al GGSN, que comprueba las condiciones de acceso al APN. La BTS proporciona acceso radio, EIR identifica equipos y GMSC conecta el dominio de voz con redes externas. Ninguno tiene la función que pregunta ese paso del procedimiento."
+  },
+  {
+    "id": "redes-121",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "Según la Recomendación UIT-T Y.2001, ¿cuál es un principio definitorio de las redes NGN?",
+    "respuestas": [
+      "Integración vertical exclusiva de voz sobre conmutación de circuitos TDM",
+      "Separación de las funciones de servicio respecto a las tecnologías de transporte basadas en paquetes con QoS",
+      "Sustitución obligatoria de IP por ATM en toda la capa de transporte",
+      "Eliminación del plano de control para que la inteligencia resida solo en el terminal"
+    ],
+    "correcta": 1,
+    "explicacion": "NGN es una red basada en paquetes que soporta servicios de telecomunicaciones y múltiples transportes de banda ancha con QoS; las funciones de servicio son independientes del transporte subyacente. A describe redes verticalizadas antiguas, C exige ATM innecesariamente y D elimina un plano de control que sigue siendo relevante."
+  },
+  {
+    "id": "redes-122",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué tecnología constituye la denominada 'primera convergencia' y en qué dominio se originó?",
+    "respuestas": [
+      "NGN (Next Generation Network), originada a finales de los 90 en el dominio de las redes fijas hacia IP",
+      "IMS (IP Multimedia Subsystem), originada en 2G GSM",
+      "CWDM, originada en redes LAN Ethernet",
+      "MPLS, originada exclusivamente para telefonía analógica POTS"
+    ],
+    "correcta": 0,
+    "explicacion": "La 1.ª convergencia es NGN fijo-IP a finales de los 90 (ToIP + Best Effort). B es la 2.ª convergencia; C y D son tecnologías de transporte Nivel 1 y 2,5."
+  },
+  {
+    "id": "redes-123",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué caracteriza principalmente a IMS como 'segunda convergencia'?",
+    "respuestas": [
+      "Prohíbe la interoperabilidad con redes fijas xDSL o FTTH",
+      "Obliga a que los servicios dependan de un único fabricante de hardware",
+      "Permite controlar sesiones multimedia sobre una red convergente IP fija o móvil, abaratando y acelerando nuevos servicios",
+      "Reemplaza la fibra óptica por enlaces por satélite geoestacionario"
+    ],
+    "correcta": 2,
+    "explicacion": "IMS gestiona sesiones multimedia sobre acceso fijo/móvil y hace el despliegue más rápido y barato. A, B y D contradicen sus objetivos."
+  },
+  {
+    "id": "redes-124",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "En la comparativa de un enlace de 600 km con 16 canales, un sistema WDM frente a uno sin WDM requiere:",
+    "respuestas": [
+      "16 pares de fibra y 224 regeneradores cada 40 km",
+      "16 pares de fibra y 4 amplificadores ópticos cada 120 km",
+      "1 par de fibra y 224 amplificadores ópticos cada 40 km",
+      "1 par de fibra y 4 amplificadores ópticos colocados cada 120 km"
+    ],
+    "correcta": 3,
+    "explicacion": "El sistema WDM transporta los 16 canales por un solo par de fibra mediante longitudes de onda distintas. En un enlace de 600 km con amplificación cada 120 km, hay 600/120 - 1 = 4 puntos intermedios. Sin WDM habría 16 pares y 16 × (600/40 - 1) = 224 regeneradores en el modelo del ejercicio."
+  },
+  {
+    "id": "redes-125",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Por qué un sistema óptico WDM usando rejillas de difracción elimina el cuello de botella electrónico?",
+    "respuestas": [
+      "Porque es pasivo y cada longitud de onda soporta un canal independiente al pico de la velocidad eléctrica",
+      "Porque convierte toda la luz en señales eléctricas en cada kilómetro",
+      "Porque utiliza códigos ortogonales CDMA en el dominio eléctrico",
+      "Porque limita el ancho de banda a 4 kHz por canal"
+    ],
+    "correcta": 0,
+    "explicacion": "Las rejillas de difracción separan o combinan señales de distintas longitudes de onda sin convertir cada canal a electricidad en el propio multiplexor. Cada longitud de onda transporta su canal independiente; las capacidades se suman. B introduce conversiones innecesarias, C describe CDMA y D atribuye límites de telefonía vocal."
+  },
+  {
+    "id": "redes-126",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Cuáles son las dos ventanas de menor atenuación en la fibra óptica empleadas para largas distancias y WDM?",
+    "respuestas": [
+      "850 nm y 1.000 nm",
+      "600 nm y 700 nm",
+      "1.400 nm (Water Peak) y 1.700 nm",
+      "1.310 nm y 1.550 nm"
+    ],
+    "correcta": 3,
+    "explicacion": "1.310 nm (2.ª ventana) y 1.550 nm (3.ª ventana) presentan las menores atenuaciones. A es 1.ª ventana (mayor pérdida); B es luz visible fuera de ventanas; C es el pico de agua."
+  },
+  {
+    "id": "redes-127",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué es el 'pico de agua' (Water Peak) y qué banda óptica habilitan las fibras 'zero water peak'?",
+    "respuestas": [
+      "Un amplificador submarino situado en la Banda C",
+      "Una técnica de conmutación MPLS en Banda L",
+      "Un máximo de atenuación en torno a 1.400 nm cuya eliminación permite utilizar la Banda E (1.360-1.460 nm)",
+      "La pérdida por división en redes Broadcast-and-Select en Banda O"
+    ],
+    "correcta": 2,
+    "explicacion": "El Water Peak (~1.400 nm) eleva la atenuación en la Banda E; las fibras zero water peak lo suprimen habilitando dicha banda. A, B y D son incorrectas."
+  },
+  {
+    "id": "redes-128",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "En el diseño de transporte CWDM descrito en el temario, ¿qué dos limitaciones se destacan frente a DWDM?",
+    "respuestas": [
+      "Solo funciona en cable coaxial y no supera 10 Mb/s",
+      "Es una norma propietaria sin estandarización UIT-T",
+      "Requiere exactamente 160 canales y solo opera en Banda U",
+      "Alcance de referencia de hasta 80 km sin amplificación y máximo de 18 canales por fibra"
+    ],
+    "correcta": 3,
+    "explicacion": "La comparativa de la guía atribuye a CWDM (G.694.2) un alcance típico de hasta 80 km sin amplificadores y un máximo de 18 canales. DWDM usa un espaciado más estrecho, más canales y amplificación óptica para grandes distancias. A confunde el medio, B la estandarización y C atribuye a CWDM cifras de DWDM. Los límites son los del diseño de referencia descrito."
+  },
+  {
+    "id": "redes-129",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Cuál es la capacidad agregada máxima citada en el temario para DWDM con 160 longitudes de onda a OC-768 (40 Gb/s)?",
+    "respuestas": [
+      "6,4 Tb/s",
+      "40 Gb/s",
+      "320 Gb/s",
+      "1,6 Tb/s"
+    ],
+    "correcta": 0,
+    "explicacion": "La capacidad agregada es el número de longitudes de onda multiplicado por el caudal por canal: 160 × 40 Gb/s = 6.400 Gb/s = 6,4 Tb/s en unidades decimales. B es un único canal, C equivale a solo 8 canales de 40 Gb/s y D a 160 canales de 10 Gb/s."
+  },
+  {
+    "id": "redes-130",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué espaciado típico de canales presenta DWDM según el manual de la UD4?",
+    "respuestas": [
+      "De 20 nm a 50 nm",
+      "De 100 nm a 200 nm",
+      "De 0,4 nm a 4 nm (50 GHz a 500 GHz)",
+      "De 4,3125 kHz por subportadora"
+    ],
+    "correcta": 2,
+    "explicacion": "DWDM usa canales estrechos de 0,4 a 4 nm (50-500 GHz). A es CWDM (~20 nm); B es rango de banda completa; D es DMT/ADSL (UD2)."
+  },
+  {
+    "id": "redes-131",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué tres problemas de las redes Broadcast-and-Select impiden su escalabilidad a redes WAN?",
+    "respuestas": [
+      "Exceso de amplificadores EDFA, cifrado débil y uso de IPv6",
+      "Retardo de 500 ms por satélite y efecto embudo coaxial",
+      "Incompatibilidad con fibra monomodo y dependencia de MPLS",
+      "Falta de reutilización de longitud de onda, pérdidas de potencia por división y falta de escalabilidad"
+    ],
+    "correcta": 3,
+    "explicacion": "En Broadcast-and-Select un acoplador en estrella distribuye la potencia óptica a todos los receptores. Una longitud de onda no se reutiliza simultáneamente de forma independiente, y dividir la potencia entre muchos nodos incrementa las pérdidas. Estos límites impiden escalar bien a WAN. A, B y C introducen problemas de otras tecnologías."
+  },
+  {
+    "id": "redes-132",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué dispositivo óptico constituye los nodos de una red Wavelength Routed WDM?",
+    "respuestas": [
+      "DSLAM Ethernet",
+      "Acoplador pasivo en estrella exclusivamente",
+      "SoftSwitch MGCF",
+      "WXC (Wavelength Crossconnect) / WSXC"
+    ],
+    "correcta": 3,
+    "explicacion": "Las redes Wavelength Routed usan WXC/WSXC para conmutar lambdas entre fibras. A es acceso cobre (UD2); B es B&S; C es control NGN."
+  },
+  {
+    "id": "redes-133",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿En qué capa del modelo OSI opera MPLS (RFC 3031) y por qué?",
+    "respuestas": [
+      "En Nivel 1 físico, modulando láseres en Banda C",
+      "En Nivel 7 de aplicación, junto con SIP y SDP",
+      "En Nivel 2,5 (entre enlace L2 y red L3), siendo independiente del protocolo de Nivel 2",
+      "Exclusivamente sobre Nivel 2 ATM con celdas de 53 bytes"
+    ],
+    "correcta": 2,
+    "explicacion": "MPLS se sitúa en Nivel 2,5 entre L2 y L3 y opera sobre cualquier L2 (Ethernet, ATM, DWDM). A, B y D son falsas."
+  },
+  {
+    "id": "redes-134",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué tamaño total tiene una cabecera MPLS estándar y cuántos bits dedica al campo de etiqueta (Label)?",
+    "respuestas": [
+      "32 bits totales, con 20 bits para la etiqueta",
+      "64 bits totales, con 32 bits para la etiqueta",
+      "20 bits totales, con 8 bits para la etiqueta",
+      "32 bits totales, con 8 bits para la etiqueta y 20 para TTL"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada entrada de la pila MPLS ocupa 32 bits: 20 de etiqueta, 3 de clase de tráfico (EXP/TC), 1 de fondo de pila (S) y 8 de TTL. La longitud total es 20 + 3 + 1 + 8 = 32 bits, no 32 bits de etiqueta. B, C y D alteran el reparto."
+  },
+  {
+    "id": "redes-135",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "En la cabecera MPLS, ¿qué indica el bit S (Bottom of Stack) cuando vale 1?",
+    "respuestas": [
+      "Que el paquete debe descartarse por TTL agotado",
+      "Que el router debe aplicar la operación PUSH obligatoriamente",
+      "Que el tráfico pertenece a la clase QCI 1",
+      "Que esa etiqueta es la última de la pila (fondo de la pila LIFO)"
+    ],
+    "correcta": 3,
+    "explicacion": "S es el indicador de fondo de pila; cuando vale 1 señala la última etiqueta antes del paquete encapsulado. El TTL regula la vida del paquete, PUSH apila una nueva etiqueta y QCI clasifica la calidad en un contexto distinto. Ninguno de estos conceptos equivale al bit S."
+  },
+  {
+    "id": "redes-136",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Cuál es la diferencia física y funcional entre un LER y un LSR en una red MPLS?",
+    "respuestas": [
+      "El LER es un conmutador óptico WXC y el LSR es un servidor HSS",
+      "Son físicamente dispositivos incompatibles de fabricantes distintos",
+      "El LER solo hace SWAP y el LSR solo hace PUSH",
+      "Pueden ser el mismo tipo de equipo configurado de modo distinto: el LER actúa en el borde (pone o quita etiquetas) y el LSR conmuta etiquetas en tránsito"
+    ],
+    "correcta": 3,
+    "explicacion": "LER y LSR distinguen principalmente roles en una red MPLS, no fabricantes ni equipos físicamente incompatibles. Un LER de entrada introduce etiquetas y uno de salida las retira; un LSR de tránsito examina y cambia etiquetas para reenviar paquetes. C invierte las funciones y A confunde MPLS con otros planos de red."
+  },
+  {
+    "id": "redes-137",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué afirmación es VERDADERA respecto a un LSP (Label Switched Path)?",
+    "respuestas": [
+      "Es siempre bidireccional para ida y vuelta",
+      "No admite anidamiento de etiquetas",
+      "Solo puede transportar tráfico de voz analógica",
+      "Es un túnel lógico unidireccional asociado a una FEC"
+    ],
+    "correcta": 3,
+    "explicacion": "Un LSP define un camino de conmutación de etiquetas para una clase de equivalencia de reenvío (FEC) en un solo sentido. El sentido contrario requiere otro camino. Puede combinar etiquetas apiladas y transportar diferentes clases de tráfico; no equivale a un circuito analógico bidireccional."
+  },
+  {
+    "id": "redes-138",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué protocolos distribuyen etiquetas en una red MPLS según el manual de la UD4?",
+    "respuestas": [
+      "BGP y OSPF únicamente",
+      "SIP y Diameter",
+      "LDP y RSVP-TE",
+      "DHCP y TFTP"
+    ],
+    "correcta": 2,
+    "explicacion": "LDP distribuye asociaciones de etiquetas entre routers MPLS; RSVP-TE puede señalizar caminos con ingeniería de tráfico. OSPF/BGP cumplen funciones de encaminamiento (BGP también tiene extensiones, pero A no recoge la pareja del temario). SIP/Diameter se asocian a IMS; DHCP/TFTP a aprovisionamiento."
+  },
+  {
+    "id": "redes-139",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué significa el mecanismo PHP en MPLS?",
+    "respuestas": [
+      "Que el penúltimo LSR retira la última etiqueta (POP) para aliviar el procesamiento del LER de egreso",
+      "Que un servidor web PHP genera las tablas de encaminamiento IP",
+      "Que el LER de entrada apila dos etiquetas simultáneamente",
+      "Que los paquetes se envían sin cabecera IP"
+    ],
+    "correcta": 0,
+    "explicacion": "PHP (Penultimate Hop Popping) consiste en retirar la etiqueta en el penúltimo LSR del LSP antes de entregar el paquete al LER de salida. Se evita una búsqueda adicional en el router de egreso. No es el lenguaje PHP, no apila etiquetas y no elimina por sí mismo la cabecera IP."
+  },
+  {
+    "id": "redes-140",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué mecanismo MPLS permite transportar VPN de voz cuyos circuitos lógicos siguen siendo TDM?",
+    "respuestas": [
+      "Subcarrier Multiplexing",
+      "Offload hacia Wi-Fi",
+      "Broadcast-and-Select",
+      "CES (Circuit Emulation Service) a través de los LSP MPLS"
+    ],
+    "correcta": 3,
+    "explicacion": "Circuit Emulation Service permite transportar un circuito TDM sobre un túnel de paquetes MPLS manteniendo el servicio lógico del circuito. Es útil para integrar redes heredadas de voz. Subcarrier Multiplexing y Broadcast-and-Select se estudian en el transporte óptico; offload es una función de convergencia móvil."
+  },
+  {
+    "id": "redes-141",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué herramientas OAM son compatibles con equipos MPLS según la UD4?",
+    "respuestas": [
+      "Ping, TraceRoute y Ethernet OAM (continuity check, loopback, link trace)",
+      "Únicamente analizadores de espectro óptico",
+      "Solo mensajes SIP 401 y Diameter",
+      "MPLS carece por completo de capacidades OAM"
+    ],
+    "correcta": 0,
+    "explicacion": "OAM (Operations, Administration and Maintenance) proporciona herramientas para diagnosticar continuidad, alcance y trazas de los caminos. La guía cita Ping, TraceRoute y mecanismos Ethernet OAM como continuity check, loopback y link trace. No se limita a analizadores ópticos ni a señalización IMS."
+  },
+  {
+    "id": "redes-142",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Cuáles son los cuatro planos básicos de una arquitectura NGN?",
+    "respuestas": [
+      "Físico, Enlace, Red y Transporte",
+      "Acceso, Agregación, Borde y Núcleo",
+      "Acceso, Transporte, Control (núcleo) y Servicios/Aplicación",
+      "Voz, Datos, Vídeo y Movilidad"
+    ],
+    "correcta": 2,
+    "explicacion": "NGN separa acceso (entrada desde distintas tecnologías), transporte (lleva paquetes), control (establece y gestiona sesiones) y servicios/aplicaciones (ofrece funcionalidades al usuario). No es la misma clasificación que las capas OSI, las capas físicas de operador o el paquete comercial cuádruple play."
+  },
+  {
+    "id": "redes-143",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "En el plano de acceso de una red NGN, ¿qué diferencia a una pasarela MGW de una SGW?",
+    "respuestas": [
+      "MGW gestiona la carga/tráfico de usuario (voz, datos, vídeo) y SGW gestiona la señalización (SS7, SIGTRAN, Megaco, SIP)",
+      "MGW es solo para redes móviles 4G y SGW solo para satélite",
+      "SGW transporta el vídeo IPTV y MGW autentica usuarios en el HSS",
+      "No hay diferencia: ambas son sinónimos de un router MPLS"
+    ],
+    "correcta": 0,
+    "explicacion": "MGW (Media Gateway) transforma y transporta medios de usuario, como voz, datos o vídeo. SGW (Signaling Gateway) adapta la señalización de control, por ejemplo SS7 hacia una red de paquetes. Separar carga de señalización facilita la convergencia de redes; ninguna pasarela es un simple sinónimo de router MPLS."
+  },
+  {
+    "id": "redes-144",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué significa el concepto 'Cuádruple Play' (4P) en redes NGN convergentes?",
+    "respuestas": [
+      "Cuatro operadoras compartiendo una misma antena",
+      "Triple Play (voz, datos, vídeo) más movilidad desde dispositivos móviles",
+      "Multiplicar por cuatro la potencia óptica en GPON",
+      "Usar cuatro etiquetas MPLS apiladas"
+    ],
+    "correcta": 1,
+    "explicacion": "4P = voz fija/móvil, datos, vídeo y movilidad. A, C y D son distractores."
+  },
+  {
+    "id": "redes-145",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué grupo del ETSI se encarga de definir la versión convergente de IMS para dar soporte a redes fijas?",
+    "respuestas": [
+      "IEEE 802.11",
+      "IETF RFC 3031",
+      "TISPAN",
+      "W3C"
+    ],
+    "correcta": 2,
+    "explicacion": "ETSI TISPAN adapta IMS a redes fijas. A es Wi-Fi; B es MPLS; D es web."
+  },
+  {
+    "id": "redes-146",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué protocolo utiliza IMS entre el S-CSCF y el HSS para autenticación y gestión de perfiles?",
+    "respuestas": [
+      "SIP / SDP",
+      "Diameter",
+      "LDP",
+      "Megaco"
+    ],
+    "correcta": 1,
+    "explicacion": "Diameter se usa entre entidades CSCF y HSS para intercambiar información de suscripción y autenticación. SIP/SDP establece y negocia sesiones multimedia, LDP distribuye etiquetas MPLS y Megaco controla pasarelas de medios. El objetivo del enlace con HSS es obtener datos del abonado, no transportar la voz."
+  },
+  {
+    "id": "redes-147",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "En el escenario de itinerancia (roaming) descrito en el temario, ¿qué nodo IMS reside en la red visitada para reenviar la señalización hacia la red nativa?",
+    "respuestas": [
+      "S-CSCF",
+      "HSS",
+      "P-CSCF",
+      "CAMEL Gateway"
+    ],
+    "correcta": 2,
+    "explicacion": "En roaming, el P-CSCF está en la red visitada y reenvía hacia la red nativa. S-CSCF y HSS están siempre en la red nativa; D es pasarela de servicio."
+  },
+  {
+    "id": "redes-148",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué entidad IMS se encarga de autenticar al abonado, enrutar sus sesiones y desviar señalización hacia servidores de aplicación (AS/OSA/CAMEL)?",
+    "respuestas": [
+      "P-CSCF",
+      "I-CSCF",
+      "IM-MGW",
+      "S-CSCF"
+    ],
+    "correcta": 3,
+    "explicacion": "El Serving CSCF (S-CSCF) registra, autentica y ejecuta los servicios del usuario. A es entrada; B consulta salto; C es plano de usuario PSTN."
+  },
+  {
+    "id": "redes-149",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Cuál es la función del nodo I-CSCF en IMS?",
+    "respuestas": [
+      "Almacenar las claves criptográficas del usuario (sustituyendo al HLR)",
+      "Ayudar a determinar el siguiente salto SIP y localizar el S-CSCF del usuario; punto de entrada inter-red",
+      "Traducir voz PCM a paquetes RTP",
+      "Aplicar inspección profunda DPI en la interfaz IPX"
+    ],
+    "correcta": 1,
+    "explicacion": "I-CSCF (Interrogating) localiza el S-CSCF durante el registro y actúa como punto de entrada inter-red. A es HSS; C es IM-MGW; D es SBC."
+  },
+  {
+    "id": "redes-150",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "En el procedimiento de registro IMS en 14 pasos, ¿qué código SIP devuelve inicialmente el S-CSCF tras consultar al HSS antes de completar la autenticación?",
+    "respuestas": [
+      "SIP 200 OK",
+      "SIP 404 Not Found",
+      "SIP 401 No autorizado (desafío de autenticación)",
+      "SIP 180 Ringing"
+    ],
+    "correcta": 2,
+    "explicacion": "En el procedimiento del temario, el S-CSCF obtiene los vectores de autenticación del HSS y envía SIP 401 Unauthorized al terminal para desafiarlo. El UE vuelve a enviar REGISTER con la respuesta de autenticación; si es válida recibe 200 OK. 404 indica recurso no encontrado y 180 es señalización de llamada sonando."
+  },
+  {
+    "id": "redes-151",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "En el interworking de IMS con redes de circuitos (PSTN/GSM), ¿qué función cumple el MGCF?",
+    "respuestas": [
+      "Implementa el plano de usuario convirtiendo audio PCM",
+      "Implementa el plano de control traduciendo señalización SIP/SDP a SS7 (y viceversa) y controlando al IM-MGW",
+      "Sustituye al HSS en redes 4G",
+      "Asigna etiquetas MPLS en el núcleo óptico"
+    ],
+    "correcta": 1,
+    "explicacion": "MGCF controla la interconexión de IMS con redes de circuitos: traduce señalización SIP/SDP y SS7 y gobierna al IM-MGW. Este último realiza las conversiones del plano de usuario. No sustituye el HSS ni interviene en la conmutación de etiquetas MPLS."
+  },
+  {
+    "id": "redes-152",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué entidad de control NGN coordina el encaminamiento hacia o desde redes de conmutación de circuitos usando BGCF (salida) y BCF (entrada)?",
+    "respuestas": [
+      "El SoftSwitch a través de MGCF",
+      "El acoplador pasivo en estrella",
+      "El LSR penúltimo mediante PHP",
+      "El protocolo RSVP-TE"
+    ],
+    "correcta": 0,
+    "explicacion": "El SoftSwitch vía MGCF comunica con BGCF (break-out) y BCF (break-in) para tráfico hacia/desde circuitos. B, C y D no pertenecen al control NGN."
+  },
+  {
+    "id": "redes-153",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "Según la arquitectura SBC descrita en la UD4, ¿qué función avanzada de inspección de tráfico se destaca junto al routing y al control DiffServ en la interfaz IPX?",
+    "respuestas": [
+      "Multiplexación TDM síncrona",
+      "DPI (Deep Packet Inspection) para evaluar el contenido de cada paquete",
+      "Generación de lambdas DWDM en Banda E",
+      "Sustitución de las antenas eNodeB"
+    ],
+    "correcta": 1,
+    "explicacion": "La guía destaca DPI (Deep Packet Inspection), que permite analizar información de los paquetes para aplicar funciones de clasificación y políticas junto a DiffServ. No equivale a multiplexación TDM, generación de longitudes de onda ni sustitución de eNodeB. Se refiere a los SBC descritos en el temario, no a un requisito universal de todos los equipos."
+  },
+  {
+    "id": "redes-154",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "Según 3GPP TS 23.203, ¿en qué dos grandes categorías se dividen los identificadores QCI 1 a 9?",
+    "respuestas": [
+      "TDM (1-4) y FDM (5-9)",
+      "GBR (Guaranteed Bit Rate, 1-4) y Non-GBR (5-9)",
+      "CWDM (1-5) y DWDM (6-9)",
+      "LER (1-4) y LSR (5-9)"
+    ],
+    "correcta": 1,
+    "explicacion": "Para la tabla QCI 1–9 del curso, las clases 1 a 4 ofrecen GBR (tasa de bits garantizada); las clases 5 a 9 son Non-GBR y no tienen esa reserva. Es una clasificación de calidad de servicio, no de técnicas de multiplexación, redes ópticas o funciones de routers."
+  },
+  {
+    "id": "redes-155",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "En una llamada VoLTE sobre LTE/IMS, ¿qué valores QCI se emplean respectivamente para la señalización IMS y para los paquetes de voz?",
+    "respuestas": [
+      "QCI=1 para señalización IMS y QCI=5 para voz",
+      "QCI=9 para señalización IMS y QCI=6 para voz",
+      "QCI=5 para señalización IMS (Prio 1) y QCI=1 para voz conversacional (Prio 2)",
+      "QCI=3 para señalización IMS y QCI=4 para voz"
+    ],
+    "correcta": 2,
+    "explicacion": "En VoLTE los mensajes de señalización IMS usan QCI 5 (Non-GBR, prioridad 1), mientras que los paquetes de voz conversacional emplean QCI 1 (GBR, prioridad 2). Ambos tienen 100 ms de presupuesto de retardo en la tabla del curso. No confundir el identificador de clase con su prioridad o invertir voz y señalización."
+  },
+  {
+    "id": "redes-156",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "Según la tabla QCI (3GPP TS 23.203), ¿qué servicio tiene el presupuesto de retardo más estricto (50 ms)?",
+    "respuestas": [
+      "QCI 3: Gaming en tiempo real (Real Time Gaming, GBR)",
+      "QCI 1: Voz conversacional (100 ms)",
+      "QCI 2: Vídeo conversacional (150 ms)",
+      "QCI 6: Tráfico TCP / Web / Email (300 ms)"
+    ],
+    "correcta": 0,
+    "explicacion": "En el conjunto QCI 1–9 reproducido por la guía, QCI 3 (juegos en tiempo real) tiene el menor presupuesto de retardo, 50 ms. Voz conversacional (1) tiene 100 ms, vídeo (2) 150 ms y tráfico TCP/web (6) 300 ms. Se trata de presupuesto de retardo de referencia, no de latencia medida de Internet."
+  },
+  {
+    "id": "redes-157",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué es el 'Offload' en redes NGN convergentes?",
+    "respuestas": [
+      "Apagar los amplificadores EDFA durante la noche",
+      "Desviar de forma transparente para el abonado una sesión móvil saturada o en movimiento hacia redes alternativas como Wi-Fi o WiMAX",
+      "Eliminar las cabeceras IP antes de entrar en la red de acceso",
+      "Sustituir la fibra óptica por par de cobre ADSL"
+    ],
+    "correcta": 1,
+    "explicacion": "Offload desvía transparentemente la sesión a Wi-Fi/WiMAX ante saturación o movilidad manteniendo sesión y QoS vía SoftSwitch/IMS. A, C y D son falsas."
+  },
+  {
+    "id": "redes-158",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "En el procedimiento de inicio de sesión IMS (Figura 12-4), ¿qué función del P-CSCF autoriza los recursos de QoS en la red de acceso/transporte (GGSN)?",
+    "respuestas": [
+      "PDF (Policy Decision Function)",
+      "CAMEL Gateway",
+      "WXC",
+      "LDP"
+    ],
+    "correcta": 0,
+    "explicacion": "PDF (Policy Decision Function) es la función de decisión de políticas que, según la figura de la guía, interviene en el P-CSCF para autorizar recursos QoS en GPRS hacia el GGSN. CAMEL Gateway es una pasarela de servicios; WXC conmuta longitudes de onda y LDP distribuye etiquetas."
+  },
+  {
+    "id": "redes-159",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Qué significa el campo EXP (3 bits) en la cabecera MPLS?",
+    "respuestas": [
+      "Expiración temporal del túnel (TTL)",
+      "Uso experimental / Clase de servicio para QoS",
+      "Identificador del operador de telefonía fija",
+      "Número de saltos ópticos WDM"
+    ],
+    "correcta": 1,
+    "explicacion": "Los tres bits EXP, actualmente asociados a clase de tráfico (TC), permiten identificar tratamiento diferenciado de paquetes y QoS. TTL ocupa 8 bits y limita la vida del paquete. EXP no designa al operador ni mide saltos ópticos. No confundir clase de tráfico MPLS con QCI en IMS/LTE."
+  },
+  {
+    "id": "redes-160",
+    "unidad": "4",
+    "tema": "Núcleo de Red de Banda Ancha",
+    "pregunta": "¿Por qué el documento de UD4 destaca que el transporte óptico WDM ha pasado de ser solo un multiplicador de capacidad a una arquitectura de red completa?",
+    "respuestas": [
+      "Porque sustituye a HTTP y SIP en el nivel de aplicación",
+      "Porque permite el encaminamiento óptico de lightpaths (Wavelength Routed con WXC) y transparencia de protocolos en WAN",
+      "Porque solo funciona con cables coaxiales HFC",
+      "Porque elimina la necesidad de cualquier plano de control NGN"
+    ],
+    "correcta": 1,
+    "explicacion": "WDM empieza como multiplexación de canales ópticos sobre una única fibra. Wavelength Routed añade conmutadores ópticos WXC y caminos de luz (lightpaths), permitiendo reutilización de longitudes de onda, encaminamiento y transporte transparente a protocolos. No sustituye protocolos de aplicación ni prescinde del control de red."
+  }
+]

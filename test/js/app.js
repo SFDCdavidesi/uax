@@ -27,7 +27,7 @@ function show(html) {
 }
 function home() {
   show(
-    `<small>Ingeniería informática</small><h1>Elige tu asignatura</h1><p>Selecciona una asignatura para configurar tu test.</p><div class=grid>${names.map((n, i) => `<button class="box card" style="--bg:${i ? "#d6f5ef" : "#e4e4ff"};--ink:${i ? "#006c62" : "#3836ba"}" onclick="config(${i})">${art(i)}<span class=pad><strong class=title>${n}</strong><span class=meta>${catalog[i].unidades} unidades　·　${catalog[i].total} preguntas</span><span class="line go">Configurar test <span class=arrow>→</span></span></button>`).join("")}</div><footer>${catalog.reduce((sum, c) => sum + c.total, 0)} preguntas con soluciones comentadas</footer>`,
+    `<small>Ingeniería informática</small><h1>Elige tu asignatura</h1><p>Selecciona una asignatura para configurar tu test.</p><div class=grid>${names.map((n, i) => `<button class="box card" style="--bg:${i === 2 ? "#ffead6" : i ? "#d6f5ef" : "#e4e4ff"};--ink:${i === 2 ? "#993f12" : i ? "#006c62" : "#3836ba"}" onclick="config(${i})">${art(i)}<span class=pad><strong class=title>${n}</strong><span class=meta>${catalog[i].unidades} unidades　·　${catalog[i].total} preguntas</span><span class="line go">Configurar test <span class=arrow>→</span></span></button>`).join("")}</div><footer>${catalog.reduce((sum, c) => sum + c.total, 0)} preguntas con soluciones comentadas</footer>`,
   );
 }
 function panel(html) {
