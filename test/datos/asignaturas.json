@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Sistemas Operativos Avanzados",
+    "archivo": "sistemas-operativos.json",
+    "unidades": 5,
+    "total": 200
+  },
+  {
+    "nombre": "Sociedad de la Información",
+    "archivo": "sociedad-informacion.json",
+    "unidades": 6,
+    "total": 240
+  }
+]

@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "sociedad-informacion-001",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Cuál fue el motor de la 1.ª Revolución Industrial (s. XVIII-XIX)?",
+    "respuestas": [
+      "El transistor",
+      "Las TIC",
+      "La máquina de vapor",
+      "La electricidad y los combustibles"
+    ],
+    "correcta": 2,
+    "explicacion": "La primera Revolución Industrial se identifica con la mecanización impulsada por la máquina de vapor, que permitió multiplicar la capacidad de producción frente al trabajo manual. La electricidad y los combustibles caracterizan la segunda revolución; las TIC, la tercera. El transistor se inventó en 1947, mucho después del periodo de los siglos XVIII y XIX."
+  },
+  {
+    "id": "sociedad-informacion-002",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Qué invento de 1947 se considera la base de la electrónica moderna?",
+    "respuestas": [
+      "El teléfono",
+      "La pila de Volta",
+      "El transistor",
+      "La bombilla"
+    ],
+    "correcta": 2,
+    "explicacion": "El transistor se inventó en 1947 y permitió desarrollar dispositivos electrónicos más pequeños y fiables. La guía lo sitúa al final de la segunda revolución industrial y como fundamento de la electrónica moderna; la pila de Volta, el teléfono y la bombilla son inventos anteriores."
+  },
+  {
+    "id": "sociedad-informacion-003",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "Según la unidad, la información se define como:",
+    "respuestas": [
+      "La aplicación del conocimiento con juicio y experiencia",
+      "Datos contextualizados u organizados de forma que alguien pueda extraer de ellos conocimiento significativo",
+      "Cualquier contenido almacenado en un soporte digital",
+      "Hechos en bruto sin procesar, como cifras o imágenes"
+    ],
+    "correcta": 1,
+    "explicacion": "Los datos aislados adquieren significado cuando se organizan o contextualizan. Por ejemplo, una lista de cifras pasa a ser información cuando se identifica qué representan y a qué periodo corresponden. Los hechos en bruto son datos; la aplicación del conocimiento con juicio corresponde a un nivel superior. El soporte digital por sí solo no garantiza que exista información significativa."
+  },
+  {
+    "id": "sociedad-informacion-004",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "En la clasificación de la información por sensibilidad, ¿qué nivel exige la máxima seguridad?",
+    "respuestas": [
+      "Público",
+      "Restringido / crítico",
+      "Uso interno",
+      "Confidencial"
+    ],
+    "correcta": 1,
+    "explicacion": "La guía distingue, de menor a mayor protección, información pública, de uso interno, confidencial y restringida o crítica. Esta última exige la máxima seguridad porque su divulgación o compromiso podría causar daños graves a la organización. La categoría confidencial también tiene acceso limitado, pero se sitúa un nivel por debajo."
+  },
+  {
+    "id": "sociedad-informacion-005",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "El intercambio multidireccional propio de la Web 2.0 se caracteriza por ser:",
+    "respuestas": [
+      "De uno a muchos, con poca interacción",
+      "De pocos creadores con control centralizado",
+      "De muchos a muchos, con interacción inmediata y descentralizado",
+      "Exclusivo de la imprenta, la radio y la TV"
+    ],
+    "correcta": 2,
+    "explicacion": "La Web 2.0 permite que numerosos usuarios sean emisores y receptores, con participación inmediata en redes sociales, blogs, foros y wikis. En el modelo clásico de difusión, pocos productores emiten hacia muchos receptores y controlan el contenido. Por eso se distingue la comunicación de muchos a muchos de la difusión unidireccional."
+  },
+  {
+    "id": "sociedad-informacion-006",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "La cita de la manzana y la idea (atribuida a G. B. Shaw) ilustra que los bienes intangibles:",
+    "respuestas": [
+      "Solo pueden intercambiarse una vez",
+      "Son finitos y se deprecian por desgaste",
+      "Multiplican su valor al combinarse o intercambiarse",
+      "No tienen ningún valor económico"
+    ],
+    "correcta": 2,
+    "explicacion": "Intercambiar una manzana deja a cada persona con una manzana. Compartir una idea permite que ambas personas conserven la propia y conozcan la ajena, de modo que el conocimiento puede multiplicar su valor sin agotarse físicamente."
+  },
+  {
+    "id": "sociedad-informacion-007",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Cuál de los siguientes es un bien intangible?",
+    "respuestas": [
+      "Una patente",
+      "La maquinaria",
+      "El mobiliario",
+      "El inventario"
+    ],
+    "correcta": 0,
+    "explicacion": "Una patente es un derecho de propiedad industrial, no un objeto físico. Su valor reside en la protección y explotación de una innovación; la maquinaria, el mobiliario y el inventario son bienes materiales."
+  },
+  {
+    "id": "sociedad-informacion-008",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "En la pirámide DIKW, el nivel que responde a «¿cómo ocurre?» y supone la capacidad de actuar es:",
+    "respuestas": [
+      "Los datos",
+      "El conocimiento",
+      "La sabiduría",
+      "La información"
+    ],
+    "correcta": 1,
+    "explicacion": "En DIKW, los datos son hechos aislados; la información incorpora contexto y responde al qué. El conocimiento añade interpretación y experiencia, permite entender cómo ocurre algo y actuar. La sabiduría constituye el nivel superior y responde al porqué, integrando el juicio necesario para decidir eficazmente."
+  },
+  {
+    "id": "sociedad-informacion-009",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "En la pirámide DIKW, ¿qué se añade a los datos para convertirlos en información?",
+    "respuestas": [
+      "Contexto",
+      "Juicio",
+      "Experiencia",
+      "Optimización"
+    ],
+    "correcta": 0,
+    "explicacion": "En el modelo DIKW, los datos son hechos aislados. Añadirles organización y contexto permite interpretar qué describen y convertirlos en información; experiencia y juicio corresponden a niveles de elaboración superiores."
+  },
+  {
+    "id": "sociedad-informacion-010",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Quién está considerado el precursor del concepto de sociedad de la información (1980)?",
+    "respuestas": [
+      "Manuel Castells",
+      "Daniel Bell",
+      "Peter Drucker",
+      "Yoneji Masuda"
+    ],
+    "correcta": 3,
+    "explicacion": "Según el temario, Yoneji Masuda es el precursor de la sociedad de la información por su obra de 1980. Su planteamiento sitúa la información, la creatividad y la innovación en el centro de la transformación social. Daniel Bell se vincula a la sociedad postindustrial, Drucker a la sociedad del conocimiento y Castells al papel social y económico de las tecnologías de información."
+  },
+  {
+    "id": "sociedad-informacion-011",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "El término «sociedad postindustrial» se asocia a:",
+    "respuestas": [
+      "Lawrence Lessig",
+      "Daniel Bell",
+      "Peter Drucker",
+      "Yoneji Masuda"
+    ],
+    "correcta": 1,
+    "explicacion": "El temario vincula a Daniel Bell con la sociedad postindustrial y su obra de 1972. Masuda se asocia a la sociedad de la información, Drucker a la del conocimiento y Lessig a la cultura libre."
+  },
+  {
+    "id": "sociedad-informacion-012",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "La definición de sociedad de la información «centrada en la persona», para que todos puedan crear, consultar, utilizar y compartir la información y el conocimiento, procede de:",
+    "respuestas": [
+      "La UNESCO (Ginebra, 2003)",
+      "Manuel Castells",
+      "El G7 de Nápoles",
+      "Yoneji Masuda"
+    ],
+    "correcta": 0,
+    "explicacion": "La Declaración de Ginebra de 2003, recogida por la guía bajo UNESCO, sitúa a las personas en el centro y defiende que puedan crear, consultar y compartir información. Se diferencia de las definiciones de Masuda y Castells, centradas en la transformación tecnológica y social."
+  },
+  {
+    "id": "sociedad-informacion-013",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Cuál de los siguientes NO figura entre los nueve rasgos de la sociedad de la información?",
+    "respuestas": [
+      "Comunicación inmediata",
+      "Libre flujo de información",
+      "Control centralizado de los contenidos",
+      "Aprendizaje continuo"
+    ],
+    "correcta": 2,
+    "explicacion": "El control centralizado de contenidos contradice el libre flujo de información, la accesibilidad y la comunicación multidireccional que describe la unidad. La globalización, la colaboración y el aprendizaje continuo sí son rasgos recogidos en el temario."
+  },
+  {
+    "id": "sociedad-informacion-014",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Qué ocurrió en 2006 en el ámbito de la gobernanza de Internet?",
+    "respuestas": [
+      "La ONU lanza el Foro de Gobernanza de Internet (FGI), espacio de diálogo sin poder ejecutivo",
+      "Se celebra la CMSI de Ginebra con 175 países",
+      "Se aprueba la Brújula Digital 2030",
+      "Se crea ICANN para gestionar los identificadores"
+    ],
+    "correcta": 0,
+    "explicacion": "Tras las cumbres de Ginebra (2003) y Túnez (2005), la ONU anunció en 2006 el Foro de Gobernanza de Internet. Su función es facilitar el diálogo multilateral, no administrar dominios ni ejercer autoridad ejecutiva."
+  },
+  {
+    "id": "sociedad-informacion-015",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Qué organismo gestiona los identificadores de Internet?",
+    "respuestas": [
+      "La UIT",
+      "La UNESCO",
+      "El FGI",
+      "ICANN"
+    ],
+    "correcta": 3,
+    "explicacion": "ICANN coordina los sistemas de identificadores únicos de Internet, como los nombres de dominio y las direcciones. El Foro de Gobernanza de Internet (FGI) es un espacio de diálogo sin potestad ejecutiva, por lo que no realiza esa gestión. La UIT y la UNESCO tienen otras funciones internacionales y no son el organismo que coordina dichos identificadores."
+  },
+  {
+    "id": "sociedad-informacion-016",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "La estrategia europea que sucede a Europa 2020 y abarca competencias, infraestructuras, empresas y servicios públicos es:",
+    "respuestas": [
+      "España Digital 2026",
+      "La Brújula Digital 2030",
+      "El Plan de Acción de Túnez",
+      "La Agenda de Lisboa"
+    ],
+    "correcta": 1,
+    "explicacion": "La Brújula Digital 2030 da continuidad a la estrategia Europa 2020. Sus cuatro ámbitos son competencias ciudadanas, infraestructuras sostenibles y seguras, transformación empresarial y digitalización de servicios públicos."
+  },
+  {
+    "id": "sociedad-informacion-017",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "Según la UIT (2024), ¿qué porcentaje aproximado de la población mundial usa Internet?",
+    "respuestas": [
+      "93 %",
+      "50 %",
+      "27 %",
+      "68 %"
+    ],
+    "correcta": 3,
+    "explicacion": "La cifra de referencia de la guía es el 68 % de población mundial usuaria de Internet en 2024, atribuida a la UIT. Es un dato histórico del temario, no una estimación actualizada."
+  },
+  {
+    "id": "sociedad-informacion-018",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "Según McKinsey, hacia 2030 podrían automatizarse aproximadamente:",
+    "respuestas": [
+      "El 15 % del PIB mundial",
+      "El 68 % de los empleos",
+      "El 93 % de las tareas administrativas",
+      "El 30 % de las horas de trabajo"
+    ],
+    "correcta": 3,
+    "explicacion": "La guía atribuye a McKinsey una estimación de automatización del 30 % de las horas laborales hacia 2030. Se refiere a tareas u horas, no a la desaparición del 30 % de los puestos."
+  },
+  {
+    "id": "sociedad-informacion-019",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "El prosumidor es aquel usuario que:",
+    "respuestas": [
+      "Compra exclusivamente copias físicas",
+      "Distribuye contenidos de forma profesional",
+      "Consume y a la vez produce contenidos",
+      "Solo consume contenidos de forma pasiva"
+    ],
+    "correcta": 2,
+    "explicacion": "El prosumidor combina producción y consumo: puede consultar, crear, remezclar y compartir contenidos. No es necesario que sea un distribuidor profesional ni que comercialice bienes físicos."
+  },
+  {
+    "id": "sociedad-informacion-020",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "Contar una misma historia a través de libros, series, juegos y redes se denomina:",
+    "respuestas": [
+      "Consumo ágil",
+      "Asistencia remota",
+      "Omnicanalidad",
+      "Transmedia"
+    ],
+    "correcta": 3,
+    "explicacion": "Una narrativa transmedia desarrolla una historia coherente entre distintos medios, como cine, libros, series, videojuegos y redes sociales. Cada medio puede aportar elementos a la experiencia narrativa. La omnicanalidad se refiere al acceso por distintos canales; el consumo ágil y la asistencia remota describen otras expectativas del público digital."
+  },
+  {
+    "id": "sociedad-informacion-021",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "El Club de Malasmadres, citado como ejemplo de «voz a los sin voz», nació en:",
+    "respuestas": [
+      "2003 en un blog",
+      "2018 en Instagram",
+      "2006 en Facebook",
+      "2014 en Twitter"
+    ],
+    "correcta": 3,
+    "explicacion": "La guía presenta el Club de Malasmadres, iniciado en Twitter en 2014, como ejemplo de cómo las redes permiten organizar comunidades, romper estereotipos y dar visibilidad a colectivos."
+  },
+  {
+    "id": "sociedad-informacion-022",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "El reto de la herencia cultural se refiere a que:",
+    "respuestas": [
+      "Solo los museos pueden digitalizar el patrimonio",
+      "Las obras digitales no pueden protegerse por derechos de autor",
+      "Lo no digitalizado, como las tradiciones orales, puede quedar relegado o caer en el olvido",
+      "La digitalización destruye los originales"
+    ],
+    "correcta": 2,
+    "explicacion": "Si se concentran los esfuerzos de conservación y difusión en lo digitalizado, pueden quedar relegadas tradiciones orales y otras manifestaciones no representadas en Internet. Preservarlas requiere procesos específicos de documentación y acceso."
+  },
+  {
+    "id": "sociedad-informacion-023",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "Europeana es:",
+    "respuestas": [
+      "Un fondo británico para patrimonio amenazado por conflictos",
+      "El agregador nacional español del patrimonio digital",
+      "La biblioteca digital europea que reúne bibliotecas, archivos y museos en un único punto de acceso multilingüe",
+      "Una plataforma comercial de arte de Google"
+    ],
+    "correcta": 2,
+    "explicacion": "Europeana reúne el patrimonio digitalizado de instituciones culturales europeas y facilita su consulta conjunta. Hispana es el agregador español que aporta contenidos a Europeana, de modo que no deben confundirse. Google Arts & Culture y las iniciativas de rescate cultural son otros proyectos distintos mencionados en el temario."
+  },
+  {
+    "id": "sociedad-informacion-024",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "La brecha digital de 2.º nivel se refiere a:",
+    "respuestas": [
+      "Las competencias: saber usar bien las TIC",
+      "El coste de la infraestructura de red",
+      "La diferencia de velocidad entre países",
+      "El acceso: disponer de conexión y dispositivo"
+    ],
+    "correcta": 0,
+    "explicacion": "La brecha de primer nivel se refiere al acceso material a dispositivos, conectividad e infraestructuras. La de segundo nivel alude a las competencias para aprovechar las TIC: buscar, evaluar, configurar y utilizar recursos digitales. Una persona puede tener ordenador y conexión, pero seguir afectada por esta segunda brecha."
+  },
+  {
+    "id": "sociedad-informacion-025",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Qué proyecto proporcionaba portátiles de bajo coste a niños de países en desarrollo?",
+    "respuestas": [
+      "One Laptop per Child",
+      "Europeana",
+      "Proyecto IMARA",
+      "Hispana"
+    ],
+    "correcta": 0,
+    "explicacion": "One Laptop per Child buscaba facilitar el acceso a ordenadores educativos asequibles a niños en contextos con carencias de infraestructura. Actúa principalmente sobre el acceso material, mientras que la capacitación aborda la brecha de segundo nivel."
+  },
+  {
+    "id": "sociedad-informacion-026",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Cómo se relacionan los avances científicos y los tecnológicos según el temario?",
+    "respuestas": [
+      "Los descubrimientos científicos bloquean la innovación",
+      "Solo la ciencia depende de la industria pesada",
+      "Se retroalimentan: la ciencia habilita tecnología y esta facilita nuevos descubrimientos",
+      "La tecnología avanza independientemente de la ciencia"
+    ],
+    "correcta": 2,
+    "explicacion": "La guía describe un bucle de investigación y desarrollo teórico-práctico: los descubrimientos producen herramientas que permiten nuevos experimentos y hallazgos."
+  },
+  {
+    "id": "sociedad-informacion-027",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Cuál era el principal factor estratégico en la sociedad agrícola?",
+    "respuestas": [
+      "La gestión del conocimiento",
+      "La electrónica",
+      "La conectividad móvil",
+      "La tierra"
+    ],
+    "correcta": 3,
+    "explicacion": "La tierra era el recurso productivo central, acompañado de fuerza física y agricultura. Los recursos tecnológicos y la capacidad de aprender ganan importancia en etapas posteriores."
+  },
+  {
+    "id": "sociedad-informacion-028",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Qué recursos energéticos caracterizan la segunda Revolución Industrial?",
+    "respuestas": [
+      "TIC y computación cuántica",
+      "Fuerza muscular como única fuente",
+      "Electricidad y combustibles fósiles",
+      "Vapor exclusivamente"
+    ],
+    "correcta": 2,
+    "explicacion": "La segunda revolución se asocia a energía eléctrica y combustibles fósiles, que hicieron posible la producción industrial masiva y tecnologías como el motor de combustión."
+  },
+  {
+    "id": "sociedad-informacion-029",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Qué factor estratégico distingue la tercera revolución y la sociedad del conocimiento?",
+    "respuestas": [
+      "La extensión de tierras de cultivo",
+      "La capacidad de aprendizaje",
+      "La cantidad de carbón almacenado",
+      "La posesión exclusiva de maquinaria de vapor"
+    ],
+    "correcta": 1,
+    "explicacion": "El valor pivota hacia el conocimiento y la capacidad de aprender, con las TIC como motor de automatización, procesamiento y comunicación."
+  },
+  {
+    "id": "sociedad-informacion-030",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Qué característica permite comprobar una información contrastándola con otras fuentes?",
+    "respuestas": [
+      "Completitud",
+      "Accesibilidad",
+      "Vigencia",
+      "Verificabilidad"
+    ],
+    "correcta": 3,
+    "explicacion": "La verificabilidad implica que la información es susceptible de contraste. La accesibilidad indica que puede consultarse; la vigencia, que está actualizada, y la completitud, que reúne los elementos necesarios."
+  },
+  {
+    "id": "sociedad-informacion-031",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "Una circular accesible solo a los empleados de una organización, sin información especialmente sensible, pertenece normalmente al nivel:",
+    "respuestas": [
+      "Público",
+      "Uso interno",
+      "Top Secret",
+      "Restringido o crítico"
+    ],
+    "correcta": 1,
+    "explicacion": "La categoría de uso interno exige controlar el acceso a miembros de la entidad, sin alcanzar los niveles de protección de información confidencial o crítica."
+  },
+  {
+    "id": "sociedad-informacion-032",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "La emisión televisiva tradicional, de pocos emisores hacia gran número de espectadores, es un ejemplo de:",
+    "respuestas": [
+      "Comunicación de muchos a muchos",
+      "Difusión unidireccional",
+      "Producción colaborativa descentralizada",
+      "Intercambio multidireccional Web 2.0"
+    ],
+    "correcta": 1,
+    "explicacion": "La difusión clásica va de un emisor a muchos receptores y presenta interacción limitada. La Web 2.0 permite creación, edición y difusión de muchos a muchos."
+  },
+  {
+    "id": "sociedad-informacion-033",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Qué nivel de la pirámide DIKW pretende responder a «por qué ocurre»?",
+    "respuestas": [
+      "Sabiduría",
+      "Conocimiento",
+      "Datos",
+      "Información"
+    ],
+    "correcta": 0,
+    "explicacion": "La sabiduría integra comprensión y juicio para orientar decisiones eficaces. Conocimiento responde al cómo; información, al qué; los datos son la base sin procesar."
+  },
+  {
+    "id": "sociedad-informacion-034",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿En qué consiste la curación de información?",
+    "respuestas": [
+      "Eliminar toda información de terceros",
+      "Proteger únicamente la infraestructura de red",
+      "Aumentar indiscriminadamente el volumen de datos",
+      "Seleccionar, organizar y presentar contenidos de diversas fuentes para hacerlos asimilables"
+    ],
+    "correcta": 3,
+    "explicacion": "La curación reduce la dificultad de interpretar información abundante mediante selección y organización contextualizada."
+  },
+  {
+    "id": "sociedad-informacion-035",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Quién vinculó la sociedad del conocimiento con sus aportaciones a la gestión organizativa?",
+    "respuestas": [
+      "Tim O'Reilly",
+      "Peter Drucker",
+      "Yoneji Masuda",
+      "Daniel Bell"
+    ],
+    "correcta": 1,
+    "explicacion": "El temario asocia a Drucker con la denominación sociedad del conocimiento. Masuda es precursor de la sociedad de la información y Bell se relaciona con la sociedad postindustrial."
+  },
+  {
+    "id": "sociedad-informacion-036",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿En qué cumbre se consensuó la creación del Foro de Gobernanza de Internet?",
+    "respuestas": [
+      "Nápoles, 1994",
+      "Túnez, 2005",
+      "Ginebra, 2003",
+      "Bruselas, 2010"
+    ],
+    "correcta": 1,
+    "explicacion": "La CMSI de Ginebra elaboró principios y Túnez consolidó acuerdos sobre el foro. La ONU anunció el FGI en 2006."
+  },
+  {
+    "id": "sociedad-informacion-037",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Cuál NO es uno de los cuatro puntos cardinales de la Brújula Digital 2030 recogidos en la guía?",
+    "respuestas": [
+      "Competencias digitales de la ciudadanía",
+      "Sustitución de servicios públicos por empresas privadas",
+      "Infraestructuras seguras y sostenibles",
+      "Transformación digital empresarial"
+    ],
+    "correcta": 1,
+    "explicacion": "La estrategia incluye capacitación, infraestructura, empresas y servicios públicos digitalizados. No plantea eliminar la prestación pública."
+  },
+  {
+    "id": "sociedad-informacion-038",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Qué papel desempeña Hispana en la preservación del patrimonio digital?",
+    "respuestas": [
+      "Regula patentes de software",
+      "Agrega contenidos españoles para Europeana",
+      "Es el foro mundial de gobernanza de Internet",
+      "Administra nombres de dominio de Internet"
+    ],
+    "correcta": 1,
+    "explicacion": "Hispana reúne y facilita el acceso al patrimonio digital español, aportando materiales a Europeana. ICANN y el FGI tienen funciones de gobernanza distintas."
+  },
+  {
+    "id": "sociedad-informacion-039",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "Un municipio sin banda ancha ni dispositivos asequibles presenta principalmente:",
+    "respuestas": [
+      "Un problema de transmedia",
+      "Brecha digital de segundo nivel",
+      "Falta de curación de información",
+      "Brecha digital de primer nivel"
+    ],
+    "correcta": 3,
+    "explicacion": "La dificultad es material: disponer de conexión y equipos. La segunda brecha afecta a capacidades de uso incluso cuando existe acceso."
+  },
+  {
+    "id": "sociedad-informacion-040",
+    "unidad": "1",
+    "tema": "Introducción a la Sociedad de la Información",
+    "pregunta": "¿Con qué autora se relaciona en la guía la brecha digital de segundo nivel?",
+    "respuestas": [
+      "Eszter Hargittai",
+      "Manuel Castells",
+      "Sherry Turkle",
+      "Lawrence Lessig"
+    ],
+    "correcta": 0,
+    "explicacion": "Hargittai (2002) se asocia a diferencias de habilidades para usar Internet. Turkle se cita por el aislamiento y las relaciones cara a cara."
+  },
+  {
+    "id": "sociedad-informacion-041",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "Las cinco acciones que definen la gestión del conocimiento son:",
+    "respuestas": [
+      "Recoger, almacenar, vender, borrar y auditar",
+      "Planificar, diseñar, desarrollar, probar y desplegar",
+      "Socializar, externalizar, combinar, internalizar y evaluar",
+      "Crear, identificar, capturar, compartir y aplicar"
+    ],
+    "correcta": 3,
+    "explicacion": "La gestión del conocimiento crea, identifica, captura, comparte y aplica conocimiento para mejorar la eficiencia y la innovación. No termina al almacenarlo: debe circular y aplicarse en procesos reales."
+  },
+  {
+    "id": "sociedad-informacion-042",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿Qué autor define la gestión del conocimiento como «la información adecuada, en la forma correcta, para la persona indicada, al coste, momento y lugar oportunos»?",
+    "respuestas": [
+      "Sveiby (1997)",
+      "McMaster (1998)",
+      "Bueno Campos (2009)",
+      "Woodman (1985)"
+    ],
+    "correcta": 3,
+    "explicacion": "Woodman (1985) relaciona la gestión con proporcionar información adecuada, en forma, coste y momento oportunos para la persona indicada. Sveiby enfatiza los intangibles; Snowden, la gestión dinámica de activos intelectuales."
+  },
+  {
+    "id": "sociedad-informacion-043",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "Según Morcillo y Bueno (1994), los tres inputs de la innovación son:",
+    "respuestas": [
+      "Personas, procesos y tecnología",
+      "Datos, información y conocimiento",
+      "Capital, trabajo y tierra",
+      "Ciencia, creatividad y tecnología"
+    ],
+    "correcta": 3,
+    "explicacion": "Morcillo y Bueno explican la innovación como interacción de ciencia, creatividad y tecnología: conocimiento científico, generación de ideas y aplicación técnica. Los tres se complementan para producir soluciones nuevas."
+  },
+  {
+    "id": "sociedad-informacion-044",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "La innovación que mejora ideas ya probadas, con menos riesgo e incertidumbre, es la:",
+    "respuestas": [
+      "Innovación radical",
+      "Innovación abierta",
+      "Innovación disruptiva",
+      "Innovación incremental"
+    ],
+    "correcta": 3,
+    "explicacion": "La incremental introduce mejoras sobre productos o procesos existentes, con menor incertidumbre. La radical incorpora cambios disruptivos y conlleva mayor riesgo e inversión."
+  },
+  {
+    "id": "sociedad-informacion-045",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "El concepto de innovación abierta, que combina ideas internas y externas, se atribuye a:",
+    "respuestas": [
+      "Chesbrough (2003)",
+      "Belbin (1969)",
+      "Nonaka y Takeuchi (1995)",
+      "Drucker (1969)"
+    ],
+    "correcta": 0,
+    "explicacion": "Chesbrough (2003) formuló la innovación abierta como combinación de ideas y conocimiento internos y externos. Esto amplía la capacidad de innovar más allá de los límites de la organización."
+  },
+  {
+    "id": "sociedad-informacion-046",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "GENIVI (hoy COVESA) es un ejemplo de innovación abierta en el sector de:",
+    "respuestas": [
+      "La banca",
+      "La automoción",
+      "La farmacia",
+      "La música"
+    ],
+    "correcta": 1,
+    "explicacion": "GENIVI, actualmente COVESA según la guía, ejemplifica cooperación entre organizaciones para compartir desarrollos en automoción. El consorcio permite generar valor apoyándose en conocimiento compartido."
+  },
+  {
+    "id": "sociedad-informacion-047",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "La clasificación del conocimiento por sistematización (la más usada) distingue entre:",
+    "respuestas": [
+      "Individual y corporativo",
+      "Interno y externo",
+      "Científico y tecnológico",
+      "Explícito y tácito"
+    ],
+    "correcta": 3,
+    "explicacion": "La clasificación según sistematización separa lo explícito (formalizable y transmisible mediante documentos) de lo tácito (experiencia, habilidad e intuición). Otras clasificaciones se basan en origen o ámbito."
+  },
+  {
+    "id": "sociedad-informacion-048",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "El «punto» con que cocina un plato alguien que lleva años haciéndolo es un ejemplo de conocimiento:",
+    "respuestas": [
+      "Tácito",
+      "Explícito",
+      "Codificado",
+      "Externo"
+    ],
+    "correcta": 0,
+    "explicacion": "El punto de cocción aprendido con años de práctica es difícil de codificar completamente en una receta. Depende de la experiencia, la observación y el juicio, propios del conocimiento tácito."
+  },
+  {
+    "id": "sociedad-informacion-049",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿Cuál de estas afirmaciones sobre el conocimiento tácito es correcta?",
+    "respuestas": [
+      "Su transmisión exige contacto personal frecuente y confianza",
+      "Equivale al «qué», el «porqué» y el «quién»",
+      "Es fácil de replicar con tecnología",
+      "Se codifica y almacena fácilmente en informes y vídeos"
+    ],
+    "correcta": 0,
+    "explicacion": "El temario destaca la experiencia compartida, la observación y el contacto para transmitir habilidades difíciles de formalizar. La confianza y la interacción facilitan esa transferencia; un documento por sí solo puede ser insuficiente."
+  },
+  {
+    "id": "sociedad-informacion-050",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "Localizar información sobre la propia empresa publicada por terceros se conoce como:",
+    "respuestas": [
+      "Shadowing",
+      "OSINT (inteligencia de fuentes abiertas)",
+      "Offboarding",
+      "Data mining interno"
+    ],
+    "correcta": 1,
+    "explicacion": "OSINT es inteligencia de fuentes abiertas: busca y analiza información accesible públicamente, incluida la publicada por terceros sobre una empresa. Se distingue de los sistemas internos de gestión y de las bases de datos privadas."
+  },
+  {
+    "id": "sociedad-informacion-051",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "La aproximación a la gestión del conocimiento que adopta una visión holística, tomada de los ecosistemas y los sistemas complejos, es la:",
+    "respuestas": [
+      "Jerárquica",
+      "Ecológica",
+      "Organizativa",
+      "Técnico-céntrica"
+    ],
+    "correcta": 1,
+    "explicacion": "La perspectiva ecológica considera la organización como un ecosistema de personas, socios, clientes y proveedores. La técnico-céntrica se centra en TIC y la organizativa en composición y jerarquía."
+  },
+  {
+    "id": "sociedad-informacion-052",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "El framework PPT pide desarrollar por igual tres pilares:",
+    "respuestas": [
+      "Personas, procesos y tecnología",
+      "Producto, precio y territorio",
+      "Planificación, presupuesto y tiempo",
+      "Patentes, propiedad y tecnología"
+    ],
+    "correcta": 0,
+    "explicacion": "People–Process–Technology articula personas, procesos y tecnología. Las herramientas solo resultan útiles si hay personas capacitadas y procesos adecuados para compartir y utilizar conocimiento."
+  },
+  {
+    "id": "sociedad-informacion-053",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "Dentro del capital intelectual, los vínculos con socios, proveedores, entidades públicas y clientes forman el capital:",
+    "respuestas": [
+      "Financiero",
+      "Humano",
+      "Estructural",
+      "Relacional"
+    ],
+    "correcta": 3,
+    "explicacion": "El capital relacional representa el valor de los vínculos de una organización con clientes, proveedores, socios y otras entidades. El capital humano reside en conocimientos y capacidades de las personas; el estructural comprende procesos, bases de datos, infraestructura y otros activos que permanecen en la organización. Esas tres dimensiones forman el capital intelectual."
+  },
+  {
+    "id": "sociedad-informacion-054",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "Las patentes, las bases de datos y la cultura organizativa forman parte del capital:",
+    "respuestas": [
+      "Relacional",
+      "Estructural",
+      "Humano",
+      "Social"
+    ],
+    "correcta": 1,
+    "explicacion": "Las patentes, bases de datos y cultura conservan valor organizativo aunque cambien los trabajadores. Por eso se clasifican como capital estructural, frente a la experiencia individual del humano y los vínculos externos del relacional."
+  },
+  {
+    "id": "sociedad-informacion-055",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿En qué momento de la transferencia de conocimiento existe el riesgo de fuga de conocimiento tácito si no se documentan responsabilidades ni se traspasan tareas?",
+    "respuestas": [
+      "Mentoring",
+      "Onboarding",
+      "Formación continua",
+      "Offboarding"
+    ],
+    "correcta": 3,
+    "explicacion": "El offboarding es el proceso de salida de un trabajador. Si una persona veterana abandona la empresa sin documentar sus tareas ni transferir sus habilidades, puede perderse conocimiento tácito valioso. El onboarding corresponde a la incorporación, y el mentoring y la formación continua son mecanismos de desarrollo y transmisión antes de la salida."
+  },
+  {
+    "id": "sociedad-informacion-056",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "En el modelo SECI, el paso de conocimiento tácito a explícito (articulado con diálogo, esquemas o fórmulas) es la:",
+    "respuestas": [
+      "Internalización",
+      "Combinación",
+      "Socialización",
+      "Externalización"
+    ],
+    "correcta": 3,
+    "explicacion": "Externalizar implica convertir la experiencia personal, difícil de expresar, en conocimiento explícito: procedimientos, esquemas, fórmulas o documentación accesible. Así puede compartirse y conservarse. La socialización mantiene el conocimiento tácito, la combinación relaciona contenidos explícitos y la internalización sigue el sentido inverso, de explícito a tácito."
+  },
+  {
+    "id": "sociedad-informacion-057",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "En el modelo SECI, hacer propio lo documentado (explícito tácito) se denomina:",
+    "respuestas": [
+      "Combinación",
+      "Socialización",
+      "Internalización",
+      "Externalización"
+    ],
+    "correcta": 2,
+    "explicacion": "Internalizar es incorporar conocimiento explícito a la propia práctica, por ejemplo, aprender una técnica tras estudiar un manual y aplicarla. Es la conversión explícito a tácito, inversa a la externalización."
+  },
+  {
+    "id": "sociedad-informacion-058",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "En la pirámide de niveles de gerencia, el nivel estratégico (dirección, decisiones a largo plazo) se apoya en:",
+    "respuestas": [
+      "TPS",
+      "EIS e inteligencia de negocio",
+      "Hojas de cálculo operativas",
+      "EDP"
+    ],
+    "correcta": 1,
+    "explicacion": "EIS y BI proporcionan información agregada, indicadores y análisis para la alta dirección. Los TPS ayudan a la operación diaria y los DSS se asocian al nivel táctico o gerencia media."
+  },
+  {
+    "id": "sociedad-informacion-059",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "En la historia de los sistemas de información, la etapa 1990-2000 corresponde a:",
+    "respuestas": [
+      "MIS",
+      "KMS y ERP",
+      "eBusiness",
+      "EDP y TPS"
+    ],
+    "correcta": 1,
+    "explicacion": "La guía sitúa entre 1990 y 2000 los KMS y ERP, orientados a gestión de conocimiento e integración transversal de procesos. Los EIS corresponden a la década anterior y los sistemas transaccionales aparecieron antes."
+  },
+  {
+    "id": "sociedad-informacion-060",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "El sistema que gestiona los socios de canal (distribuidores, revendedores, integradores) es el:",
+    "respuestas": [
+      "CRM",
+      "PRM",
+      "SCM",
+      "ERP"
+    ],
+    "correcta": 1,
+    "explicacion": "PRM gestiona socios de canal como distribuidores, revendedores e integradores. CRM se centra en clientes, SRM en proveedores y SCM coordina la cadena de suministro."
+  },
+  {
+    "id": "sociedad-informacion-061",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "DevSecOps se caracteriza por:",
+    "respuestas": [
+      "Realizar las pruebas de seguridad solo al final del desarrollo",
+      "Separar el equipo de seguridad del de desarrollo",
+      "Integrar la seguridad en cada etapa del ciclo de vida del software",
+      "Sustituir las pruebas por revisiones manuales"
+    ],
+    "correcta": 2,
+    "explicacion": "DevSecOps integra prácticas de seguridad durante todo el ciclo de desarrollo y operación, en lugar de posponerlas a una fase final. Su propósito es detectar riesgos de forma continua."
+  },
+  {
+    "id": "sociedad-informacion-062",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "Según la unidad, ¿cuál es hoy el factor más determinante: hardware, software o peopleware?",
+    "respuestas": [
+      "Los tres pesan exactamente igual",
+      "El software",
+      "El hardware",
+      "El peopleware (recursos humanos)"
+    ],
+    "correcta": 3,
+    "explicacion": "Peopleware designa el factor humano: capacidades, colaboración y gestión de los profesionales. El temario lo considera determinante porque la tecnología no sustituye la resolución creativa de problemas ni el trabajo coordinado."
+  },
+  {
+    "id": "sociedad-informacion-063",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "La teoría de Belbin clasifica los roles de equipo en:",
+    "respuestas": [
+      "12 roles según la jerarquía",
+      "5 roles agrupados en técnicos y directivos",
+      "4 roles según el modelo SECI",
+      "9 roles agrupados en acción, sociales y mentales"
+    ],
+    "correcta": 3,
+    "explicacion": "Belbin distingue nueve roles agrupados en tres categorías. Los mentales aportan ideas, evaluación y especialización; los sociales coordinan y cohesionan; los de acción impulsan, implementan y finalizan tareas. No es una clasificación por jerarquía, ni equivale a las cuatro conversiones del modelo SECI."
+  },
+  {
+    "id": "sociedad-informacion-064",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "El caso de Shane Battier (NBA) ilustra el concepto de:",
+    "respuestas": [
+      "Trabajador reemplazable",
+      "Catalizador de equipo",
+      "Productividad medida en horas",
+      "Rol de especialista"
+    ],
+    "correcta": 1,
+    "explicacion": "El ejemplo de Shane Battier ilustra un miembro que mejora el rendimiento colectivo, incluso cuando no sobresale aisladamente en las estadísticas individuales. Su función catalizadora beneficia a todo el equipo."
+  },
+  {
+    "id": "sociedad-informacion-065",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿Qué tipo de conocimiento es más difícil de transferir y codificar?",
+    "respuestas": [
+      "Explícito",
+      "Teórico",
+      "Tácito",
+      "Documental"
+    ],
+    "correcta": 2,
+    "explicacion": "El conocimiento tácito está asociado a experiencia, intuición, habilidades y práctica. Es difícil plasmarlo por completo en manuales o bases de datos; a menudo se transmite mediante observación y contacto personal. El explícito, en cambio, puede formalizarse, almacenarse y compartirse con mayor facilidad."
+  },
+  {
+    "id": "sociedad-informacion-066",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "Según Nonaka y Takeuchi, el modelo SECI describe:",
+    "respuestas": [
+      "Las etapas del ciclo de vida del producto",
+      "El proceso de creación y conversión del conocimiento",
+      "La gestión financiera del capital intelectual",
+      "El ciclo de adopción de tecnologías"
+    ],
+    "correcta": 1,
+    "explicacion": "El modelo de Nonaka y Takeuchi describe una espiral de creación y conversión entre conocimiento tácito y explícito mediante socialización, externalización, combinación e internalización."
+  },
+  {
+    "id": "sociedad-informacion-067",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "La innovación abierta, propuesta por Chesbrough, se basa en:",
+    "respuestas": [
+      "Aislar las ideas dentro de la organización",
+      "Externalizar los procesos productivos",
+      "Combinar conocimiento interno y externo",
+      "Utilizar únicamente fuentes propias de información"
+    ],
+    "correcta": 2,
+    "explicacion": "Chesbrough propone aprovechar tanto ideas internas como externas para desarrollar innovaciones de mayor valor. Una organización no necesita generar todo el conocimiento dentro de sus límites: puede colaborar con socios o incorporar soluciones externas. Esto es distinto de externalizar un proceso productivo y de trabajar exclusivamente con recursos propios."
+  },
+  {
+    "id": "sociedad-informacion-068",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "El conocimiento explícito se caracteriza por:",
+    "respuestas": [
+      "Ser personal y difícil de documentar",
+      "Transmitirse mediante la práctica y la observación",
+      "Estar formalizado y registrado en medios físicos o digitales",
+      "Requerir siempre la intervención de expertos"
+    ],
+    "correcta": 2,
+    "explicacion": "El conocimiento explícito puede codificarse y almacenarse en manuales, informes, vídeos o bases de datos. Se comunica con relativa facilidad; la práctica difícil de verbalizar caracteriza al tácito."
+  },
+  {
+    "id": "sociedad-informacion-069",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿Cuál es la principal función del sistema ERP?",
+    "respuestas": [
+      "Gestionar la relación con clientes",
+      "Integrar todos los procesos empresariales",
+      "Controlar la cadena de suministro",
+      "Coordinar proveedores externos"
+    ],
+    "correcta": 1,
+    "explicacion": "Un ERP integra información y procesos de áreas como finanzas, producción, pedidos, ventas y recursos humanos, proporcionando una visión común del funcionamiento empresarial. El CRM se centra en clientes, el SCM en la cadena de suministro y otros sistemas en proveedores o socios. La integración transversal distingue al ERP."
+  },
+  {
+    "id": "sociedad-informacion-070",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "El sistema CRM se utiliza principalmente para:",
+    "respuestas": [
+      "Gestionar el ciclo de vida del producto",
+      "Coordinar recursos internos",
+      "Mejorar la relación con los clientes",
+      "Analizar inventarios y finanzas"
+    ],
+    "correcta": 2,
+    "explicacion": "CRM significa Customer Relationship Management. Su finalidad es gestionar la relación con los clientes, conocer sus necesidades, mejorar su experiencia y favorecer su fidelización. El PLM se ocupa del ciclo de vida del producto, mientras que los procesos internos generales se integran principalmente a través del ERP."
+  },
+  {
+    "id": "sociedad-informacion-071",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿Cuál es la primera fase del modelo genérico de gestión del conocimiento?",
+    "respuestas": [
+      "Aplicación",
+      "Captura",
+      "Identificación",
+      "Difusión"
+    ],
+    "correcta": 2,
+    "explicacion": "El flujo parte de identificar qué conocimiento existe o se necesita. Después se captura, crea, organiza, comparte y aplica; la identificación precede por tanto a su difusión."
+  },
+  {
+    "id": "sociedad-informacion-072",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "La aproximación técnico-céntrica en la gestión del conocimiento se enfoca en:",
+    "respuestas": [
+      "La cultura organizacional",
+      "La tecnología y los sistemas de información",
+      "Las estructuras jerárquicas",
+      "La motivación del personal"
+    ],
+    "correcta": 1,
+    "explicacion": "La aproximación técnico-céntrica prioriza las TIC, sistemas de información, nube y computación distribuida como medios para capturar, compartir y reutilizar el conocimiento."
+  },
+  {
+    "id": "sociedad-informacion-073",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿Cuál de los siguientes sistemas se encarga de gestionar las relaciones con los proveedores?",
+    "respuestas": [
+      "CRM",
+      "PRM",
+      "SRM",
+      "SCM"
+    ],
+    "correcta": 2,
+    "explicacion": "SRM es Supplier Relationship Management, destinado a gestionar proveedores y aprovisionamiento. PRM se centra en socios de canal, CRM en clientes y SCM en el flujo de suministros."
+  },
+  {
+    "id": "sociedad-informacion-074",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "El sistema PLM tiene como función principal:",
+    "respuestas": [
+      "Controlar los recursos financieros",
+      "Gestionar el ciclo de vida del producto",
+      "Monitorear la cadena de suministro",
+      "Analizar el comportamiento de los clientes"
+    ],
+    "correcta": 1,
+    "explicacion": "PLM gestiona el ciclo de vida de un producto desde su concepción hasta su retirada, incluyendo información de diseño y evolución. No es un sistema centrado en finanzas o clientes."
+  },
+  {
+    "id": "sociedad-informacion-075",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "En el modelo SECI, la fase de socialización implica:",
+    "respuestas": [
+      "Convertir conocimiento tácito en explícito",
+      "Transformar conocimiento explícito en tácito",
+      "Compartir conocimiento tácito entre individuos",
+      "Integrar conocimientos explícitos en sistemas formales"
+    ],
+    "correcta": 2,
+    "explicacion": "La socialización convierte conocimiento tácito en tácito: una persona aprende de otra mediante observación, imitación y práctica compartida. La externalización transforma lo tácito en explícito; la combinación reúne conocimientos explícitos, y la internalización convierte lo documentado en conocimiento propio mediante la experiencia."
+  },
+  {
+    "id": "sociedad-informacion-076",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿Qué sistema utiliza indicadores, cuadros de mando y análisis predictivo para la toma de decisiones?",
+    "respuestas": [
+      "ERP",
+      "BI",
+      "CRM",
+      "SCM"
+    ],
+    "correcta": 1,
+    "explicacion": "Business Intelligence convierte datos en indicadores e informes para apoyar decisiones, incluyendo cuadros de mando y análisis predictivo. No equivale al ERP, CRM o SCM, aunque puede aprovechar sus datos."
+  },
+  {
+    "id": "sociedad-informacion-077",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "La principal ventaja de un sistema SCM es:",
+    "respuestas": [
+      "El control financiero",
+      "La optimización de flujos logísticos y de información",
+      "La automatización de recursos humanos",
+      "La mejora del marketing digital"
+    ],
+    "correcta": 1,
+    "explicacion": "SCM significa Supply Chain Management. Coordina materiales, información y flujos financieros a lo largo de la cadena de suministro, desde las materias primas hasta el cliente final. Su ventaja es mejorar la coordinación logística, no limitarse a contabilidad, marketing o gestión de personal."
+  },
+  {
+    "id": "sociedad-informacion-078",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿Qué representa el capital humano dentro del conocimiento organizativo?",
+    "respuestas": [
+      "Los sistemas tecnológicos",
+      "La red de proveedores",
+      "Las habilidades, experiencias y creatividad de las personas",
+      "Los activos financieros tangibles"
+    ],
+    "correcta": 2,
+    "explicacion": "El capital humano reside en habilidades, experiencia, formación y creatividad de las personas. Los sistemas y bases de datos son capital estructural; la red de proveedores forma parte del relacional."
+  },
+  {
+    "id": "sociedad-informacion-079",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "La gestión del conocimiento tiene como uno de sus fines principales:",
+    "respuestas": [
+      "Eliminar la necesidad de formación",
+      "Sustituir los sistemas ERP por documentos físicos",
+      "Favorecer la innovación y el aprendizaje organizacional",
+      "Disminuir el capital intelectual"
+    ],
+    "correcta": 2,
+    "explicacion": "El conocimiento aplicado favorece el aprendizaje organizacional y la innovación, en lugar de eliminar la formación. La reutilización de lo aprendido mejora la adaptación y eficiencia."
+  },
+  {
+    "id": "sociedad-informacion-080",
+    "unidad": "2",
+    "tema": "Gestión del Conocimiento",
+    "pregunta": "¿Qué herramienta tecnológica se utiliza para crear repositorios compartidos de conocimiento?",
+    "respuestas": [
+      "CMS",
+      "Wiki corporativa",
+      "ERP",
+      "PLM"
+    ],
+    "correcta": 1,
+    "explicacion": "Una wiki corporativa permite que los miembros creen y actualicen documentación compartida, como Confluence. Los ERP y PLM están orientados a integrar procesos o gestionar productos, respectivamente."
+  },
+  {
+    "id": "sociedad-informacion-081",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "La modalidad de comercio electrónico entre la empresa y sus empleados es:",
+    "respuestas": [
+      "B2B",
+      "B2E",
+      "P2P",
+      "B2A"
+    ],
+    "correcta": 1,
+    "explicacion": "B2E significa Business to Employee y describe servicios ofrecidos por la empresa a sus trabajadores. B2B vincula empresas y B2C se refiere a consumidores finales."
+  },
+  {
+    "id": "sociedad-informacion-082",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Los sistemas que piden suministros de forma autónoma corresponden a la modalidad:",
+    "respuestas": [
+      "B2A",
+      "B2C",
+      "P2P",
+      "M2M"
+    ],
+    "correcta": 3,
+    "explicacion": "En M2M los sistemas interactúan automáticamente. Un sensor que detecta existencias bajas y activa un pedido de reposición es el ejemplo del temario."
+  },
+  {
+    "id": "sociedad-informacion-083",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Innocentive es un ejemplo de:",
+    "respuestas": [
+      "Red social profesional",
+      "Innovación abierta mediante un portal de retos que las empresas no pueden resolver internamente",
+      "Sistema ERP de código abierto",
+      "Plataforma de comercio B2C"
+    ],
+    "correcta": 1,
+    "explicacion": "Innocentive conecta organizaciones con posibles soluciones externas mediante retos. Es innovación abierta, no una plataforma ERP ni un proceso de contratación limitado a personal propio."
+  },
+  {
+    "id": "sociedad-informacion-084",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué problema resuelve un ERP al consolidar la información?",
+    "respuestas": [
+      "La relación con los clientes externos",
+      "La gestión de socios de canal",
+      "Los silos de datos: información dispersa y duplicada en sistemas desconectados",
+      "La conservación de datos de tráfico"
+    ],
+    "correcta": 2,
+    "explicacion": "El ERP reduce silos al integrar los datos de departamentos en procesos compartidos. Así evita duplicaciones, inconsistencias y barreras de acceso entre sistemas."
+  },
+  {
+    "id": "sociedad-informacion-085",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "La implantación de un ERP suele ir acompañada de certificaciones de calidad como:",
+    "respuestas": [
+      "ISO 9000 o Seis Sigma",
+      "Creative Commons",
+      "ISO 27001 exclusivamente",
+      "RGPD o LSSI"
+    ],
+    "correcta": 0,
+    "explicacion": "La guía relaciona la puesta en marcha de ERP con metodologías de calidad ISO 9000 y Seis Sigma. Se busca estandarizar y mejorar procesos, no solo instalar un programa."
+  },
+  {
+    "id": "sociedad-informacion-086",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Trasladar procesos completos a equipos lejanos para ahorrar costes o acceder a talento se denomina:",
+    "respuestas": [
+      "Crowdfunding",
+      "Offshoring",
+      "Outsourcing",
+      "Onboarding"
+    ],
+    "correcta": 1,
+    "explicacion": "Offshoring significa llevar procesos a equipos en ubicaciones lejanas, a menudo en otro país, para acceder a talento o costes distintos. Outsourcing significa contratar terceros y puede realizarse localmente."
+  },
+  {
+    "id": "sociedad-informacion-087",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Los nodos con muchos más enlaces que la media, que unen los small worlds, se llaman:",
+    "respuestas": [
+      "Hubs",
+      "Silos",
+      "Peers",
+      "Mavens"
+    ],
+    "correcta": 0,
+    "explicacion": "Los hubs son nodos hiperconectados que actúan como puentes entre grupos. Su número de conexiones es superior al promedio, por lo que su fallo puede afectar a toda la red."
+  },
+  {
+    "id": "sociedad-informacion-088",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "El estudio de los small worlds (años 60) se asocia a:",
+    "respuestas": [
+      "Barabási",
+      "Gladwell",
+      "Milgram",
+      "Rogers"
+    ],
+    "correcta": 2,
+    "explicacion": "La guía atribuye a Milgram los experimentos de los años 60 que ilustran los seis grados de separación. Barabási se vincula al enlace preferencial y Gladwell a la difusión de innovaciones."
+  },
+  {
+    "id": "sociedad-informacion-089",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "El fenómeno por el que los hubs atraen cada vez más enlaces (efecto bola de nieve) se llama:",
+    "respuestas": [
+      "Riesgo sistémico",
+      "Enlace preferencial",
+      "Punto crítico",
+      "Disintermediación"
+    ],
+    "correcta": 1,
+    "explicacion": "Los nodos ya muy conectados tienen mayor probabilidad de recibir nuevas conexiones, haciendo crecer su influencia como una bola de nieve. No debe confundirse con el riesgo sistémico de su fallo."
+  },
+  {
+    "id": "sociedad-informacion-090",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Según Gladwell, los expertos que introducen ideas nuevas y tienen credibilidad técnica son los:",
+    "respuestas": [
+      "Mavens",
+      "Salesmen",
+      "Hubs",
+      "Conectores"
+    ],
+    "correcta": 0,
+    "explicacion": "En The Tipping Point, Gladwell distingue mavens, conectores y salesmen. Los mavens acumulan conocimiento y aportan credibilidad e información especializada; los conectores enlazan comunidades y los salesmen persuaden al público. Por eso los expertos que introducen nuevas ideas son los mavens."
+  },
+  {
+    "id": "sociedad-informacion-091",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "La obra de Gladwell que explica la difusión de innovaciones mediante el punto crítico es:",
+    "respuestas": [
+      "Free Culture",
+      "Linked",
+      "The Tipping Point",
+      "Diffusion of Innovation"
+    ],
+    "correcta": 2,
+    "explicacion": "The Tipping Point, de Gladwell, describe cómo una idea puede alcanzar un punto crítico y difundirse ampliamente mediante conectores, mavens y salesmen."
+  },
+  {
+    "id": "sociedad-informacion-092",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "En la curva de adopción, ¿qué ejemplo corresponde a una innovación fundamental que puede alcanzar el 100 %?",
+    "respuestas": [
+      "Los CD de música",
+      "Los videoclubs",
+      "Los smartphones",
+      "Los videojuegos"
+    ],
+    "correcta": 2,
+    "explicacion": "Los smartphones ilustran, en el esquema de Rogers de la guía, una innovación fundamental cuya adopción tiende a la totalidad por convertirse en utilidad básica. Los ejemplos de tecnologías con cuota limitada alcanzan un techo y luego disminuyen."
+  },
+  {
+    "id": "sociedad-informacion-093",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "La introducción obligatoria del DNI electrónico es un ejemplo de decisión de adopción:",
+    "respuestas": [
+      "Individual",
+      "Por consenso",
+      "Colectiva",
+      "De autoridad"
+    ],
+    "correcta": 3,
+    "explicacion": "La decisión de autoridad se impone por un grupo o institución facultada para decidir por el conjunto. El DNI electrónico obligatorio ejemplifica esa modalidad, frente a decisiones individuales o colectivas por consenso."
+  },
+  {
+    "id": "sociedad-informacion-094",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "En el proceso de decisión de adopción, la fase en la que se comprueba que la innovación cumple las expectativas iniciales es la de:",
+    "respuestas": [
+      "Persuasión",
+      "Conocimiento",
+      "Implementación",
+      "Confirmación"
+    ],
+    "correcta": 3,
+    "explicacion": "La confirmación es la última fase: tras la implementación, se comprueba si la innovación satisface las expectativas y se reafirma o revoca la decisión. El conocimiento informa de su existencia, la persuasión forma una opinión y la implementación lleva la adopción a la práctica. El temario distingue así la valoración final de la puesta en uso."
+  },
+  {
+    "id": "sociedad-informacion-095",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Cuál es el orden correcto de las fases del proceso de decisión?",
+    "respuestas": [
+      "Conocimiento, decisión, persuasión, confirmación, implementación",
+      "Decisión, conocimiento, persuasión, implementación, confirmación",
+      "Persuasión, conocimiento, decisión, confirmación, implementación",
+      "Conocimiento, persuasión, decisión, implementación, confirmación"
+    ],
+    "correcta": 3,
+    "explicacion": "Las cinco fases de Rogers son conocimiento, persuasión, decisión, implementación y confirmación. Primero se conoce y valora la innovación, luego se acepta o rechaza, se usa y se comprueba su resultado."
+  },
+  {
+    "id": "sociedad-informacion-096",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué directiva se cita como ejemplo de decisión basada en métricas objetivas sobre eficiencia energética en edificios?",
+    "respuestas": [
+      "Reglamento (UE) 2016/679",
+      "Directiva 2012/27/UE",
+      "Directiva 2000/31/CE",
+      "Directiva 2011/83/UE"
+    ],
+    "correcta": 1,
+    "explicacion": "La guía cita históricamente la Directiva 2012/27/UE como ejemplo de policy-making apoyado en métricas de eficiencia energética. Las alternativas corresponden a otras materias normativas."
+  },
+  {
+    "id": "sociedad-informacion-097",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "El ejemplo del credit score automático ilustra que:",
+    "respuestas": [
+      "Los datos no ven aspectos como la innovación del negocio o el equipo emprendedor, por lo que el juicio humano sigue siendo necesario",
+      "La extrapolación entre contextos es siempre válida",
+      "Las decisiones automatizadas siempre son óptimas",
+      "Los datos sustituyen por completo la experiencia"
+    ],
+    "correcta": 0,
+    "explicacion": "Un modelo de credit score basado en datos históricos puede no captar la innovación o capacidad emprendedora de un negocio nuevo. El ejemplo destaca que los datos apoyan el juicio, pero no garantizan una valoración completa."
+  },
+  {
+    "id": "sociedad-informacion-098",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "En su salida a bolsa (2012), Facebook se cita como ejemplo de:",
+    "respuestas": [
+      "Valor económico de la comunicación: su cotización cayó un 11 % en dos días",
+      "Éxito inmediato del marketing de experiencias",
+      "Decisión de adopción colectiva",
+      "Innovación abierta mediante retos"
+    ],
+    "correcta": 0,
+    "explicacion": "La guía utiliza el caso histórico de Facebook de 2012, con un descenso aproximado del 11 % en dos días, para ilustrar el impacto económico de noticias, confianza y comunicación en mercados conectados."
+  },
+  {
+    "id": "sociedad-informacion-099",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "La LSSI (Ley 34/2002) transpone a España la:",
+    "respuestas": [
+      "Directiva 2012/27/UE",
+      "Directiva 2000/31/CE sobre comercio electrónico",
+      "LO 10/1995",
+      "Ley 59/2003 de firma electrónica"
+    ],
+    "correcta": 1,
+    "explicacion": "En el esquema normativo de la guía, la Ley 34/2002 de servicios de la sociedad de la información y comercio electrónico incorpora la Directiva 2000/31/CE. Se estudia como referencia del marco de los servicios electrónicos. La Directiva 2012/27/UE se cita en eficiencia energética; la Ley 59/2003 figura en el temario sobre firma electrónica."
+  },
+  {
+    "id": "sociedad-informacion-100",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Según la LSSI, ¿se necesita autorización previa para ofrecer un servicio de la sociedad de la información?",
+    "respuestas": [
+      "No, rige el principio de libertad, con restricciones por orden público, salud pública, no discriminación y protección de menores",
+      "Sí, siempre de la Agencia de Protección de Datos",
+      "Solo si el servidor está fuera de España",
+      "Sí, del Ministerio de Hacienda"
+    ],
+    "correcta": 0,
+    "explicacion": "El temario destaca el principio de libre prestación de servicios de la sociedad de la información, con ciertas restricciones justificadas. Se responde según el esquema docente y no como asesoramiento sobre autorizaciones sectoriales actuales."
+  },
+  {
+    "id": "sociedad-informacion-101",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Según la LSSI, los ISP deben conservar los datos de conexión y tráfico al menos:",
+    "respuestas": [
+      "Un año",
+      "Cinco años",
+      "Seis meses",
+      "Un mes"
+    ],
+    "correcta": 0,
+    "explicacion": "La guía y su plantilla señalan un año como respuesta esperada en el test sobre datos de conexión y tráfico. Es una formulación del material académico; no debe tomarse como regla jurídica general vigente sin comprobar la normativa aplicable al caso."
+  },
+  {
+    "id": "sociedad-informacion-102",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Según la normativa vista, los contratos electrónicos con firma electrónica reconocida:",
+    "respuestas": [
+      "No tienen validez legal",
+      "Solo valen entre empresas",
+      "Tienen la misma validez que en papel (Ley 59/2003)",
+      "Requieren ratificación notarial"
+    ],
+    "correcta": 2,
+    "explicacion": "La guía relaciona históricamente la Ley 59/2003 con la equivalencia jurídica de la firma electrónica reconocida. Esa es la respuesta esperada del temario; el marco normativo de firma electrónica ha evolucionado y aquí se reproduce el enfoque docente."
+  },
+  {
+    "id": "sociedad-informacion-103",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Según la LOPD, un dato personal es información sobre:",
+    "respuestas": [
+      "Fuentes de acceso público",
+      "Cualquier persona física o jurídica",
+      "Una persona física identificable (no jurídica)",
+      "Solo empresas inscritas en el Registro Mercantil"
+    ],
+    "correcta": 2,
+    "explicacion": "Un dato personal identifica o permite identificar a una persona física. La pregunta distingue esta noción de datos relativos exclusivamente a personas jurídicas, que no identifican por sí mismos a una persona física."
+  },
+  {
+    "id": "sociedad-informacion-104",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "En la LOPD, los datos sobre ideología, religión, origen racial, salud o vida sexual requieren:",
+    "respuestas": [
+      "Nivel de seguridad bajo",
+      "Nivel medio",
+      "Nivel de seguridad alto y cifrado",
+      "Ninguna medida especial"
+    ],
+    "correcta": 2,
+    "explicacion": "En la clasificación histórica de la LOPD utilizada por la guía, ideología, religión, origen racial, salud y vida sexual se asocian al nivel alto y medidas de cifrado. Esta respuesta sigue el esquema antiguo del temario, no los criterios actuales de seguridad basados en riesgo."
+  },
+  {
+    "id": "sociedad-informacion-105",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Respecto a la LOPD, el RGPD (Reglamento UE 2016/679):",
+    "respuestas": [
+      "Elimina el derecho de acceso",
+      "Solo es aplicable a las administraciones públicas",
+      "Añade los derechos de supresión, limitación y portabilidad, con multas de hasta 20 M€ o el 4 % de la facturación",
+      "Mantiene las sanciones máximas de 601.000 €"
+    ],
+    "correcta": 2,
+    "explicacion": "Según la comparación normativa del temario, el RGPD refuerza los derechos de los interesados, incorporando la supresión, la limitación del tratamiento y la portabilidad. La guía recoge el tramo superior de sanciones de hasta 20 millones de euros o el 4 % de la facturación anual. No desaparecen los derechos de acceso ni se restringe su ámbito a las administraciones."
+  },
+  {
+    "id": "sociedad-informacion-106",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué caracteriza a la economía de la sociedad de la información?",
+    "respuestas": [
+      "La desaparición del comercio internacional",
+      "La relevancia estratégica de información, tecnología y conocimiento",
+      "La sustitución completa de la innovación por producción física",
+      "La eliminación de la competencia"
+    ],
+    "correcta": 1,
+    "explicacion": "La economía digital se articula alrededor de información, conocimiento y tecnologías de comunicación y procesamiento. La competencia y el comercio internacional siguen existiendo; la información adquiere un valor estratégico."
+  },
+  {
+    "id": "sociedad-informacion-107",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Cómo funciona el modelo de retos de Innocentive descrito en la presentación?",
+    "respuestas": [
+      "Una organización publica un problema y recibe propuestas externas",
+      "Una empresa obliga a sus clientes a diseñar productos",
+      "Un sistema ERP resuelve automáticamente todos los problemas",
+      "Solo participan trabajadores de la propia empresa"
+    ],
+    "correcta": 0,
+    "explicacion": "Innocentive es un portal de innovación abierta: una organización formula un reto que no puede resolver por sí sola y recibe propuestas de personas o equipos externos. El mecanismo permite acceder a conocimientos especializados más allá de la plantilla. No consiste en automatizar la solución con un ERP ni en limitarse a empleados propios."
+  },
+  {
+    "id": "sociedad-informacion-108",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué modalidad de comercio electrónico describe transacciones entre empresas?",
+    "respuestas": [
+      "B2C",
+      "B2B",
+      "B2E",
+      "P2P"
+    ],
+    "correcta": 1,
+    "explicacion": "B2B (Business to Business) designa las transacciones comerciales entre empresas, por ejemplo, un fabricante que compra componentes a un proveedor. B2C es la venta al consumidor final; B2E describe la relación empresa-empleado, y P2P identifica el intercambio directo entre pares en la clasificación del temario."
+  },
+  {
+    "id": "sociedad-informacion-109",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué significa B2C?",
+    "respuestas": [
+      "Business to Consumer",
+      "Business to Administration",
+      "Business to Employee",
+      "Business to Business"
+    ],
+    "correcta": 0,
+    "explicacion": "Business to Consumer señala ventas de empresa a consumidor final. La guía usa también la denominación Business to Customer; ambas identifican al cliente final, a diferencia de B2B o B2E."
+  },
+  {
+    "id": "sociedad-informacion-110",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Cuál es un ejemplo de B2A?",
+    "respuestas": [
+      "Un usuario compra un libro en una tienda online",
+      "Una máquina solicita repuestos automáticamente",
+      "Una empresa participa en una licitación electrónica pública",
+      "Dos particulares intercambian archivos"
+    ],
+    "correcta": 2,
+    "explicacion": "B2A o B2G conecta empresas y administraciones públicas. La participación de una empresa en una licitación pública electrónica es un ejemplo de esta relación."
+  },
+  {
+    "id": "sociedad-informacion-111",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué describe M2M?",
+    "respuestas": [
+      "Relaciones comerciales entre gobiernos",
+      "Interacciones automáticas entre máquinas",
+      "Ventas entre particulares",
+      "Contratación entre empresas y empleados"
+    ],
+    "correcta": 1,
+    "explicacion": "M2M (Machine to Machine) se refiere a interacciones entre sistemas o máquinas que pueden automatizar operaciones sin intervención humana directa. El ejemplo de la guía son los pedidos autónomos de suministros. Las ventas entre personas y las transacciones empresa-empleado pertenecen a modalidades diferentes."
+  },
+  {
+    "id": "sociedad-informacion-112",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué significa P2P en la clasificación presentada?",
+    "respuestas": [
+      "Peer to Peer",
+      "Product to Provider",
+      "Public to Private",
+      "Process to Platform"
+    ],
+    "correcta": 0,
+    "explicacion": "Peer to Peer describe intercambios directos entre pares. En la clasificación de la guía se utiliza el ejemplo de archivos con licencias libres, sin la relación típica empresa-cliente."
+  },
+  {
+    "id": "sociedad-informacion-113",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué son los silos de datos?",
+    "respuestas": [
+      "Bases de datos siempre cifradas",
+      "Conjuntos de información dispersa o duplicada en sistemas desconectados",
+      "Repositorios que comparten información perfectamente",
+      "Algoritmos para predecir demanda"
+    ],
+    "correcta": 1,
+    "explicacion": "Los silos de datos aparecen cuando distintas áreas mantienen información aislada, dispersa o repetida en sistemas que no se comunican. Esto dificulta obtener una visión coherente y puede generar inconsistencias. Un ERP contribuye a consolidar estos datos; un repositorio integrado sería precisamente lo contrario de un silo."
+  },
+  {
+    "id": "sociedad-informacion-114",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué es outsourcing?",
+    "respuestas": [
+      "Trasladar obligatoriamente la sede a otro país",
+      "Contratar a terceros especializados para determinadas tareas",
+      "Vender exclusivamente a consumidores finales",
+      "Crear una red social"
+    ],
+    "correcta": 1,
+    "explicacion": "Outsourcing consiste en encargar determinadas tareas o procesos a un proveedor especializado para concentrar recursos en las actividades centrales de la empresa. No exige cambiar de país. El offshoring, por su parte, pone el foco en el traslado geográfico de procesos a equipos en ubicaciones alejadas."
+  },
+  {
+    "id": "sociedad-informacion-115",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué caracteriza a la economía en red?",
+    "respuestas": [
+      "Ausencia de vínculos entre agentes",
+      "Dependencias entre empresas, inversores, consumidores y organismos públicos",
+      "Producción exclusivamente artesanal",
+      "Independencia total de cada organización"
+    ],
+    "correcta": 1,
+    "explicacion": "Los mercados en red incluyen agentes interdependientes, con flujos de bienes, servicios e información. El grafo permite representar estas conexiones y analizar cómo un cambio afecta al conjunto."
+  },
+  {
+    "id": "sociedad-informacion-116",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué describe el concepto small worlds?",
+    "respuestas": [
+      "Redes sin grupos internos",
+      "Grupos muy conectados internamente con pocos enlaces exteriores",
+      "Sistemas sin relaciones sociales",
+      "Redes donde todos tienen idéntico número de contactos"
+    ],
+    "correcta": 1,
+    "explicacion": "En un small world hay grupos internamente densos y conexiones entre comunidades que acortan las distancias globales. La guía lo relaciona con los seis grados de separación."
+  },
+  {
+    "id": "sociedad-informacion-117",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué riesgo puede generar la caída de un hub financiero?",
+    "respuestas": [
+      "Solo una mejora automática de productividad",
+      "Riesgo sistémico por la propagación de efectos a otros actores",
+      "Desaparición de toda dependencia económica",
+      "Ninguna consecuencia para la red"
+    ],
+    "correcta": 1,
+    "explicacion": "Un hub concentra muchas conexiones y enlaza diferentes grupos de una red. Si una entidad financiera muy conectada falla, sus efectos pueden transmitirse a clientes, proveedores y otras entidades dependientes. Ese fenómeno es el riesgo sistémico: un problema de un nodo importante puede extenderse más allá de su origen."
+  },
+  {
+    "id": "sociedad-informacion-118",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "Según Gladwell, ¿qué caracteriza a los conectores?",
+    "respuestas": [
+      "Tienen contactos diversos y conectan comunidades",
+      "Solo conocen una disciplina técnica",
+      "Se limitan a elaborar presupuestos",
+      "Evitan difundir información"
+    ],
+    "correcta": 0,
+    "explicacion": "Los conectores disponen de numerosos contactos y relacionan comunidades distintas, facilitando la propagación de ideas. Los mavens aportan conocimiento y los salesmen persuasión."
+  },
+  {
+    "id": "sociedad-informacion-119",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Qué caracteriza a los salesmen en el modelo de Gladwell?",
+    "respuestas": [
+      "La capacidad de persuadir y promocionar ideas",
+      "La administración de servidores",
+      "La evaluación de estados financieros",
+      "La creación de normas de protección de datos"
+    ],
+    "correcta": 0,
+    "explicacion": "Los salesmen se caracterizan por su capacidad persuasiva, capaz de convencer a audiencias y favorecer la difusión. No se definen por tareas técnicas, financieras o regulatorias."
+  },
+  {
+    "id": "sociedad-informacion-120",
+    "unidad": "3",
+    "tema": "Aspectos Económicos y Legales de la Sociedad de la Información",
+    "pregunta": "¿Cuál de estas es una decisión colectiva de adopción?",
+    "respuestas": [
+      "Una persona compra un móvil por iniciativa propia",
+      "Un directivo impone una herramienta sin consulta",
+      "Una cooperativa vota implantar un sistema tecnológico",
+      "Un algoritmo decide sin intervención de miembros"
+    ],
+    "correcta": 2,
+    "explicacion": "Una decisión colectiva resulta del consenso del sistema social, como una cooperativa que vota una implantación. Una decisión individual o impuesta por una autoridad pertenece a otra categoría."
+  },
+  {
+    "id": "sociedad-informacion-121",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Según la unidad, los bienes intangibles:",
+    "respuestas": [
+      "Son siempre texto, audio o vídeo",
+      "No se pueden representar físicamente y contienen conocimiento (ideas, innovaciones, experiencias)",
+      "Solo existen en formato analógico",
+      "Son el soporte físico de difusión de los contenidos"
+    ],
+    "correcta": 1,
+    "explicacion": "El valor cultural intangible reside en la creación, conocimiento o experiencia, no en su soporte material. Un libro impreso es tangible; el contenido intelectual que comunica es intangible."
+  },
+  {
+    "id": "sociedad-informacion-122",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "El patrocinio directo de seguidores a creadores mediante plataformas como Patreon es un ejemplo de:",
+    "respuestas": [
+      "Nuevos apoyos directos al autor (crowdfunding y patrocinio)",
+      "Intermediación tradicional",
+      "Derechos morales",
+      "Fair use"
+    ],
+    "correcta": 0,
+    "explicacion": "Patreon ejemplifica el apoyo de seguidores a creadores mediante aportaciones directas. Permite generar ingresos complementarios y reduce la dependencia de los canales tradicionales de distribución."
+  },
+  {
+    "id": "sociedad-informacion-123",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Según la unidad, el mercado de streaming (Spotify, Netflix, Amazon) es un mercado:",
+    "respuestas": [
+      "Sin barreras ni concentración",
+      "Monopolístico estatal",
+      "Oligopólico",
+      "De competencia perfecta"
+    ],
+    "correcta": 2,
+    "explicacion": "Un oligopolio es un mercado en el que pocas empresas concentran buena parte de la oferta. La guía caracteriza así el streaming por la presencia de grandes plataformas, frente al monopolio de una sola empresa."
+  },
+  {
+    "id": "sociedad-informacion-124",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "La Fiesta del Cine, que reducía mucho el precio de las entradas unos días, se basa en:",
+    "respuestas": [
+      "La exclusividad de distribución",
+      "El fair use",
+      "La economía de escala: atraer más público con menor margen",
+      "La economía de la atención"
+    ],
+    "correcta": 2,
+    "explicacion": "La Fiesta del Cine ilustra la búsqueda de mayor volumen mediante un precio temporalmente más bajo. Si el aumento de asistencia compensa el menor margen unitario, puede mantenerse o aumentar el margen total."
+  },
+  {
+    "id": "sociedad-informacion-125",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Según la unidad, el precio de un CD en tienda frente a un álbum en tienda virtual era aproximadamente:",
+    "respuestas": [
+      "30 € frente a 15 €",
+      "6-8 € frente a 15-20 €",
+      "15-20 € frente a 6-8 €",
+      "10 € frente a 10 €"
+    ],
+    "correcta": 2,
+    "explicacion": "La guía compara el precio de CD físico, de unos 15–20 euros, con el álbum virtual, de unos 6–8 euros. Son cifras del ejemplo docente sobre reducción de costes y precios, no tarifas actuales."
+  },
+  {
+    "id": "sociedad-informacion-126",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Luna de Amazon se cita como ejemplo de:",
+    "respuestas": [
+      "Gaming en la nube ofrecido dentro de paquetes de ISP y operadores",
+      "Red social",
+      "Licencia de cultura libre",
+      "Plataforma de libros electrónicos"
+    ],
+    "correcta": 0,
+    "explicacion": "Amazon Luna se menciona como servicio de gaming en la nube. Permite ofrecer el acceso a videojuegos como servicio dentro de un ecosistema de contenidos conectado, no como licencia cultural o red social."
+  },
+  {
+    "id": "sociedad-informacion-127",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Cuál de las siguientes NO es una causa del crecimiento del mercado de contenidos digitales citada en la unidad?",
+    "respuestas": [
+      "Más uso de dispositivos móviles",
+      "Mayor penetración de Internet",
+      "El aumento de las ventas de CD y DVD",
+      "Expansión del comercio electrónico acelerada por el Covid-19"
+    ],
+    "correcta": 2,
+    "explicacion": "Los cuatro motores citados son dispositivos móviles, mayor conectividad, expansión del comercio electrónico y tecnologías emergentes. El aumento de las ventas de CD y DVD no forma parte del esquema."
+  },
+  {
+    "id": "sociedad-informacion-128",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué fuente publica un informe anual de España sobre Internet, móviles y redes?",
+    "respuestas": [
+      "DataReportal",
+      "IFPI",
+      "DeMarque",
+      "CEDRO"
+    ],
+    "correcta": 0,
+    "explicacion": "DataReportal es la fuente que cita la guía para los informes de España sobre Internet, redes sociales y dispositivos móviles. IFPI se vincula principalmente a datos de la industria musical."
+  },
+  {
+    "id": "sociedad-informacion-129",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Segmentar el mercado de contenidos «para qué se consume» corresponde al criterio de:",
+    "respuestas": [
+      "Geografía",
+      "Demografía",
+      "Propósito de uso",
+      "Tipo de plataforma"
+    ],
+    "correcta": 2,
+    "explicacion": "El propósito de uso distingue para qué se consume un contenido, por ejemplo, educación, ocio o trabajo. El comportamiento describe frecuencia y lealtad, y la demografía aporta características de los usuarios."
+  },
+  {
+    "id": "sociedad-informacion-130",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "A diferencia de la propiedad industrial, los derechos de autor:",
+    "respuestas": [
+      "Solo tienen validez nacional",
+      "Protegen marcas y diseños industriales",
+      "Nacen automáticamente con la creación de la obra",
+      "Exigen un registro formal"
+    ],
+    "correcta": 2,
+    "explicacion": "Según la guía, el derecho de autor nace con la creación de la obra original, sin exigir un registro constitutivo. La propiedad industrial se estudia como ámbito distinto, con figuras como patentes y marcas."
+  },
+  {
+    "id": "sociedad-informacion-131",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "El sistema de derecho anglosajón (Common Law):",
+    "respuestas": [
+      "Considera la jurisprudencia fuente secundaria",
+      "Solo contempla la protección de la obra (copyright) y el precedente es fuente primaria y vinculante",
+      "Es el sistema de Europa continental",
+      "Protege también los derechos morales del autor"
+    ],
+    "correcta": 1,
+    "explicacion": "La guía presenta el Common Law mediante el papel del precedente judicial y una tradición centrada en el copyright. La afirmación sobre ausencia de protección moral es una simplificación del temario y no describe por igual a todos los ordenamientos anglosajones contemporáneos."
+  },
+  {
+    "id": "sociedad-informacion-132",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "La primera versión del Convenio de Berna es de:",
+    "respuestas": [
+      "1952",
+      "1979",
+      "2001",
+      "1886"
+    ],
+    "correcta": 3,
+    "explicacion": "La primera versión del Convenio de Berna se adoptó en 1886. La guía menciona posteriores revisiones y su importancia como tratado de referencia para proteger obras literarias y artísticas."
+  },
+  {
+    "id": "sociedad-informacion-133",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Según la unidad, la diferencia más relevante entre países en materia de derechos de autor es:",
+    "respuestas": [
+      "La duración de los derechos",
+      "El formato de la obra",
+      "El idioma de la obra",
+      "La existencia de derechos patrimoniales"
+    ],
+    "correcta": 0,
+    "explicacion": "El temario destaca la duración de los derechos patrimoniales como diferencia relevante entre países. La expiración determina el paso al dominio público según las condiciones de cada jurisdicción."
+  },
+  {
+    "id": "sociedad-informacion-134",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Los derechos morales del autor:",
+    "respuestas": [
+      "No expiran nunca, por ejemplo el respeto a la integridad de la obra",
+      "Expiran a los 70 años de la muerte del autor",
+      "Solo existen en el derecho anglosajón",
+      "Pueden venderse junto con los patrimoniales"
+    ],
+    "correcta": 0,
+    "explicacion": "El material distingue la expiración de derechos patrimoniales de la protección moral, ilustrada por la integridad de la obra. La opción sigue el esquema de derechos morales del temario, no una regla universal aplicable a todo país o derecho moral."
+  },
+  {
+    "id": "sociedad-informacion-135",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "El movimiento de la cultura libre se asocia a:",
+    "respuestas": [
+      "Ikujiro Nonaka (1995)",
+      "Lawrence Lessig (2004)",
+      "Richard Stallman (2010)",
+      "Malcolm Gladwell (2002)"
+    ],
+    "correcta": 1,
+    "explicacion": "La guía vincula la cultura libre con Lawrence Lessig y su obra de 2004. El movimiento recoge ideas del software libre y propone facilitar la reutilización mediante permisos expresos de licencia."
+  },
+  {
+    "id": "sociedad-informacion-136",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Cuál de las siguientes NO es una de las cuatro libertades de la cultura libre?",
+    "respuestas": [
+      "Uso",
+      "Compartir",
+      "Libertad de registrar patentes sobre la obra",
+      "Estudio"
+    ],
+    "correcta": 2,
+    "explicacion": "Las cuatro libertades enumeradas son usar, estudiar, compartir copias y mejorar mediante obras derivadas. Registrar patentes sobre la obra no constituye una de ellas."
+  },
+  {
+    "id": "sociedad-informacion-137",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Las licencias de cultura libre sustituyen «todos los derechos reservados» por:",
+    "respuestas": [
+      "«Uso exclusivamente comercial»",
+      "«Algunos derechos reservados»",
+      "«Derechos cedidos al Estado»",
+      "«Ningún derecho reservado»"
+    ],
+    "correcta": 1,
+    "explicacion": "Las licencias libres conservan derechos de autor pero otorgan permisos amplios de uso, redistribución y transformación. El lema «algunos derechos reservados» representa esa transición."
+  },
+  {
+    "id": "sociedad-informacion-138",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué licencia Creative Commons usa Wikipedia?",
+    "respuestas": [
+      "CC BY-SA",
+      "CC0",
+      "CC BY-ND",
+      "CC BY-NC"
+    ],
+    "correcta": 0,
+    "explicacion": "La guía identifica CC BY-SA (Atribución-CompartirIgual) como la licencia utilizada por Wikipedia. La atribución exige reconocer la autoría y CompartirIgual exige conservar la licencia en las adaptaciones. CC BY-ND restringe las obras derivadas, CC BY-NC los usos comerciales y CC0 es una herramienta distinta de renuncia o dedicación al dominio público."
+  },
+  {
+    "id": "sociedad-informacion-139",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "En las reglas de Creative Commons, ¿qué condiciones son incompatibles entre sí?",
+    "respuestas": [
+      "BY y SA",
+      "NC y SA",
+      "BY y NC",
+      "ND (Sin Obra Derivada) y SA (Compartir Igual)"
+    ],
+    "correcta": 3,
+    "explicacion": "ND impide distribuir adaptaciones y SA exige compartir adaptaciones con la misma licencia. No pueden combinarse en una licencia CC porque una cláusula presupone modificaciones compartidas y la otra las restringe."
+  },
+  {
+    "id": "sociedad-informacion-140",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué caracterizaba al modelo analógico de distribución cultural?",
+    "respuestas": [
+      "La reproducción de copias a coste marginal casi nulo.",
+      "La ausencia de intermediarios.",
+      "La personalización algorítmica de todos los contenidos.",
+      "La inversión inicial centralizada y la venta ligada a soportes físicos."
+    ],
+    "correcta": 3,
+    "explicacion": "El mercado analógico exigía inversión inicial, producción física de copias y una red de distribución. El modelo digital reduce costes de copia y amplía el acceso por Internet, desplazando parte de esa estructura."
+  },
+  {
+    "id": "sociedad-informacion-141",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué combinación explica la transformación digital de las industrias culturales?",
+    "respuestas": [
+      "Menor coste de copia, distribución masiva y herramientas de trabajo distribuido.",
+      "Mayor coste de copia, distribución local y trabajo presencial.",
+      "Desaparición de Internet y aumento de intermediarios tradicionales.",
+      "Menor variedad, mayor coste logístico y exclusividad física."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía identifica tres condiciones de la transformación digital cultural: reducción drástica del coste de copia, distribución rápida y masiva por Internet y herramientas que permiten trabajar de forma distribuida. Con ellas disminuye la dependencia de fabricación, almacenamiento y logística de soportes físicos. Las demás opciones invierten estos cambios."
+  },
+  {
+    "id": "sociedad-informacion-142",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué distingue al prosumidor del consumidor pasivo?",
+    "respuestas": [
+      "Consume contenidos sin participar en su difusión.",
+      "Únicamente financia a los productores.",
+      "Consume, produce, remezcla y comparte contenidos.",
+      "Solo adquiere productos físicos."
+    ],
+    "correcta": 2,
+    "explicacion": "El prosumidor es simultáneamente consumidor y participante activo en la creación, modificación y difusión de contenidos. No es un receptor pasivo ni se limita a financiar a los productores."
+  },
+  {
+    "id": "sociedad-informacion-143",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué expectativa del público digital se relaciona con acceder al contenido cuando y donde quiera?",
+    "respuestas": [
+      "Propiedad industrial.",
+      "Omnicanalidad.",
+      "Segmentación demográfica.",
+      "Patrocinio."
+    ],
+    "correcta": 1,
+    "explicacion": "La omnicanalidad busca que el usuario acceda al contenido cuando y donde quiera, a través de distintos canales o dispositivos. La segmentación demográfica clasifica perfiles y el patrocinio financia obras."
+  },
+  {
+    "id": "sociedad-informacion-144",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué representa la desintermediación para un autor?",
+    "respuestas": [
+      "La imposibilidad de distribuir internacionalmente.",
+      "La obligación de contratar una editorial.",
+      "La eliminación automática de sus derechos.",
+      "La reducción de la dependencia de intermediarios tradicionales."
+    ],
+    "correcta": 3,
+    "explicacion": "La desintermediación permite a los creadores difundir contenidos mediante plataformas digitales, con menor dependencia de editoriales, discográficas y distribuidores tradicionales. Esto aumenta su autonomía y favorece la llegada a audiencias amplias. No significa que desaparezcan todos los intermediarios ni que se pierdan los derechos de autor."
+  },
+  {
+    "id": "sociedad-informacion-145",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué cambio caracteriza el paso de la venta de copias al streaming?",
+    "respuestas": [
+      "Se elimina cualquier pago por contenidos.",
+      "Se vuelve imprescindible fabricar soportes físicos.",
+      "Se incrementa necesariamente el coste de reproducción.",
+      "Se monetiza el acceso al contenido en lugar de la adquisición de cada copia."
+    ],
+    "correcta": 3,
+    "explicacion": "El modelo de venta de bienes entrega al consumidor una copia concreta. El streaming y las suscripciones desplazan el negocio hacia el servicio: el usuario obtiene acceso al catálogo mientras se cumplen las condiciones de la plataforma, sin adquirir necesariamente una copia. Los ingresos pueden proceder de cuotas, publicidad u otros mecanismos."
+  },
+  {
+    "id": "sociedad-informacion-146",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Por qué la disponibilidad de contenidos no garantiza su éxito económico?",
+    "respuestas": [
+      "Porque los contenidos digitales carecen de valor.",
+      "Porque los contenidos compiten por la atención limitada del usuario.",
+      "Porque todos los usuarios pagan por cada copia.",
+      "Porque Internet impide distribuir contenidos globalmente."
+    ],
+    "correcta": 1,
+    "explicacion": "La oferta digital es abundante, pero el tiempo y atención de los usuarios son limitados. Disponibilidad no equivale automáticamente a audiencia, ingresos o éxito."
+  },
+  {
+    "id": "sociedad-informacion-147",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Un distribuidor reduce su margen unitario de 8 a 4 euros. ¿Cuántas unidades debe vender para igualar el margen total anterior de 10.000 unidades?",
+    "respuestas": [
+      "10.000 unidades.",
+      "40.000 unidades.",
+      "20.000 unidades.",
+      "5.000 unidades."
+    ],
+    "correcta": 2,
+    "explicacion": "El margen anterior era 8 × 10.000 = 80.000 euros. Si el margen unitario cae a 4 euros, deben venderse 80.000 / 4 = 20.000 unidades para igualar el margen total, suponiendo que las demás condiciones no cambien. Es una aplicación numérica del principio de economías de escala ilustrado en la guía con la Fiesta del Cine."
+  },
+  {
+    "id": "sociedad-informacion-148",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué producto ejemplifica una estrategia de valor añadido?",
+    "respuestas": [
+      "Un archivo duplicado sin autorización.",
+      "Una copia idéntica sin prestaciones adicionales.",
+      "Una reducción de la calidad del servicio.",
+      "Una edición de coleccionista."
+    ],
+    "correcta": 3,
+    "explicacion": "Una edición de coleccionista aporta características o experiencias que diferencian el producto frente a una copia básica. La guía cita también conciertos como fuentes de valor añadido."
+  },
+  {
+    "id": "sociedad-informacion-149",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Por qué se cruzan informes de distintas entidades al analizar el mercado digital?",
+    "respuestas": [
+      "Porque la información disponible puede ser parcial y escasa.",
+      "Porque no existen diferencias entre fuentes.",
+      "Porque todas las empresas publican datos completos.",
+      "Porque los datos nacionales nunca son útiles."
+    ],
+    "correcta": 0,
+    "explicacion": "Las cifras de sectores como el editorial pueden ser parciales porque las empresas no publican todas sus ventas. Cruzar informes de varias entidades ayuda a construir una imagen más completa."
+  },
+  {
+    "id": "sociedad-informacion-150",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "Una plataforma clasifica usuarios según frecuencia y duración de consumo. ¿Qué segmentación aplica?",
+    "respuestas": [
+      "Conductual o por comportamiento.",
+      "Demográfica.",
+      "Geográfica.",
+      "Por tipo de contenido."
+    ],
+    "correcta": 0,
+    "explicacion": "La segmentación conductual clasifica por el comportamiento real: frecuencia, duración, intensidad de consumo o lealtad. La demográfica usa edad, género u otras características de población; la geográfica distingue regiones, y la de contenido agrupa por el producto consumido. La pregunta usa indicadores de comportamiento."
+  },
+  {
+    "id": "sociedad-informacion-151",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué plataforma facilita la autopublicación de libros?",
+    "respuestas": [
+      "IFPI.",
+      "DataReportal.",
+      "OpenStreetMap.",
+      "Amazon KDP."
+    ],
+    "correcta": 3,
+    "explicacion": "Amazon KDP es una plataforma de autopublicación citada en el temario. Permite a un autor distribuir libros sin depender necesariamente de una editorial tradicional."
+  },
+  {
+    "id": "sociedad-informacion-152",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué formato alcanzó su máximo de ventas musicales hacia 1999-2000?",
+    "respuestas": [
+      "El libro electrónico.",
+      "El streaming.",
+      "El CD.",
+      "El podcast."
+    ],
+    "correcta": 2,
+    "explicacion": "Los datos de la IFPI citados en la guía sitúan el máximo de ventas de CD hacia 1999–2000. Posteriormente, el MP3, el intercambio de archivos y el cambio en los hábitos de consumo contribuyeron al descenso de las ventas físicas. El streaming se consolidó más tarde, por lo que no corresponde a aquel máximo del CD."
+  },
+  {
+    "id": "sociedad-informacion-153",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué criterio se utiliza al segmentar usuarios por edad y perfil?",
+    "respuestas": [
+      "Demografía.",
+      "Formato de archivo.",
+      "Tipo de licencia.",
+      "Propósito de uso."
+    ],
+    "correcta": 0,
+    "explicacion": "La demografía clasifica por características como edad, género y nivel educativo. No debe confundirse con frecuencia de consumo, propósito o localización."
+  },
+  {
+    "id": "sociedad-informacion-154",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué segmentación diferencia mercados por país o región?",
+    "respuestas": [
+      "Conductual.",
+      "Por propósito de uso.",
+      "Por tipo de contenido.",
+      "Geográfica."
+    ],
+    "correcta": 3,
+    "explicacion": "La segmentación geográfica distingue mercados por país, región o área territorial. Es diferente de agrupar a los usuarios por conducta, plataforma o perfil demográfico."
+  },
+  {
+    "id": "sociedad-informacion-155",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué debe presumirse si una obra no indica ninguna licencia?",
+    "respuestas": [
+      "Que se distribuye bajo CC BY-SA.",
+      "Que permite cualquier modificación comercial.",
+      "Que está protegida por derechos de autor.",
+      "Que pertenece automáticamente al dominio público."
+    ],
+    "correcta": 2,
+    "explicacion": "El temario establece que la protección de los derechos de autor nace con la creación y no depende de exhibir una licencia. La ausencia de una licencia explícita no equivale a una autorización general de reutilización, modificación o explotación comercial, ni implica que la obra pertenezca al dominio público."
+  },
+  {
+    "id": "sociedad-informacion-156",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué principio establece el Convenio de Berna respecto a las formalidades?",
+    "respuestas": [
+      "La protección no depende de formalidades.",
+      "Toda obra debe patentarse.",
+      "Solo se protegen obras vendidas comercialmente.",
+      "La protección exige una licencia Creative Commons."
+    ],
+    "correcta": 0,
+    "explicacion": "Una de las tres directrices que recoge la guía es la protección de oficio sin requisitos ni formalidades. Por tanto, en el planteamiento del test, el derecho de autor no surge por patentar la obra, venderla o escoger una licencia Creative Commons. Se distingue así la existencia de protección de las posibles formalidades para otros tipos de derechos."
+  },
+  {
+    "id": "sociedad-informacion-157",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿A qué se refieren los derechos patrimoniales?",
+    "respuestas": [
+      "A la nacionalidad del lector.",
+      "A la edad del autor.",
+      "Al formato físico del soporte.",
+      "A la explotación económica de la obra."
+    ],
+    "correcta": 3,
+    "explicacion": "Los derechos patrimoniales se refieren a la explotación económica de la obra, como reproducirla, distribuirla o comunicarla. Los derechos morales protegen el vínculo personal del autor con su creación."
+  },
+  {
+    "id": "sociedad-informacion-158",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué ocurre cuando expiran los derechos de explotación de una obra?",
+    "respuestas": [
+      "La obra adquiere automáticamente una licencia NC.",
+      "La obra se convierte en una patente.",
+      "La obra pasa al dominio público.",
+      "La obra deja de existir legalmente."
+    ],
+    "correcta": 2,
+    "explicacion": "Según el esquema de la guía, al expirar los derechos de explotación la obra entra en el dominio público. Esto se distingue de una licencia voluntaria otorgada mientras existen derechos patrimoniales."
+  },
+  {
+    "id": "sociedad-informacion-159",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué dos licencias Creative Commons se consideran licencias de cultura libre?",
+    "respuestas": [
+      "CC BY y CC BY-SA.",
+      "CC BY-NC-SA y CC BY-NC-ND.",
+      "CC BY-NC y CC BY-ND.",
+      "CC BY-ND y CC BY-SA."
+    ],
+    "correcta": 0,
+    "explicacion": "Dentro de las seis licencias Creative Commons, CC BY y CC BY-SA permiten redistribución, modificación y uso comercial, con atribución y, en BY-SA, obligación de compartir las adaptaciones bajo la misma licencia. NC impide determinados usos comerciales y ND impide compartir adaptaciones, por lo que esas condiciones excluyen la clasificación de obra cultural libre del temario."
+  },
+  {
+    "id": "sociedad-informacion-160",
+    "unidad": "4",
+    "tema": "Industrias Culturales y Nuevos Contenidos Digitales",
+    "pregunta": "¿Qué capa de Creative Commons facilita el reconocimiento automatizado de licencias?",
+    "respuestas": [
+      "El resumen exclusivamente impreso.",
+      "El registro de marcas.",
+      "Los metadatos legibles por máquinas.",
+      "La firma manuscrita del lector."
+    ],
+    "correcta": 2,
+    "explicacion": "Las licencias CC tienen código legal, resumen legible por personas y metadatos legibles por máquinas. Estos últimos permiten que programas y buscadores identifiquen automáticamente condiciones de reutilización."
+  },
+  {
+    "id": "sociedad-informacion-161",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "El reciente estudio sobre previsiones del mercado de big data hasta 2025 ha sido publicado por:",
+    "respuestas": [
+      "Gartner Consulting.",
+      "BBVA Innovation Center.",
+      "Grupo Santander.",
+      "Google."
+    ],
+    "correcta": 1,
+    "explicacion": "El estudio citado en el temario fue publicado por BBVA Innovation Center en marzo de 2015 y proyectaba la evolución del mercado hasta 2025. No se trata de un informe reciente actualizado a la fecha de estudio."
+  },
+  {
+    "id": "sociedad-informacion-162",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "Uno de los principales problemas legales que debe contemplar la conducción automática de vehículos es:",
+    "respuestas": [
+      "La adecuación a la normativa de privacidad de datos.",
+      "La responsabilidad civil y penal asociada en caso de accidente.",
+      "La velocidad máxima permitida para el vehículo.",
+      "La adecuación a la normativa de servicios de la sociedad de la información."
+    ],
+    "correcta": 1,
+    "explicacion": "La plantilla destaca la responsabilidad civil y penal cuando un vehículo autónomo provoca un accidente: determinar quién responde por el daño es un reto central. La privacidad también puede ser relevante, pero la opción esperada es B. El test no desarrolla aquí el régimen jurídico aplicable."
+  },
+  {
+    "id": "sociedad-informacion-163",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "La dimensión de variedad en big data implica que pueden aparecer datos:",
+    "respuestas": [
+      "Estructurados y no estructurados.",
+      "Aleatorios.",
+      "Alineados y no alineados.",
+      "Numéricos, categóricos o de otro tipo."
+    ],
+    "correcta": 0,
+    "explicacion": "La variedad engloba formatos heterogéneos como tablas estructuradas, texto, audio o vídeo. Los datos semiestructurados también forman parte de esta dimensión. La opción A es la que marca la plantilla y expresa la distinción principal del temario."
+  },
+  {
+    "id": "sociedad-informacion-164",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "La cantidad de datos que puede generar un solo avión comercial en vuelo cada hora es de:",
+    "respuestas": [
+      "Varios MB.",
+      "Decenas de TB.",
+      "Decenas de GB.",
+      "Decenas de PB."
+    ],
+    "correcta": 1,
+    "explicacion": "La guía ilustra el volumen de Big Data con aviones comerciales que generan decenas de terabytes por hora durante el vuelo, por ejemplo, mediante sensores de motores. Se usa el orden de magnitud docente, no una cifra fija para todos los aviones."
+  },
+  {
+    "id": "sociedad-informacion-165",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "La aplicación de tecnologías big data es válida:",
+    "respuestas": [
+      "Solo para grandes corporaciones.",
+      "Para empresas de cualquier tipo y tamaño que trabajen con datos.",
+      "Solo para administraciones públicas.",
+      "Solo para PYMEs."
+    ],
+    "correcta": 1,
+    "explicacion": "El uso de técnicas de Big Data no se restringe a empresas grandes ni a administraciones. Una organización de cualquier tamaño puede aprovechar datos cuando las características y objetivos justifican dichas técnicas."
+  },
+  {
+    "id": "sociedad-informacion-166",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "Una de las principales aplicaciones de las tecnologías big data para publicidad y marketing es:",
+    "respuestas": [
+      "Fidelización de clientes y personalización de anuncios.",
+      "Creación de anuncios personalizados.",
+      "Realización de campañas para el público en general, sin distinguir grupos de interés.",
+      "Fidelización de clientes."
+    ],
+    "correcta": 0,
+    "explicacion": "El análisis de información sobre hábitos y compras puede utilizarse para fidelizar clientes y adaptar los anuncios a perfiles de interés. La respuesta A reúne ambas aplicaciones, mientras B y D recogen cada una por separado."
+  },
+  {
+    "id": "sociedad-informacion-167",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "La ingeniería y el análisis de big data tienen una relación directa con:",
+    "respuestas": [
+      "La toma de decisiones basada en intuiciones.",
+      "El descenso de la competitividad en ciertos sectores económicos.",
+      "El aumento de la concesión de créditos a empresas.",
+      "El desarrollo de una cadena de valor estratégica sobre los datos."
+    ],
+    "correcta": 3,
+    "explicacion": "Crear valor con datos exige capturarlos, almacenarlos, transformarlos, analizarlos y convertirlos en decisiones útiles. La ingeniería y el análisis son eslabones de esa cadena de valor, no una mera sustitución de decisiones por intuición."
+  },
+  {
+    "id": "sociedad-informacion-168",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "La producción artesanal mediada por la tecnología ha experimentado un gran avance gracias a la aparición de:",
+    "respuestas": [
+      "Las impresoras en 3D.",
+      "Los dispositivos de control y monitorización.",
+      "Las redes de sensores.",
+      "Los sistemas de computación distribuida."
+    ],
+    "correcta": 0,
+    "explicacion": "La impresión 3D permite fabricar objetos personalizados mediante modelos digitales y producción por capas, posibilitando nuevas formas de fabricación artesanal. La plantilla identifica las impresoras 3D; el cuerpo teórico de esta guía no desarrolla ampliamente este ejemplo."
+  },
+  {
+    "id": "sociedad-informacion-169",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "Respecto al análisis de información de los usuarios en redes sociales, podemos decir que:",
+    "respuestas": [
+      "No puede proporcionar información sobre sus gustos, rasgos personales o situación actual.",
+      "Solo podemos deducir algunos datos sobre grupos pequeños de usuarios.",
+      "Puede proporcionar información sobre sus gustos, pero no sobre su situación o rasgos personales.",
+      "Puede proporcionar información sobre sus gustos, rasgos personales o situación actual."
+    ],
+    "correcta": 3,
+    "explicacion": "La actividad social en redes contiene señales de preferencias, contexto y características personales que pueden inferirse mediante análisis. Tales inferencias no garantizan exactitud y plantean riesgos de privacidad; la clave D es la respuesta del test."
+  },
+  {
+    "id": "sociedad-informacion-170",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "Según un estudio de BBVA Innovation Center, en 2019:",
+    "respuestas": [
+      "El 50 % de las empresas usarán exclusivamente datos internos.",
+      "El 100 % de las empresas usarán solo repositorios open data.",
+      "El 80 % de las empresas usarán tecnologías cloud para big data.",
+      "El 100 % de las empresas comprarán datos externos."
+    ],
+    "correcta": 3,
+    "explicacion": "BBVA Innovation Center preveía que en 2019 el 100 % de las empresas comprarían datos externos. La pregunta solicita la previsión histórica recogida por el temario, no una comprobación de que realmente todas lo hicieran."
+  },
+  {
+    "id": "sociedad-informacion-171",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Quién popularizó la metáfora «los datos son el nuevo petróleo» según la guía?",
+    "respuestas": [
+      "Doug Laney",
+      "Bernard Marr",
+      "Clive Humby",
+      "Stephen Hawking"
+    ],
+    "correcta": 2,
+    "explicacion": "Humby (2006) vincula el valor de los datos con su refinamiento mediante procesamiento y análisis, de modo análogo al petróleo crudo."
+  },
+  {
+    "id": "sociedad-informacion-172",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué cifra de volumen global de datos recoge la guía como estimación para 2025?",
+    "respuestas": [
+      "181 TB",
+      "181 ZB",
+      "64,2 ZB",
+      "154 PB"
+    ],
+    "correcta": 1,
+    "explicacion": "La guía compara 64,2 ZB en 2020 con 181 ZB en 2025. Son estimaciones de referencia del temario, no una medición actualizada."
+  },
+  {
+    "id": "sociedad-informacion-173",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué perfil construye modelos predictivos mediante estadística, programación y aprendizaje automático?",
+    "respuestas": [
+      "Data Scientist",
+      "Data Steward",
+      "Data Architect",
+      "Chief Data Officer"
+    ],
+    "correcta": 0,
+    "explicacion": "El científico de datos emplea técnicas estadísticas y ML para modelar y predecir. Otros perfiles se ocupan de infraestructura, gobierno o estrategia."
+  },
+  {
+    "id": "sociedad-informacion-174",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Quién crea y mantiene la infraestructura de ingestión y procesamiento a gran escala?",
+    "respuestas": [
+      "Data Scientist",
+      "Data Steward",
+      "Business Data Analyst",
+      "Data Engineer"
+    ],
+    "correcta": 3,
+    "explicacion": "El ingeniero de datos desarrolla y mantiene pipelines e infraestructura que suministran datos fiables a usuarios analíticos."
+  },
+  {
+    "id": "sociedad-informacion-175",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué perfil vela por la calidad, seguridad y disponibilidad cotidiana de los datos?",
+    "respuestas": [
+      "Data Architect",
+      "Data Scientist",
+      "Data Steward",
+      "Business Data Analyst"
+    ],
+    "correcta": 2,
+    "explicacion": "El Data Steward aplica políticas de gobierno y actúa de enlace operativo entre tecnología y negocio. El arquitecto diseña plataformas; el científico desarrolla modelos."
+  },
+  {
+    "id": "sociedad-informacion-176",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Quién lidera la estrategia de datos y la alineación con objetivos de negocio?",
+    "respuestas": [
+      "Data Engineer",
+      "Chief Data Officer",
+      "Administrador de redes",
+      "Data Analyst"
+    ],
+    "correcta": 1,
+    "explicacion": "El CDO es responsable de la estrategia global del dato, su calidad, gobierno y alineación con la dirección empresarial."
+  },
+  {
+    "id": "sociedad-informacion-177",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué perfil diseña plataformas de datos seguras, eficientes y escalables?",
+    "respuestas": [
+      "Data Steward",
+      "Data Analyst",
+      "Data Architect",
+      "Business Data Analyst"
+    ],
+    "correcta": 2,
+    "explicacion": "El arquitecto de datos define estructura, tecnologías y documentación de las plataformas. El ingeniero implementa los flujos operativos."
+  },
+  {
+    "id": "sociedad-informacion-178",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué se entiende por data literacy?",
+    "respuestas": [
+      "Capacidad de interpretar, cuestionar y utilizar datos para decidir",
+      "Traducción automática de lenguajes SQL",
+      "Rapidez de transmisión de paquetes",
+      "Volumen de archivos que almacena un servidor"
+    ],
+    "correcta": 0,
+    "explicacion": "La alfabetización de datos permite leer e interpretar información, valorar su calidad y utilizarla en decisiones fundamentadas."
+  },
+  {
+    "id": "sociedad-informacion-179",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué ventaja principal aporta cloud computing al Big Data?",
+    "respuestas": [
+      "Infraestructura escalable bajo demanda",
+      "Capacidad fija independiente de la demanda",
+      "Eliminación de necesidades de seguridad",
+      "Prohibición de datos no estructurados"
+    ],
+    "correcta": 0,
+    "explicacion": "La nube permite ajustar recursos de cómputo y almacenamiento, con modalidades IaaS, PaaS y SaaS. El gobierno y la seguridad siguen siendo necesarios."
+  },
+  {
+    "id": "sociedad-informacion-180",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué arquitectura almacena datos en su formato original sin exigir un esquema previo?",
+    "respuestas": [
+      "Base de datos relacional normalizada",
+      "Data Warehouse tradicional",
+      "Data Lake",
+      "Cuadro de mando de BI"
+    ],
+    "correcta": 2,
+    "explicacion": "Un Data Lake puede conservar datos heterogéneos antes de definir cómo analizarlos. Un Data Warehouse suele estructurar la información para consultas."
+  },
+  {
+    "id": "sociedad-informacion-181",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿En qué puede convertirse un Data Lake sin catálogo, calidad ni gobernanza?",
+    "respuestas": [
+      "Data Warehouse",
+      "Pipeline de captura",
+      "Data Swamp",
+      "Data Mesh"
+    ],
+    "correcta": 2,
+    "explicacion": "El data swamp es un lago desorganizado cuyos datos son difíciles de encontrar, comprender y reutilizar. Gobernanza y metadatos evitan esa degradación."
+  },
+  {
+    "id": "sociedad-informacion-182",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué arquitectura combina características de un Data Lake y un Data Warehouse?",
+    "respuestas": [
+      "Data Lineage",
+      "Data Lakehouse",
+      "Data Mesh",
+      "Edge Computing"
+    ],
+    "correcta": 1,
+    "explicacion": "El Lakehouse combina flexibilidad de almacenamiento con capacidades de gestión y análisis propias de un almacén. Delta Lake e Iceberg se citan como tecnologías representativas."
+  },
+  {
+    "id": "sociedad-informacion-183",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué caracteriza al Data Mesh?",
+    "respuestas": [
+      "Centralización exclusiva en una base SQL",
+      "Carencia intencionada de gobernanza",
+      "Datos almacenados solo en dispositivos IoT",
+      "Datos gestionados como productos por dominios descentralizados"
+    ],
+    "correcta": 3,
+    "explicacion": "El modelo distribuye responsabilidades a los dominios de negocio y requiere gobernanza común; no equivale a acumular datos desordenados."
+  },
+  {
+    "id": "sociedad-informacion-184",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Por qué se procesa información cerca de la fuente mediante Edge Computing?",
+    "respuestas": [
+      "Para impedir el análisis en tiempo real",
+      "Para reducir la latencia",
+      "Para sustituir todas las redes por archivos físicos",
+      "Para eliminar sensores"
+    ],
+    "correcta": 1,
+    "explicacion": "Procesar cerca del dispositivo reduce recorridos hacia centros remotos y permite respuestas más rápidas en escenarios sensibles a la latencia."
+  },
+  {
+    "id": "sociedad-informacion-185",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué dimensión de Big Data describe la calidad y credibilidad de los datos?",
+    "respuestas": [
+      "Velocidad",
+      "Volumen",
+      "Veracidad",
+      "Variedad"
+    ],
+    "correcta": 2,
+    "explicacion": "Los resultados dependen de la fiabilidad de los datos. Velocidad describe el ritmo, volumen la cantidad y variedad la heterogeneidad."
+  },
+  {
+    "id": "sociedad-informacion-186",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué V se relaciona con analizar transacciones casi en tiempo real para detectar fraude?",
+    "respuestas": [
+      "Variedad",
+      "Velocidad",
+      "Veracidad",
+      "Volumen"
+    ],
+    "correcta": 1,
+    "explicacion": "La velocidad mide la rapidez con que se generan, ingieren y procesan los datos. La detección inmediata de operaciones sospechosas es el ejemplo del temario."
+  },
+  {
+    "id": "sociedad-informacion-187",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "Una tabla de un sistema SQL con columnas y tipos predefinidos contiene datos:",
+    "respuestas": [
+      "Semiestructurados",
+      "Estructurados",
+      "Necesariamente abiertos",
+      "No estructurados"
+    ],
+    "correcta": 1,
+    "explicacion": "Los datos estructurados respetan un esquema fijo, habitual en bases relacionales. La estructura no determina por sí sola el régimen de acceso."
+  },
+  {
+    "id": "sociedad-informacion-188",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Cuál es un ejemplo de datos semiestructurados?",
+    "respuestas": [
+      "Tabla relacional de esquema rígido",
+      "Vídeo sin metadatos analíticos",
+      "Documentos JSON con claves y valores",
+      "Audio analógico aislado"
+    ],
+    "correcta": 2,
+    "explicacion": "JSON y XML usan claves, etiquetas o metadatos que organizan la información sin exigir un esquema relacional fijo."
+  },
+  {
+    "id": "sociedad-informacion-189",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué tipo de datos representa más del 80 % según la estimación de IBM citada?",
+    "respuestas": [
+      "Exclusivamente relacionales",
+      "No estructurados",
+      "Sólo semiestructurados",
+      "Estáticos de censos"
+    ],
+    "correcta": 1,
+    "explicacion": "Texto libre, vídeo, imágenes y audio son ejemplos no estructurados. La guía recoge la estimación de IBM de 2023; es una referencia del temario."
+  },
+  {
+    "id": "sociedad-informacion-190",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué distingue los datos dinámicos frente a los estáticos?",
+    "respuestas": [
+      "Cambian continuamente o en tiempo real",
+      "No pueden tener origen humano",
+      "Siempre tienen formato SQL",
+      "Nunca se actualizan"
+    ],
+    "correcta": 0,
+    "explicacion": "Los dinámicos reflejan procesos cambiantes como el tráfico; los estáticos corresponden a una instantánea o registro histórico."
+  },
+  {
+    "id": "sociedad-informacion-191",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué caso ilustra el uso de preferencias de la audiencia para pasar de distribución a producción audiovisual?",
+    "respuestas": [
+      "IBM Watson en Jeopardy!",
+      "Apache Kafka",
+      "Netflix",
+      "Walmart"
+    ],
+    "correcta": 2,
+    "explicacion": "Netflix analiza preferencias y valoraciones para orientar decisiones de contenidos y producción. Walmart ejemplifica inventarios y cadena de suministro."
+  },
+  {
+    "id": "sociedad-informacion-192",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué etapa del pipeline recopila datos de fuentes heterogéneas y valida su procedencia?",
+    "respuestas": [
+      "Orquestación y monitoreo",
+      "Presentación",
+      "Modelado predictivo",
+      "Captura e ingestión"
+    ],
+    "correcta": 3,
+    "explicacion": "La primera fase incorpora datos crudos y registra metadatos, origen y validaciones iniciales. La transformación y el análisis llegan después."
+  },
+  {
+    "id": "sociedad-informacion-193",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué herramienta se cita para la ingestión de eventos en streaming?",
+    "respuestas": [
+      "Apache Airflow",
+      "Apache Kafka",
+      "Tableau",
+      "Matplotlib"
+    ],
+    "correcta": 1,
+    "explicacion": "Kafka se usa para transporte e ingestión de flujos de eventos. Tableau y Matplotlib se orientan a visualización; Airflow orquesta tareas."
+  },
+  {
+    "id": "sociedad-informacion-194",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué describe Data Lineage?",
+    "respuestas": [
+      "La frecuencia de conexión a Internet",
+      "La pérdida irreversible de metadatos",
+      "Un modelo de predicción de ventas",
+      "La trazabilidad del origen y recorrido del dato"
+    ],
+    "correcta": 3,
+    "explicacion": "El linaje permite seguir la procedencia y transformaciones de un dato, lo que facilita auditoría, confianza y calidad."
+  },
+  {
+    "id": "sociedad-informacion-195",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿En qué se distingue una arquitectura Lambda de una Kappa?",
+    "respuestas": [
+      "Lambda combina procesamiento por lotes y streaming; Kappa trabaja con flujos continuos",
+      "Ambas excluyen el procesamiento en tiempo real",
+      "Lambda no procesa datos y Kappa solo genera gráficos",
+      "Kappa requiere exclusivamente bases relacionales"
+    ],
+    "correcta": 0,
+    "explicacion": "Lambda mantiene caminos de lotes y velocidad; Kappa simplifica el diseño apoyándose en procesamiento de flujo continuo."
+  },
+  {
+    "id": "sociedad-informacion-196",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "Un informe que explica por qué disminuyeron las ventas pertenece a la analítica:",
+    "respuestas": [
+      "Descriptiva",
+      "Prescriptiva",
+      "Diagnóstica",
+      "Predictiva"
+    ],
+    "correcta": 2,
+    "explicacion": "La diagnóstica busca causas. La descriptiva relata lo ocurrido, la predictiva estima resultados futuros y la prescriptiva recomienda acciones."
+  },
+  {
+    "id": "sociedad-informacion-197",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué nivel analítico responde a «qué debemos hacer»?",
+    "respuestas": [
+      "Diagnóstico",
+      "Prescriptivo",
+      "Descriptivo",
+      "Predictivo"
+    ],
+    "correcta": 1,
+    "explicacion": "La analítica prescriptiva utiliza resultados y restricciones para recomendar acciones, mientras la predictiva estima futuros acontecimientos."
+  },
+  {
+    "id": "sociedad-informacion-198",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Cuál es la finalidad de la fase de presentación del pipeline?",
+    "respuestas": [
+      "Recolectar exclusivamente archivos de registros",
+      "Traducir el análisis en información visual y accionable",
+      "Entrenar todos los modelos desde cero",
+      "Definir solo permisos de seguridad"
+    ],
+    "correcta": 1,
+    "explicacion": "Presentar permite comunicar resultados con paneles, gráficos y narrativas comprensibles para quienes deben tomar decisiones."
+  },
+  {
+    "id": "sociedad-informacion-199",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Qué representa un DAG en la orquestación de un pipeline?",
+    "respuestas": [
+      "Un formato de vídeo no estructurado",
+      "Un grafo acíclico dirigido de dependencias entre tareas",
+      "Una base de datos de acceso geográfico",
+      "Un método de cifrado de contraseñas"
+    ],
+    "correcta": 1,
+    "explicacion": "Un DAG representa el orden y las dependencias entre tareas sin ciclos. Ayuda al orquestador a programar ejecuciones compatibles."
+  },
+  {
+    "id": "sociedad-informacion-200",
+    "unidad": "5",
+    "tema": "La Sociedad de los Datos",
+    "pregunta": "¿Cuál de las siguientes herramientas se cita para automatizar flujos de tareas?",
+    "respuestas": [
+      "Power BI",
+      "Apache Airflow",
+      "Matplotlib",
+      "Apache Atlas"
+    ],
+    "correcta": 1,
+    "explicacion": "Airflow orquesta pipelines mediante DAGs. Power BI y Matplotlib se utilizan para visualización; Atlas facilita metadatos y linaje."
+  },
+  {
+    "id": "sociedad-informacion-201",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "El Blockchain se considera una tecnología revolucionaria porque:",
+    "respuestas": [
+      "Limita el uso de criptomonedas en el ámbito financiero.",
+      "Sustituye la necesidad de los sistemas de inteligencia artificial.",
+      "Permite almacenar información de manera descentralizada, segura e inalterable.",
+      "Requiere un control centralizado por parte de los Estados."
+    ],
+    "correcta": 2,
+    "explicacion": "Blockchain mantiene un registro distribuido que se valida por consenso y dificulta alteraciones retroactivas. Su valor no depende exclusivamente de las criptomonedas ni de un controlador central; la resistencia a cambios depende del diseño y seguridad de la red."
+  },
+  {
+    "id": "sociedad-informacion-202",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "En el contexto de la Inteligencia Artificial, ¿cuál es uno de los principales dilemas éticos identificados en la unidad?",
+    "respuestas": [
+      "La imposibilidad de aplicar la IA en el sector público.",
+      "La falta de capacidad de la IA para procesar grandes volúmenes de datos.",
+      "La opacidad y la falta de transparencia en los algoritmos de decisión.",
+      "El exceso de intervención humana en los sistemas automatizados."
+    ],
+    "correcta": 2,
+    "explicacion": "La guía destaca modelos de caja negra cuyo proceso de decisión puede resultar difícil de explicar. Esta opacidad dificulta la auditoría, la revisión de sesgos y la atribución de responsabilidades."
+  },
+  {
+    "id": "sociedad-informacion-203",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "En el ámbito de la ética digital, el principio de «privacidad desde el diseño» (privacy by design) implica que:",
+    "respuestas": [
+      "La protección de datos debe integrarse desde la fase inicial del diseño tecnológico.",
+      "Las medidas de privacidad deben añadirse al final del desarrollo de un sistema tecnológico.",
+      "Los usuarios son los únicos responsables de garantizar su propia privacidad.",
+      "Solo las instituciones públicas pueden aplicar políticas de privacidad."
+    ],
+    "correcta": 0,
+    "explicacion": "Privacy by design incorpora la privacidad desde el planteamiento y desarrollo inicial del sistema, en lugar de añadírsela al final. Incluye decisiones de arquitectura, acceso y minimización."
+  },
+  {
+    "id": "sociedad-informacion-204",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "En la transformación del tejido laboral, ¿qué tendencia se destaca como característica de la sociedad de los datos?",
+    "respuestas": [
+      "La desaparición total del trabajo humano.",
+      "La eliminación de la necesidad de formación continua.",
+      "La automatización de tareas y la aparición de nuevos perfiles profesionales digitales.",
+      "La creación exclusiva de empleos manuales no cualificados."
+    ],
+    "correcta": 2,
+    "explicacion": "Las tareas rutinarias y predecibles pueden automatizarse, al tiempo que surgen perfiles en análisis de datos, ciberseguridad y ética digital. Esto exige formación y adaptación, no la desaparición total del empleo humano."
+  },
+  {
+    "id": "sociedad-informacion-205",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué término se asocia al uso comercial y político de los datos personales para vigilar o influir en los ciudadanos?",
+    "respuestas": [
+      "Capitalismo de vigilancia.",
+      "Transparencia algorítmica.",
+      "Economía digital inclusiva.",
+      "Capitalismo de datos."
+    ],
+    "correcta": 0,
+    "explicacion": "La expresión describe la explotación comercial o política de datos personales para construir perfiles, vigilar o influir. Se relaciona con asimetrías de información y pérdida de control sobre datos propios."
+  },
+  {
+    "id": "sociedad-informacion-206",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué diferencia principal existe entre el data-driven decision making (DDDM) y el evidence-based decision making (EBDM)?",
+    "respuestas": [
+      "Ambos se refieren exactamente al mismo proceso.",
+      "El enfoque evidence-based excluye los datos empíricos.",
+      "El enfoque data-driven se utiliza solo en medicina y ciencias sociales.",
+      "El primero se basa solo en datos cuantitativos, mientras que el segundo integra también evidencia científica y contexto."
+    ],
+    "correcta": 3,
+    "explicacion": "La opción D es la que señala el test: DDDM se apoya principalmente en métricas y datos, mientras EBDM incorpora además evidencia científica, experiencia profesional y contexto. La guía matiza que DDDM es predominantemente cuantitativo, no exclusivamente."
+  },
+  {
+    "id": "sociedad-informacion-207",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "El caso de Cambridge Analytica puso de relieve:",
+    "respuestas": [
+      "El potencial de manipulación política y psicológica a través del Big Data.",
+      "La importancia de los algoritmos en la mejora de la transparencia política.",
+      "El uso ético y responsable de los datos personales en redes sociales.",
+      "La aplicación exclusiva del blockchain en procesos electorales."
+    ],
+    "correcta": 0,
+    "explicacion": "El caso se utiliza para explicar el riesgo de perfilar y segmentar usuarios con fines de influencia política y psicológica. No es un ejemplo de transparencia, uso responsable ni aplicación exclusiva de blockchain."
+  },
+  {
+    "id": "sociedad-informacion-208",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Cuál de las siguientes opciones describe mejor el Internet de las Cosas (IoT)?",
+    "respuestas": [
+      "Un sistema de inteligencia artificial capaz de razonar de forma autónoma.",
+      "Una base de datos centralizada para almacenar información personal.",
+      "Una red de ordenadores interconectados sin intervención humana.",
+      "La interconexión digital de objetos cotidianos que recopilan y comparten datos."
+    ],
+    "correcta": 3,
+    "explicacion": "IoT conecta objetos cotidianos, sensores y máquinas que recopilan e intercambian datos. Permite, por ejemplo, monitorizar procesos físicos y automatizar respuestas mediante sistemas conectados."
+  },
+  {
+    "id": "sociedad-informacion-209",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "En relación con los gemelos digitales, ¿cuál es uno de los principales riesgos éticos?",
+    "respuestas": [
+      "La pérdida de interoperabilidad tecnológica.",
+      "El aumento de los costes de computación en la nube.",
+      "La imposibilidad de aplicar IA en modelos predictivos.",
+      "La despersonalización y el uso indebido de identidades digitales."
+    ],
+    "correcta": 3,
+    "explicacion": "Un gemelo humano puede generar predicciones a partir de una representación virtual, con el riesgo de reducir a la persona a un perfil y basar decisiones en su identidad digital en lugar de su voluntad o contexto real."
+  },
+  {
+    "id": "sociedad-informacion-210",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "El sesgo algorítmico se produce cuando:",
+    "respuestas": [
+      "Los datos de entrenamiento reflejan prejuicios sociales o culturales que afectan las decisiones automatizadas.",
+      "Los algoritmos operan con total neutralidad.",
+      "Se eliminan los datos sensibles de las bases de entrenamiento.",
+      "Los algoritmos son controlados únicamente por organismos públicos."
+    ],
+    "correcta": 0,
+    "explicacion": "Si el conjunto de entrenamiento refleja prejuicios o desigualdades históricas, los modelos pueden reproducirlas y amplificarlas. La evaluación, supervisión y corrección de sesgos son necesarias para evitar decisiones injustas."
+  },
+  {
+    "id": "sociedad-informacion-211",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué aplicación de IoT se menciona en Industria 4.0?",
+    "respuestas": [
+      "Derechos de autor sobre libros impresos",
+      "Eliminación de la conectividad",
+      "Mantenimiento predictivo mediante sensores",
+      "Sustitución de los datos por documentos manuales"
+    ],
+    "correcta": 2,
+    "explicacion": "Los sensores conectados recogen información de máquinas y permiten anticipar fallos mediante análisis. IoT vincula procesos físicos y datos digitales."
+  },
+  {
+    "id": "sociedad-informacion-212",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué reto se asocia en la guía a decisiones automatizadas mediante IA?",
+    "respuestas": [
+      "La atribución de responsabilidades",
+      "La ausencia absoluta de modelos predictivos",
+      "La imposibilidad de analizar información",
+      "La eliminación automática de sesgos"
+    ],
+    "correcta": 0,
+    "explicacion": "Cuando un algoritmo interviene en decisiones relevantes, es necesario poder explicar su funcionamiento y asignar responsabilidades por sus consecuencias."
+  },
+  {
+    "id": "sociedad-informacion-213",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué aplicación no monetaria de Blockchain se cita en el temario?",
+    "respuestas": [
+      "Trazabilidad alimentaria",
+      "Eliminación de la necesidad de redes",
+      "Sustitución física de sensores industriales",
+      "Generación automática de energía"
+    ],
+    "correcta": 0,
+    "explicacion": "Un registro distribuido permite documentar el recorrido de productos y verificar registros compartidos. Las criptomonedas son una aplicación más, no la única."
+  },
+  {
+    "id": "sociedad-informacion-214",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué desafío tecnológico se asocia a Blockchain?",
+    "respuestas": [
+      "Ausencia total de regulación",
+      "Dependencia necesaria de una única base central",
+      "Escalabilidad técnica y consumo energético en algunos mecanismos",
+      "Imposibilidad de almacenar registros"
+    ],
+    "correcta": 2,
+    "explicacion": "El temario señala escalabilidad, complejidad regulatoria y consumo energético; este último depende del mecanismo de consenso utilizado."
+  },
+  {
+    "id": "sociedad-informacion-215",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Cuál es una de las consecuencias de la robótica avanzada?",
+    "respuestas": [
+      "No influye en la productividad",
+      "Automatiza tareas y redefine el trabajo humano",
+      "Impide la automatización industrial",
+      "Se utiliza exclusivamente para ocio"
+    ],
+    "correcta": 1,
+    "explicacion": "La robótica automatiza actividades físicas y cognitivas en producción, transporte y otros sectores, alterando tareas y perfiles profesionales."
+  },
+  {
+    "id": "sociedad-informacion-216",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿En qué ámbitos destaca la guía la realidad virtual y aumentada?",
+    "respuestas": [
+      "Únicamente almacenamiento relacional",
+      "Solo mantenimiento de redes eléctricas",
+      "Educación, ocio, formación y comunicación",
+      "Exclusivamente pagos entre empresas"
+    ],
+    "correcta": 2,
+    "explicacion": "Estas tecnologías transforman la interacción con entornos digitales o físicos y permiten experiencias inmersivas de aprendizaje y entrenamiento."
+  },
+  {
+    "id": "sociedad-informacion-217",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué ámbito de seguridad podría verse afectado por avances en computación cuántica?",
+    "respuestas": [
+      "Clasificación de bienes tangibles",
+      "Criptografía actual",
+      "Segmentación demográfica",
+      "El diseño de roles de Belbin"
+    ],
+    "correcta": 1,
+    "explicacion": "La guía advierte que ciertos avances cuánticos pueden afectar a mecanismos criptográficos actuales, aunque no todos los problemas computacionales se aceleran del mismo modo."
+  },
+  {
+    "id": "sociedad-informacion-218",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué elemento sustenta el poder de muchas empresas digitales según el primer vector de cambio?",
+    "respuestas": [
+      "La ausencia de redes de comunicación",
+      "La propiedad exclusiva del suelo agrícola",
+      "La eliminación de información de clientes",
+      "El control y explotación de datos"
+    ],
+    "correcta": 3,
+    "explicacion": "La economía del dato sitúa conocimiento, información y comportamientos digitales como activos de valor, a diferencia de un modelo centrado exclusivamente en materias primas."
+  },
+  {
+    "id": "sociedad-informacion-219",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué caracteriza a una plataforma digital en la transformación económica?",
+    "respuestas": [
+      "Reparte necesariamente el poder de forma igualitaria",
+      "Prescinde siempre de usuarios y proveedores",
+      "Intermedia entre productores y consumidores y concentra datos",
+      "Elimina las relaciones comerciales"
+    ],
+    "correcta": 2,
+    "explicacion": "Las plataformas pueden convertirse en intermediarios de referencia y controlar infraestructuras, reglas y algoritmos, creando dependencias para otros actores."
+  },
+  {
+    "id": "sociedad-informacion-220",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué desafío laboral se vincula al empleo bajo demanda?",
+    "respuestas": [
+      "Desaparición de toda forma de trabajo",
+      "Precarización y derechos laborales",
+      "Ausencia de relación con plataformas",
+      "Aumento garantizado de estabilidad"
+    ],
+    "correcta": 1,
+    "explicacion": "La guía menciona repartidores y conductores gestionados bajo demanda. Su modelo de trabajo plantea cuestiones de estabilidad y protección laboral."
+  },
+  {
+    "id": "sociedad-informacion-221",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué reglamento se identifica con Digital Markets Act (DMA)?",
+    "respuestas": [
+      "Reglamento (UE) 2016/679",
+      "Reglamento (UE) 2022/1925",
+      "Ley Orgánica 3/2018",
+      "Directiva 2012/27/UE"
+    ],
+    "correcta": 1,
+    "explicacion": "La tabla de la guía identifica el DMA como 2022/1925, en el marco de mercados digitales; el RGPD corresponde a 2016/679."
+  },
+  {
+    "id": "sociedad-informacion-222",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué sigla corresponde al Data Governance Act?",
+    "respuestas": [
+      "DGA",
+      "DMA",
+      "DDDM",
+      "EBDM"
+    ],
+    "correcta": 0,
+    "explicacion": "La guía identifica DGA con el Reglamento (UE) 2022/868, dentro del marco de gobernanza de datos. DMA se relaciona con mercados digitales; DDDM y EBDM son enfoques de decisión."
+  },
+  {
+    "id": "sociedad-informacion-223",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué ejemplo refleja una economía algorítmica?",
+    "respuestas": [
+      "Fijar todos los precios sin información",
+      "Eliminar información de las cadenas de suministro",
+      "Ajustar precios en tiempo real con sistemas inteligentes",
+      "Operar únicamente mediante intercambio físico"
+    ],
+    "correcta": 2,
+    "explicacion": "Los algoritmos pueden automatizar decisiones sobre precios, inventario o productos aprovechando datos cambiantes; también plantean desafíos distributivos."
+  },
+  {
+    "id": "sociedad-informacion-224",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué enfoque incorpora datos, estudios científicos, experiencia profesional y contexto local?",
+    "respuestas": [
+      "DDDM exclusivamente cuantitativo",
+      "EBDM",
+      "Decisión basada solo en intuición",
+      "Procesamiento batch"
+    ],
+    "correcta": 1,
+    "explicacion": "Evidence-Based Decision Making integra múltiples tipos de evidencia y juicio experto, no únicamente indicadores cuantitativos."
+  },
+  {
+    "id": "sociedad-informacion-225",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "En el ejemplo hospitalario, asignar quirófanos únicamente a partir de tiempos medios y datos históricos corresponde principalmente a:",
+    "respuestas": [
+      "EBDM que integra ética y experiencia",
+      "DDDM",
+      "Protección por defecto",
+      "Capitalismo de vigilancia"
+    ],
+    "correcta": 1,
+    "explicacion": "El enfoque data-driven usa métricas históricas para optimizar asignaciones. EBDM incorporaría además investigación clínica, contexto, experiencia y criterios éticos."
+  },
+  {
+    "id": "sociedad-informacion-226",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Por qué un credit score puramente automático puede resultar insuficiente según el temario?",
+    "respuestas": [
+      "Siempre elimina los sesgos históricos",
+      "Los datos históricos no se pueden procesar digitalmente",
+      "Garantiza decisiones correctas sin supervisión",
+      "No capta necesariamente el potencial innovador de un negocio nuevo"
+    ],
+    "correcta": 3,
+    "explicacion": "Un algoritmo basado en historial puede omitir factores cualitativos y situaciones nuevas. El ejemplo destaca la necesidad de supervisión y juicio humano."
+  },
+  {
+    "id": "sociedad-informacion-227",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué alimenta un gemelo digital humano según la guía?",
+    "respuestas": [
+      "Solo el número de documento de identidad",
+      "Únicamente un retrato estático",
+      "Datos biométricos, médicos, hábitos y redes sociales",
+      "Exclusivamente datos meteorológicos"
+    ],
+    "correcta": 2,
+    "explicacion": "El gemelo es una representación virtual dinámica alimentada con diferentes fuentes de datos de una persona, que permiten construir simulaciones y predicciones."
+  },
+  {
+    "id": "sociedad-informacion-228",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué significa asimetría informativa en una sociedad de datos?",
+    "respuestas": [
+      "Todas las partes tienen el mismo acceso y conocimiento",
+      "Ninguna empresa recopila información",
+      "Las organizaciones conocen al individuo, que desconoce el alcance del tratamiento",
+      "Los usuarios controlan siempre por completo los datos"
+    ],
+    "correcta": 2,
+    "explicacion": "La asimetría surge cuando la entidad dispone de un perfil detallado mientras el usuario sabe poco de las fuentes, usos o alcance del tratamiento."
+  },
+  {
+    "id": "sociedad-informacion-229",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué riesgo existe al cruzar datos pseudonimizados de diversas fuentes?",
+    "respuestas": [
+      "Imposibilidad de establecer correlaciones",
+      "Que se vuelvan necesariamente datos abiertos",
+      "Que desaparezca todo el historial",
+      "Reidentificar a una persona"
+    ],
+    "correcta": 3,
+    "explicacion": "La pseudonimización sustituye identificadores, pero el cruce de atributos puede permitir identificar a una persona. Por ello no garantiza anonimato irreversible."
+  },
+  {
+    "id": "sociedad-informacion-230",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué es el chilling effect?",
+    "respuestas": [
+      "Autocensura inducida por la sensación de vigilancia",
+      "La creación de perfiles mediante anonimización total",
+      "Mayor libertad de expresión garantizada por el seguimiento",
+      "Una técnica de refrigeración de centros de datos"
+    ],
+    "correcta": 0,
+    "explicacion": "La vigilancia percibida puede inhibir la expresión y participación, reduciendo la confianza y la libertad de actuación."
+  },
+  {
+    "id": "sociedad-informacion-231",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué característica define privacy by default?",
+    "respuestas": [
+      "Añadir medidas solo después de una incidencia",
+      "Recopilar todos los datos posibles inicialmente",
+      "Solicitar al usuario que configure desde cero toda protección",
+      "Configurar la protección de datos de forma restrictiva por defecto"
+    ],
+    "correcta": 3,
+    "explicacion": "La privacidad por defecto parte de configuraciones protectoras, en contraste con recopilar todos los datos y exigir al usuario que modifique los ajustes."
+  },
+  {
+    "id": "sociedad-informacion-232",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué caso cita el material como ejemplo de microsegmentación emocional en procesos políticos?",
+    "respuestas": [
+      "Proyecto GENIVI",
+      "Wikipedia Zero",
+      "Europeana",
+      "Cambridge Analytica"
+    ],
+    "correcta": 3,
+    "explicacion": "La guía presenta Cambridge Analytica como caso de uso de perfiles obtenidos de Facebook para segmentación política, ilustrando riesgos de tratamiento y manipulación."
+  },
+  {
+    "id": "sociedad-informacion-233",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué dato biométrico se escanea mediante el dispositivo Orb según el caso descrito?",
+    "respuestas": [
+      "La altura corporal",
+      "La firma manuscrita",
+      "El iris",
+      "La huella de voz únicamente"
+    ],
+    "correcta": 2,
+    "explicacion": "El caso Worldcoin ilustra identidades digitales basadas en escaneo del iris. La preocupación docente es la sensibilidad y dificultad de reemplazar biometría en caso de filtración."
+  },
+  {
+    "id": "sociedad-informacion-234",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué preocupación ética destaca el caso de reconocimiento facial y crédito social?",
+    "respuestas": [
+      "Condicionar derechos y acceso a servicios mediante control algorítmico",
+      "Garantizar anonimato mediante cámaras",
+      "Eliminar todos los datos de comportamiento",
+      "Impedir que las decisiones afecten al ciudadano"
+    ],
+    "correcta": 0,
+    "explicacion": "La guía vincula estos sistemas con vigilancia, evaluación de conductas y posibles restricciones de acceso a servicios, planteando riesgos para derechos fundamentales."
+  },
+  {
+    "id": "sociedad-informacion-235",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué principio exige que los sistemas sean comprensibles y auditables?",
+    "respuestas": [
+      "Privacidad reactiva",
+      "Beneficio económico exclusivo",
+      "Transparencia y explicabilidad",
+      "Exclusión de supervisión"
+    ],
+    "correcta": 2,
+    "explicacion": "Comprender cómo y por qué decide un sistema facilita la auditoría y revisión. La opacidad dificulta esa rendición de cuentas."
+  },
+  {
+    "id": "sociedad-informacion-236",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué principio se relaciona con hacerse cargo de impactos y reparar daños?",
+    "respuestas": [
+      "Automatización sin control",
+      "Responsabilidad y trazabilidad",
+      "Exclusividad de las plataformas",
+      "Segmentación conductual"
+    ],
+    "correcta": 1,
+    "explicacion": "La responsabilidad exige mecanismos de supervisión, identificación de decisiones y reparación de efectos perjudiciales, no delegar toda responsabilidad al algoritmo."
+  },
+  {
+    "id": "sociedad-informacion-237",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué principio pretende reducir diferencias injustas ocasionadas por modelos algorítmicos?",
+    "respuestas": [
+      "Ventaja competitiva exclusiva",
+      "Opacidad y secreto absoluto",
+      "Crecimiento del volumen de datos",
+      "Justicia y no discriminación"
+    ],
+    "correcta": 3,
+    "explicacion": "Un sistema justo requiere detectar sesgos y evaluar efectos sobre distintos grupos. Un conjunto histórico puede reproducir desigualdades si no se revisa."
+  },
+  {
+    "id": "sociedad-informacion-238",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿En qué se basa el esquema de clasificación de sistemas de IA del AI Act según la guía?",
+    "respuestas": [
+      "En el nivel de riesgo",
+      "En el número de usuarios como único criterio",
+      "En que todos estén prohibidos",
+      "En que todos estén exentos"
+    ],
+    "correcta": 0,
+    "explicacion": "La guía describe un enfoque basado en riesgo para proteger seguridad y derechos fundamentales. Las obligaciones dependen de la categoría, no de una prohibición uniforme."
+  },
+  {
+    "id": "sociedad-informacion-239",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Qué norma española se identifica como adaptación del RGPD y garantía de derechos digitales?",
+    "respuestas": [
+      "Ley Orgánica 3/2018 (LOPDGDD)",
+      "Reglamento (UE) 2022/1925",
+      "Directiva 2012/27/UE",
+      "Ley 34/2002 (LSSI)"
+    ],
+    "correcta": 0,
+    "explicacion": "La tabla asocia la LO 3/2018 con protección de datos y garantía de derechos digitales. La LSSI trata servicios de la sociedad de la información y el DMA mercados digitales."
+  },
+  {
+    "id": "sociedad-informacion-240",
+    "unidad": "6",
+    "tema": "La Sociedad de los Datos II",
+    "pregunta": "¿Cuál de los siguientes es un principio de protección de datos recogido en la tabla de la guía?",
+    "respuestas": [
+      "Minimización de datos",
+      "Opacidad de finalidad",
+      "Acumulación indiscriminada",
+      "Conservación indefinida por defecto"
+    ],
+    "correcta": 0,
+    "explicacion": "El principio de minimización consiste en limitar los datos a los necesarios para la finalidad correspondiente. La guía también enumera licitud, transparencia, exactitud y seguridad."
+  }
+]
